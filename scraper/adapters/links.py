@@ -1,0 +1,86 @@
+"""Generic "list of links" adapter for plain HTML job pages.
+
+Finds every <a> whose absolute URL matches `link_pattern`. If the link sits in a
+table row, other cells can be mapped to fields with `columns`. Any date found
+near "clos"/"deadline" in the surrounding text becomes the closing date.
+
+Config:
+  url: https://example.ca/jobs                      (or `urls:` list for pagination)
+  link_pattern: 'JobID=\\d+'                        (regex on the absolute URL)
+  exclude_pattern: '...'                            (optional)
+  columns: {department: 1, location: 2, closes: 4}  (optional, 0-based <td> indices)
+  employer_from_text: true                          (aggregators: guess employer from text)
+"""
+from __future__ import annotations
+
+import re
+
+from bs4 import BeautifulSoup
+
+from ..dates import parse_date
+from ..http import get
+from .common import absolute, clean, dedupe, make_job
+
+NAV_WORDS = re.compile(r"^(home|next|previous|prev|more|apply|apply now|read more|view|details|"
+                       r"back|login|sign in|search|jobs|careers|\d+|»|«|>|<)$", re.I)
+CLOSE_RE = re.compile(r"(?:clos\w*|deadline|apply by|until)[^0-9A-Za-z]{0,20}(.{0,40})", re.I)
+EMPLOYER_RE = re.compile(
+    r"((?:City|Town|Township|Municipality|County|Region|Village|United Counties|District|"
+    r"Regional Municipality|Corporation of the [A-Za-z ]+?) of [A-Z][A-Za-z.'\- ]+?"
+    r"|[A-Z][A-Za-z.'\- ]+? (?:Region|County|Township))(?=\s*[-–|,:(]|\s*$|\s{2})"
+)
+
+
+def _context(a):
+    row = a.find_parent("tr")
+    if row is not None:
+        return row, row.find_all(["td", "th"])
+    node = a
+    for _ in range(4):  # climb to a reasonably sized block
+        if node.parent is None:
+            break
+        node = node.parent
+        if len(clean(node.get_text())) > 60 or node.name in ("li", "article"):
+            break
+    return node, []
+
+
+def parse_page(src: dict, html: str, page_url: str):
+    soup = BeautifulSoup(html, "html.parser")
+    pat = re.compile(src["link_pattern"])
+    excl = re.compile(src["exclude_pattern"]) if src.get("exclude_pattern") else None
+    cols = src.get("columns", {})
+    jobs = []
+    for a in soup.find_all("a", href=True):
+        url = absolute(page_url, a["href"])
+        if not pat.search(url) or (excl and excl.search(url)):
+            continue
+        title = clean(a.get_text()) or clean(a.get("title"))
+        if len(title) < 4 or NAV_WORDS.match(title):
+            continue
+        ctx, cells = _context(a)
+        ctx_text = clean(ctx.get_text(" "))
+        fields = {}
+        for name, idx in cols.items():
+            if idx < len(cells):
+                fields[name] = clean(cells[idx].get_text(" "))
+        closes = parse_date(fields.pop("closes", ""))
+        if not closes:
+            m = CLOSE_RE.search(ctx_text)
+            closes = parse_date(m.group(1)) if m else ""
+        posted = parse_date(fields.pop("posted", ""))
+        employer = None
+        if src.get("employer_from_text"):
+            m = EMPLOYER_RE.search(ctx_text.replace(title, " ", 1)) or EMPLOYER_RE.search(title)
+            employer = clean(m.group(1)) if m else None
+        jobs.append(make_job(src, title=title, url=url, closes=closes, posted=posted,
+                             employer=employer, **fields))
+    return dedupe(jobs)
+
+
+def scrape(session, src: dict):
+    urls = src.get("urls") or [src["url"]]
+    jobs = []
+    for u in urls:
+        jobs.extend(parse_page(src, get(session, u).text, u))
+    return dedupe(jobs)

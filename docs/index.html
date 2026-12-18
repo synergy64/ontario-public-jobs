@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontario public jobs</title>
+<meta name="claude:search" content="A daily-updated list of job postings from Ontario municipal governments, regions, aggregators and the Ontario Public Service, gathered in one place. Filter by field such as IT or HR, search, pick employers, and see which postings are new since your last visit. Deep navy job board with pink new-posting badges, like a combined government careers feed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--panel:#0f2f50;--line:#24496e;--ink:#ffffff;--soft:#b9cde0;--sky:#8fd3ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{padding-bottom:12px}
+h1{font-weight:300;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 6px}
+.sub{color:var(--soft);margin:0}
+.figs{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
+.fig b{display:block;font-size:clamp(30px,4vw,42px);font-weight:300;line-height:1}
+.fig span{color:var(--soft);font-size:14px}
+.fig.hot b{color:var(--pink)}
+.controls{background:var(--bg);border-block:1px solid var(--line);padding-block:12px}
+@media(min-width:900px){.controls{position:sticky;top:0;z-index:5}}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips button,.btn{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#06213a;font-weight:600}
+input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
+input[type=search]{flex:1 1 220px}
+select{flex:0 1 220px}
+label.tog{display:flex;gap:8px;align-items:center;min-height:44px;color:var(--soft);font-size:15px;cursor:pointer}
+label.tog input{width:20px;height:20px;accent-color:var(--pink)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.meta{color:var(--soft);font-size:14px;margin:14px 0 4px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#list li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+#list li.closed{opacity:.55}
+.t{font-size:18px;font-weight:600;line-height:1.3}
+.t a{color:var(--ink);text-decoration:none}
+.t a:hover{text-decoration:underline}
+.e{color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;border-radius:6px;padding:1px 8px;background:#173d63;color:var(--sky)}
+.tag.new{background:var(--pink);color:#2a0612;font-weight:700}
+.tag.soon{background:transparent;border:1px solid var(--pink);color:var(--pink)}
+.side{text-align:right;font-size:14px;color:var(--soft);display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.star{font-size:22px;line-height:1;background:none;border:0;color:var(--soft);cursor:pointer;min-width:44px;min-height:44px}
+.star[aria-pressed=true]{color:var(--pink)}
+.empty{padding:40px 0;color:var(--soft);text-align:center}
+.sample{font-size:13px;color:var(--pink);margin:8px 0 0}
+details{margin-top:8px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:400}
+.st-ok{color:var(--sky)}.st-error{color:var(--pink)}.st-empty{color:#ffd28f}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:600px){#list li{grid-template-columns:minmax(0,1fr)}.side{text-align:left;align-items:flex-start;flex-direction:row;flex-wrap:wrap;gap:4px 14px}.star{order:-1;margin-left:-12px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){#list li{transition:border-color .15s}#list li:hover{border-color:var(--sky)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Ontario public jobs</h1>
+    <p class="sub" id="updated">Loading postings…</p>
+    <p class="sample" id="sampleNote" hidden>Sample postings for preview only. Real ones appear after the first daily run.</p>
+    <div class="figs">
+      <div class="fig hot"><b id="fNew">–</b><span>new since your last visit</span></div>
+      <div class="fig"><b id="fShown">–</b><span>matching your filters</span></div>
+      <div class="fig"><b id="fSoon">–</b><span>closing within 7 days</span></div>
+      <div class="fig"><b id="fSrc">–</b><span>sources checked today</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="controls band" aria-label="Filters">
+  <div class="wrap">
+    <div class="row">
+      <div class="row chips" id="cats" role="group" aria-label="Fields"></div>
+      <input type="search" id="q" placeholder="Search title, employer, location" aria-label="Search">
+      <select id="emp" aria-label="Employer"><option value="">All employers</option></select>
+    </div>
+    <div class="row">
+      <label class="tog"><input type="checkbox" id="onlyNew"> New only</label>
+      <label class="tog"><input type="checkbox" id="onlyStar"> Starred</label>
+      <label class="tog"><input type="checkbox" id="showClosed"> Show removed</label>
+      <select id="sort" aria-label="Sort">
+        <option value="new">Newest first</option>
+        <option value="closing">Closing soonest</option>
+        <option value="employer">Employer A–Z</option>
+      </select>
+      <button class="btn" id="markSeen" type="button">Mark all as seen</button>
+    </div>
+  </div>
+</section>
+
+<main class="band" style="padding-top:8px">
+  <div class="wrap">
+    <div class="meta"><span id="count"></span><span>New = first seen after your last visit (remembered in this browser)</span></div>
+    <ul id="list"></ul>
+    <p class="empty" id="empty" hidden>No postings match these filters.</p>
+
+    <details id="health">
+      <summary>Source health</summary>
+      <div class="scroll"><table class="stack"><thead><tr><th>Employer</th><th>Status</th><th>Postings</th><th>Detail</th></tr></thead><tbody id="srcRows"></tbody></table></div>
+    </details>
+  </div>
+</main>
+
+<footer class="band"><div class="wrap">Postings are collected daily from each employer's own careers site. Always check the original posting before applying.</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("opj:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("opj:" + k, JSON.stringify(v)); } catch {} }
+};
+const pad = n => String(n).padStart(2, "0");
+const localISO = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today = localISO(new Date());
+const plusDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return localISO(d); };
+const nice = iso => { if (!iso) return ""; const [y,m,d] = iso.split("-").map(Number); return new Date(y, m-1, d).toLocaleDateString("en-CA", {month:"short", day:"numeric", year: y === new Date().getFullYear() ? undefined : "numeric"}); };
+
+// "Last visit" = the visit before this one, so badges survive reloads today.
+const visit = store.get("visit", null);
+let lastSeen;
+if (!visit) { lastSeen = "0000-00-00"; store.set("visit", {prev: "0000-00-00", cur: today}); }
+else if (visit.cur === today) { lastSeen = visit.prev; }
+else { lastSeen = visit.cur; store.set("visit", {prev: visit.cur, cur: today}); }
+
+const CATS = ["IT", "HR", "All"];
+let state = Object.assign({cats: ["IT", "HR"], q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
+let stars = new Set(store.get("stars", []));
+let jobs = [], status = {};
+
+function renderCats() {
+  $("cats").innerHTML = CATS.map(c => {
+    const on = c === "All" ? state.cats.length === 0 : state.cats.includes(c);
+    return `<button type="button" data-c="${c}" aria-pressed="${on}">${c}</button>`;
+  }).join("");
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  let out = jobs.filter(j =>
+    (state.showClosed || j.active !== false) &&
+    (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
+    (!state.emp || j.employer === state.emp) &&
+    (!state.onlyNew || j.first_seen > lastSeen) &&
+    (!state.onlyStar || stars.has(j.id)) &&
+    (!q || `${j.title} ${j.employer} ${j.location} ${j.department}`.toLowerCase().includes(q)));
+  const by = {
+    new: (a, b) => (b.first_seen + b.posted).localeCompare(a.first_seen + a.posted),
+    closing: (a, b) => (a.closes || "9999").localeCompare(b.closes || "9999"),
+    employer: (a, b) => a.employer.localeCompare(b.employer) || a.title.localeCompare(b.title),
+  }[state.sort];
+  return out.sort(by);
+}
+
+function render() {
+  store.set("filters", state);
+  renderCats();
+  const rows = filtered();
+  const soon = plusDays(7);
+  $("list").innerHTML = rows.map(j => {
+    const isNew = j.first_seen > lastSeen;
+    const closingSoon = j.closes && j.closes >= today && j.closes <= soon;
+    const tags = [
+      isNew ? `<span class="tag new">New</span>` : "",
+      ...j.categories.map(c => `<span class="tag">${esc(c)}</span>`),
+      closingSoon ? `<span class="tag soon">Closes soon</span>` : "",
+      j.active === false ? `<span class="tag">Removed ${esc(nice(j.removed))}</span>` : "",
+    ].join("");
+    const where = [j.location, j.department].filter(Boolean).map(esc).join(" · ");
+    return `<li class="${j.active === false ? "closed" : ""}">
+      <div>
+        <div class="t"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
+        <div class="e">${esc(j.employer)}${where ? " · " + where : ""}</div>
+        <div class="tags">${tags}</div>
+      </div>
+      <div class="side">
+        <button class="star" type="button" data-star="${esc(j.id)}" aria-pressed="${stars.has(j.id)}" aria-label="Star this posting">★</button>
+        ${j.closes ? `<span>Closes ${esc(nice(j.closes))}</span>` : ""}
+        <span>${j.posted ? "Posted " + esc(nice(j.posted)) : "Found " + esc(nice(j.first_seen))}</span>
+      </div></li>`;
+  }).join("");
+  $("empty").hidden = rows.length > 0;
+  const active = jobs.filter(j => j.active !== false);
+  const inCats = active.filter(j => !state.cats.length || j.categories.some(c => state.cats.includes(c)));
+  $("fNew").textContent = inCats.filter(j => j.first_seen > lastSeen).length;
+  $("fShown").textContent = rows.length;
+  $("fSoon").textContent = inCats.filter(j => j.closes && j.closes >= today && j.closes <= soon).length;
+  $("count").textContent = `${rows.length} of ${active.length} active postings`;
+  for (const id of ["q", "emp", "onlyNew", "onlyStar", "showClosed", "sort"]) {
+    const el = $(id); if (el.type === "checkbox") el.checked = state[id]; else el.value = state[id];
+  }
+}
+
+function renderStatus() {
+  const s = Object.values(status);
+  $("fSrc").textContent = s.length ? `${s.filter(x => x.state === "ok").length}/${s.length}` : "–";
+  $("srcRows").innerHTML = s.sort((a, b) => a.employer.localeCompare(b.employer)).map(x =>
+    `<tr><td><a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.employer)}</a></td>
+     <td class="st-${esc(x.state)}">${esc({ok: "Working", empty: "No postings found", error: "Failed"}[x.state] || x.state)}</td>
+     <td>${esc(x.count)}</td><td>${esc(x.error)}</td></tr>`).join("");
+}
+
+async function load(path) {
+  const r = await fetch(path, {cache: "no-cache"});
+  if (!r.ok) throw new Error(path + " " + r.status);
+  return r.json();
+}
+
+$("cats").addEventListener("click", e => {
+  const c = e.target.closest("button")?.dataset.c; if (!c) return;
+  if (c === "All") state.cats = [];
+  else state.cats = state.cats.includes(c) ? state.cats.filter(x => x !== c) : [...state.cats, c];
+  render();
+});
+$("list").addEventListener("click", e => {
+  const id = e.target.closest("[data-star]")?.dataset.star; if (!id) return;
+  stars.has(id) ? stars.delete(id) : stars.add(id);
+  store.set("stars", [...stars]); render();
+});
+$("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+for (const id of ["emp", "sort"]) $(id).addEventListener("change", e => { state[id] = e.target.value; render(); });
+for (const id of ["onlyNew", "onlyStar", "showClosed"]) $(id).addEventListener("change", e => { state[id] = e.target.checked; render(); });
+$("markSeen").addEventListener("click", () => { lastSeen = today; store.set("visit", {prev: today, cur: today}); render(); });
+
+addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(j => ({
+  Title: j.title, Employer: j.employer, Location: j.location, Fields: j.categories.join(", "),
+  Posted: j.posted, Closes: j.closes, "First seen": j.first_seen, Link: j.url, Starred: stars.has(j.id) ? "yes" : ""}))));
+
+(async () => {
+  try {
+    const [jd, sd] = await Promise.all([load("data/jobs.json"), load("data/status.json").catch(() => ({sources: {}}))]);
+    jobs = jd.jobs || []; status = sd.sources || {};
+    $("sampleNote").hidden = !jd.sample;
+    const when = jd.updated ? new Date(jd.updated).toLocaleString("en-CA", {dateStyle: "medium", timeStyle: "short"}) : "never";
+    $("updated").textContent = `Municipal, regional and provincial postings in one list. Updated ${when.replace(/\.$/, "")}.`;
+    const emps = [...new Set(jobs.map(j => j.employer))].sort();
+    $("emp").insertAdjacentHTML("beforeend", emps.map(e => `<option>${esc(e)}</option>`).join(""));
+  } catch (err) {
+    $("updated").textContent = "Couldn't load postings yet. The first daily run may not have happened.";
+  }
+  renderStatus(); render();
+})();
+}
+</script>
+</body>
+</html>

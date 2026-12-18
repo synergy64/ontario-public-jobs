@@ -1,0 +1,147 @@
+# Job sources. Each entry is scraped once a day by .github/workflows/scrape.yml.
+#
+#   id        unique short name (used in URLs/ids — don't change once live)
+#   employer  display name
+#   level     province | region | county | city | town | township | aggregator
+#   type      successfactors | icims | workday | rss | links   (see scraper/adapters/)
+#   enabled   false = skipped by the daily run (still runnable with --only)
+#   verified  true once a real run has been checked by eye
+#
+# The first real run happens on GitHub (this was written without being able to
+# reach the sites), so `verified: false` entries may need their settings adjusted.
+
+sources:
+
+  # ---- Province -----------------------------------------------------------
+  - id: ontario-public-service
+    employer: Ontario Public Service
+    level: province
+    type: links
+    url: https://www.gojobs.gov.on.ca/Search.aspx
+    link_pattern: '(?i)Preview\.aspx\?.*JobID=\d+'
+    enabled: true
+    verified: false
+
+  # ---- Aggregators (cover many smaller municipalities) --------------------
+  - id: amo-job-bank
+    employer: Various (AMO job bank)
+    level: aggregator
+    type: links
+    url: https://www.amo.on.ca/jobs
+    link_pattern: '(?i)amo\.on\.ca/(?:system/files/assets/job/file/.+\.pdf|jobs/[a-z0-9-]{6,})$'
+    employer_from_text: true
+    enabled: true
+    verified: false
+
+  - id: amcto-job-board
+    employer: Various (AMCTO job board)
+    level: aggregator
+    type: links
+    urls:
+      - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board
+      - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=1
+      - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=2
+      - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=3
+    link_pattern: '(?i)amcto\.com/(?:job-board|jobs?|careers?|node)/[a-z0-9-]{4,}$'
+    exclude_pattern: '(?i)/municipal-careers/job-board'
+    employer_from_text: true
+    enabled: true
+    verified: false
+
+  # ---- Cities & regions with known hiring platforms -----------------------
+  - id: toronto
+    employer: City of Toronto
+    level: city
+    type: successfactors
+    base: https://jobs.toronto.ca
+    path: /jobsatcity
+    enabled: true
+    verified: false
+
+  - id: ottawa
+    employer: City of Ottawa
+    level: city
+    type: successfactors
+    base: https://jobs-emplois.ottawa.ca
+    path: /city-jobs
+    enabled: true
+    verified: false
+
+  - id: mississauga
+    employer: City of Mississauga
+    level: city
+    type: successfactors
+    base: https://jobs.mississauga.ca
+    path: ""
+    enabled: true
+    verified: false
+
+  - id: peel-region
+    employer: Region of Peel
+    level: region
+    type: icims
+    base: https://careers-peelregion.icims.com
+    enabled: true
+    verified: false
+
+  # ---- Known job pages, platform not yet identified -----------------------
+  # Run the "Probe a careers page" workflow on these to find out what they use,
+  # then switch `type` and enable.
+  - id: durham-region
+    employer: Region of Durham
+    level: region
+    type: links
+    url: https://www.durham.ca/en/regional-government/job-postings.aspx
+    link_pattern: '(?i)(?:jobid=|/job/|posting\w*/[a-z0-9-]{6,}|\.pdf$)'
+    enabled: false
+    verified: false
+
+  - id: hamilton
+    employer: City of Hamilton
+    level: city
+    type: links
+    url: https://www.hamilton.ca/city-council/jobs-city
+    link_pattern: '(?i)(?:jobid=|/job/\d|/jobs/\d)'
+    enabled: false
+    verified: false
+
+  - id: york-region
+    employer: York Region
+    level: region
+    type: links
+    url: https://www.york.ca/york-region/careers
+    link_pattern: '(?i)(?:jobid=|/job/\d|/jobs/\d)'
+    enabled: false
+    verified: false
+
+# Large employers still to add. scripts/probe.py checks each page and guesses
+# which hiring platform it uses, so the right adapter can be configured.
+candidates:
+  - {name: City of Brampton,          url: https://www.brampton.ca/EN/City-Hall/Careers/Pages/Welcome.aspx}
+  - {name: City of Markham,           url: https://www.markham.ca/about-city-markham/careers}
+  - {name: City of Vaughan,           url: https://www.vaughan.ca/about-city-vaughan/careers}
+  - {name: City of Richmond Hill,     url: https://www.richmondhill.ca/en/find-or-learn-about/Careers.aspx}
+  - {name: Halton Region,             url: https://www.halton.ca/The-Region/Careers}
+  - {name: Town of Oakville,          url: https://www.oakville.ca/town-hall/careers/}
+  - {name: City of Burlington,        url: https://www.burlington.ca/en/your-city/careers.aspx}
+  - {name: Town of Milton,            url: https://www.milton.ca/en/town-hall/careers.aspx}
+  - {name: Region of Waterloo,        url: https://www.regionofwaterloo.ca/en/regional-government/careers.aspx}
+  - {name: City of Kitchener,         url: https://www.kitchener.ca/en/city-services/careers.aspx}
+  - {name: City of Waterloo,          url: https://www.waterloo.ca/en/government/careers.aspx}
+  - {name: City of Cambridge,         url: https://www.cambridge.ca/en/your-city/careers.aspx}
+  - {name: City of London,            url: https://london.ca/government/careers}
+  - {name: City of Windsor,           url: https://www.citywindsor.ca/cityhall/Careers}
+  - {name: Niagara Region,            url: https://www.niagararegion.ca/business/careers/}
+  - {name: City of St. Catharines,    url: https://www.stcatharines.ca/en/city-hall/careers.aspx}
+  - {name: City of Oshawa,            url: https://www.oshawa.ca/en/city-hall/careers.aspx}
+  - {name: Town of Whitby,            url: https://www.whitby.ca/en/town-hall/careers.aspx}
+  - {name: City of Pickering,         url: https://www.pickering.ca/en/city-hall/careers.aspx}
+  - {name: City of Barrie,            url: https://www.barrie.ca/government-news/careers}
+  - {name: County of Simcoe,          url: https://www.simcoe.ca/careers}
+  - {name: City of Guelph,            url: https://guelph.ca/city-hall/jobs-and-careers/}
+  - {name: City of Kingston,          url: https://www.cityofkingston.ca/city-hall/careers}
+  - {name: City of Greater Sudbury,   url: https://www.greatersudbury.ca/city-hall/careers/}
+  - {name: City of Thunder Bay,       url: https://www.thunderbay.ca/en/city-hall/careers.aspx}
+  - {name: City of Peterborough,      url: https://www.peterborough.ca/en/city-hall/careers.aspx}
+  - {name: County of Wellington,      url: https://www.wellington.ca/careers}
+  - {name: City of Brantford,         url: https://www.brantford.ca/en/your-government/careers.aspx}

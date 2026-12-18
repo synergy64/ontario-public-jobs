@@ -1,0 +1,30 @@
+name: Probe a careers page
+
+# Run manually to find out which hiring platform a municipality uses.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Careers page URL(s), space-separated. Leave blank to probe every candidate in sources.yaml."
+        required: false
+        default: ""
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Probe
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          if [ -n "$URLS" ]; then python scripts/probe.py $URLS; else python scripts/probe.py --candidates; fi
+      - name: Test-run sources (dry run, nothing saved)
+        run: python -m scraper.run --dry-run --only "$(python -c "import yaml;print(','.join(s['id'] for s in yaml.safe_load(open('sources.yaml'))['sources']))")"
+        continue-on-error: true
