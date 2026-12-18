@@ -27,6 +27,10 @@ h1{font-weight:300;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .chips button,.btn{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#06213a;font-weight:600}
+.chips button[data-c=HR]{border-color:#ffd28f;color:#ffd28f}
+.chips button[data-c=HR][aria-pressed=true]{background:#ffd28f;color:#2a1d00}
+.chips button[data-c=IT]{border-color:var(--sky);color:var(--sky)}
+.chips button[data-c=IT][aria-pressed=true]{color:#06213a}
 input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
 input[type=search]{flex:1 1 220px}
 select{flex:0 1 220px}
@@ -43,6 +47,8 @@ label.tog input{width:20px;height:20px;accent-color:var(--pink)}
 .e{color:var(--soft);font-size:15px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .tag{font-size:13px;border-radius:6px;padding:1px 8px;background:#173d63;color:var(--sky)}
+.tag.c-IT{background:#8fd3ff;color:#06213a;font-weight:700}
+.tag.c-HR{background:#ffd28f;color:#2a1d00;font-weight:700}
 .tag.new{background:var(--pink);color:#2a0612;font-weight:700}
 .tag.soon{background:transparent;border:1px solid var(--pink);color:var(--pink)}
 .side{text-align:right;font-size:14px;color:var(--soft);display:flex;flex-direction:column;align-items:flex-end;gap:4px}
@@ -174,7 +180,7 @@ function render() {
     const closingSoon = j.closes && j.closes >= today && j.closes <= soon;
     const tags = [
       isNew ? `<span class="tag new">New</span>` : "",
-      ...j.categories.map(c => `<span class="tag">${esc(c)}</span>`),
+      ...j.categories.map(c => `<span class="tag c-${esc(c)}">${esc(c)}</span>`),
       closingSoon ? `<span class="tag soon">Closes soon</span>` : "",
       j.active === false ? `<span class="tag">Removed ${esc(nice(j.removed))}</span>` : "",
     ].join("");
