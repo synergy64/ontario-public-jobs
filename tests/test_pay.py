@@ -96,3 +96,17 @@ def test_files_that_are_not_web_pages():
     assert details.file_text(b.getvalue()).split() == ["Salary:", "$80,000", "Intune"]
     assert details.file_text(b"\xff\xd8\xff\xe0\0\x10JFIF") == ""
     assert details.file_text(b"<html>") is None
+
+
+@pytest.mark.parametrize("text,student", [
+    ("Must be a full-time student enrolled in a secondary school", True),
+    ("Currently enrolled or recently graduated from a post-secondary institution", True),
+    ("Job Type: Student, Temporary Full-Time", True), ("This is a summer student position.", True),
+    ("Student Employment Opportunity 2027 Lifeguard", True),
+    ("Administers the annual Summer Student Grant Program", False), ("Oversees summer students and contractors", False),
+    ("Teacher must be a Registered Early Childhood Educator", False), ("will be enrolled in the OMERS pension plan", False),
+    ("Must be registered and in good standing with the College of Nurses", False),
+    ("Currently enrolled in or completion of secondary school", False),
+])
+def test_student_jobs_known_by_description(text, student):
+    assert ("Student" in categorize("Labourer", "", text)) == student

@@ -207,11 +207,12 @@ def main(argv=None):
     merged, new = merge(existing, results, today)
     mark_duplicates(merged.values(), {s["id"] for s in sources if s.get("level") == "aggregator"})
 
-    for d in merged.values():  # so rule changes also reach postings that weren't scraped today
-        d["categories"] = categorize(d["title"], d.get("department", ""))
     text_path = DATA / "text.json"
     texts = json.loads(text_path.read_text()) if text_path.exists() else {}
     read = read_postings(list(merged.values()), texts, sources, set(results), today)
+    for d in merged.values():  # so descriptions count, and rule changes reach older postings
+        if d["active"]:
+            d["categories"] = categorize(d["title"], d.get("department", ""), texts.get(d["id"], ""))
     text_path.write_text(json.dumps({k: texts[k] for k in sorted(texts) if k in merged and merged[k]["active"]},
                                     indent=0, ensure_ascii=False))
 

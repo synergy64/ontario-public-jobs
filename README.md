@@ -58,6 +58,8 @@ python -m scraper.run --dry-run --only my-new-source
 
 `scraper/details.py` opens each new posting once (web page, PDF or the hiring system's own data). The description goes to `docs/data/text.json`, which the page's search box looks through, and `scraper/pay.py` picks out the advertised pay. `read` in `jobs.json` marks postings already opened. When a posting lists several rates, the page shows only one of them. Scanned PDFs have no text, so they can't be searched.
 
+In the search box, every word must match, quotes keep a phrase together, and a minus sign leaves out postings that mention a word (`-student`). The Student tag comes from the title, or from a description that says the job is for students; the rules are in `scraper/classify.py`.
+
 ## Covering blocked sites from a Mac
 
 Some sites refuse GitHub's servers but answer a home connection. `scripts/mac_scrape.sh` scrapes just those (`--blocked`) and pushes the results; `.github/workflows/alert.yml` then opens the notification issue. macOS runs it at 3:30 am and 3:30 pm (or on waking, if asleep then) through `~/Library/LaunchAgents/com.synergy64.ontario-public-jobs.plist`, using a separate copy of this repo in `~/Library/Application Support/ontario-public-jobs`. The log is `scrape.log` in that folder.

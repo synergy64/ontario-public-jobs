@@ -54,10 +54,21 @@ _COMPILED = {
 }
 
 
-def categorize(title: str, department: str = "") -> list[str]:
+# Descriptions of jobs meant for students, as opposed to ones that just mention them.
+FOR_STUDENTS = re.compile(
+    r"\b(?:currently|must be|you are|applicants? (?:is|are)|be) (?:an? )?(?:currently )?(?:enrolled|registered full[- ]time)\b"
+    r"(?! in or completion)[^.]{0,60}(?:school|secondary|college|universit|education)"
+    r"|\b(?:must be|be|are) an? (?:current |registered )?(?:full[- ]time )?student\b"
+    r"|\b(?:job|position|employment|employee) (?:type|group|status|category|class\w*)\W{1,3}(?:summer )?student\b"
+    r"|\b(?:an?|this|summer|seasonal|full[- ]time|all) student positions?\b"
+    r"|\bstudent (?:employment opportunit|wage rate|rate of pay)", re.I)
+
+
+def categorize(title: str, department: str = "", description: str = "") -> list[str]:
     text = f"{title} | {department}"
     out = []
     for name, (inc, exc) in _COMPILED.items():
-        if inc.search(text) and not (exc and exc.search(text)):
+        if (inc.search(text) and not (exc and exc.search(text))) or (
+                name == "Student" and FOR_STUDENTS.search(description)):
             out.append(name)
     return out

@@ -31,8 +31,8 @@ h1{font-weight:300;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 
 .chips button[data-c=HR][aria-pressed=true]{background:#ffd28f;color:#2a1d00}
 .chips button[data-c=IT]{border-color:var(--sky);color:var(--sky)}
 .chips button[data-c=IT][aria-pressed=true]{color:#06213a}
-.chips button[data-c=Student]{border-color:#a8e6b0;color:#a8e6b0}
-.chips button[data-c=Student][aria-pressed=true]{background:#a8e6b0;color:#0b2a12}
+.chips button[data-c=Student],.chips button[data-c=NoStudent]{border-color:#a8e6b0;color:#a8e6b0}
+.chips button[data-c=Student][aria-pressed=true],.chips button[data-c=NoStudent][aria-pressed=true]{background:#a8e6b0;color:#0b2a12}
 input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
 input[type=search]{flex:1 1 220px}
 select{flex:0 1 220px}
@@ -99,7 +99,7 @@ footer{color:var(--soft);font-size:14px}
   <div class="wrap">
     <div class="row">
       <div class="row chips" id="cats" role="group" aria-label="Fields"></div>
-      <input type="search" id="q" placeholder="Search titles and descriptions, e.g. intune" aria-label="Search">
+      <input type="search" id="q" placeholder="Search jobs and descriptions" title="Try: intune, &quot;active directory&quot;, or -student to leave out any posting that mentions a word" aria-label="Search">
       <select id="emp" aria-label="Employer"><option value="">All employers</option></select>
     </div>
     <div class="row">
@@ -166,18 +166,22 @@ function renderCats() {
   $("cats").innerHTML = CATS.map(c => {
     const on = c === "All" ? state.cats.length === 0 : state.cats.includes(c);
     return `<button type="button" data-c="${c}" aria-pressed="${on}">${c}</button>`;
-  }).join("") + `<button type="button" data-c="Student" aria-pressed="${state.student}" title="Only student, summer, co-op and intern jobs in the chosen fields">Student</button>`;
+  }).join("") + `<button type="button" data-c="Student" aria-pressed="${showStudent()}" title="Only student, summer, co-op and intern jobs in the chosen fields">Student only</button>` +
+    `<button type="button" data-c="NoStudent" aria-pressed="${state.student === "hide"}" title="Hide student, summer, co-op and intern jobs">No student</button>`;
 }
-const inFields = j => (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
-  (!state.student || j.categories.includes("Student"));
+const showStudent = () => !!state.student && state.student !== "hide";
+const hidden = j => state.student === "hide" && j.categories.includes("Student");
+const inFields = j => !hidden(j) && (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
+  (!showStudent() || j.categories.includes("Student"));
 
 // Every word (or "quoted phrase") must appear: anywhere in the job's own details, or at
 // the start of a word in its description, so "sap" doesn't find "disappointed".
-const terms = () => (state.q.match(/"[^"]+"|[^\s"]+/g) || []).map(t => t.replace(/"/g, "").trim().toLowerCase()).filter(Boolean)
-  .map(t => ({t, re: new RegExp("(?<![\\p{L}\\p{N}])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "iu")}));
+// A minus sign in front ("-student") means it must not appear.
+const terms = () => (state.q.match(/-?"[^"]+"|[^\s"]+/g) || []).map(t => ({not: /^-./.test(t), t: t.replace(/^-|"/g, "").trim().toLowerCase()})).filter(x => x.t)
+  .map(({t, not}) => ({t, not, re: new RegExp("(?<![\\p{L}\\p{N}])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "iu")}));
 const inTitle = (j, x) => `${j.title} ${j.employer} ${j.location} ${j.department}`.toLowerCase().includes(x.t);
 function snippet(j, find) {
-  const text = texts[j.id] || "", x = find.find(x => !inTitle(j, x)), m = x && x.re.exec(text);
+  const text = texts[j.id] || "", x = find.find(x => !x.not && !inTitle(j, x)), m = x && x.re.exec(text);
   if (!m) return "";
   let a = Math.max(0, m.index - 80), b = Math.min(text.length, m.index + m[0].length + 100);
   if (a) a = text.indexOf(" ", a) + 1;
@@ -190,11 +194,11 @@ function filtered(anyField = false) {
   const find = terms();
   let out = jobs.filter(j =>
     (state.showClosed || j.active !== false) && !j.duplicate_of &&
-    (anyField || inFields(j)) &&
+    (anyField ? !hidden(j) : inFields(j)) &&
     (!state.emp || j.employer === state.emp) &&
     (!state.onlyNew || j.first_seen > lastSeen) &&
     (!state.onlyStar || stars.has(j.id)) &&
-    find.every(x => inTitle(j, x) || x.re.test(texts[j.id] || "")));
+    find.every(x => (inTitle(j, x) || x.re.test(texts[j.id] || "")) !== x.not));
   const by = {
     new: (a, b) => (b.first_seen + b.posted).localeCompare(a.first_seen + a.posted),
     closing: (a, b) => (a.closes || "9999").localeCompare(b.closes || "9999"),
@@ -270,7 +274,8 @@ async function load(path) {
 
 $("cats").addEventListener("click", e => {
   const c = e.target.closest("button")?.dataset.c; if (!c) return;
-  if (c === "Student") state.student = !state.student;
+  if (c === "Student") state.student = showStudent() ? false : "only";
+  else if (c === "NoStudent") state.student = state.student === "hide" ? false : "hide";
   else if (c === "All") state.cats = [];
   else state.cats = state.cats.includes(c) ? state.cats.filter(x => x !== c) : [...state.cats, c];
   render();
@@ -290,7 +295,7 @@ $("q").addEventListener("focus", loadTexts);
 $("q").addEventListener("input", e => { state.q = e.target.value; loadTexts(); render(); });
 for (const id of ["emp", "sort"]) $(id).addEventListener("change", e => { state[id] = e.target.value; render(); });
 for (const id of ["onlyNew", "onlyStar", "showClosed"]) $(id).addEventListener("change", e => { state[id] = e.target.checked; render(); });
-$("widen").addEventListener("click", () => { state.cats = []; state.student = false; render(); });
+$("widen").addEventListener("click", () => { state.cats = []; if (showStudent()) state.student = false; render(); });
 $("markSeen").addEventListener("click", () => { lastSeen = today; store.set("visit", {prev: today, cur: today}); render(); });
 
 addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(j => ({
