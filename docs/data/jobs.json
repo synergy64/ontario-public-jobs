@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:46:33+00:00",
+ "updated": "2026-12-21T21:46:56+00:00",
  "jobs": [
   {
    "source_id": "municipal-world",
@@ -19483,7 +19483,8 @@
    "id": "4b7c65625cf0c0b3",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true
+   "active": true,
+   "read": "2026-12-21"
   },
   {
    "source_id": "greenstone",

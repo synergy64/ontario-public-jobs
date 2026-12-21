@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:46:33+00:00",
+ "updated": "2026-12-21T21:46:56+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1406,13 +1406,15 @@
    "seconds": 1.1
   },
   "greater-sudbury": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Max retries exceeded with url: /city-hall/jobs-at-the-city/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Read timed out. (read timeout=10)\"))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 53.9
+   "seconds": 2.5,
+   "via": "home",
+   "checked": "2026-12-21T21:46:56+00:00"
   },
   "greenstone": {
    "state": "ok",
