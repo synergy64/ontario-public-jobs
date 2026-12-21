@@ -17,7 +17,11 @@ def absolute(base: str, href: str) -> str:
     return urldefrag(urljoin(base, href.strip()))[0]
 
 
+JOB_ID = re.compile(r"(?i)^job id #?\d+\s*[:–-]\s*|\s*[–-]\s*job id #?\d+$")
+
+
 def make_job(src: dict, **kw) -> Job:
+    kw["title"] = JOB_ID.sub("", kw["title"])
     return Job(
         source_id=src["id"],
         employer=kw.pop("employer", None) or src["employer"],

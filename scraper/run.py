@@ -7,7 +7,7 @@ Usage:
 
 Outputs (all under docs/data/, served by GitHub Pages):
   jobs.json    every job ever seen in the last RETAIN_DAYS, with first_seen/last_seen/active
-  status.json  per-source health from the latest run
+  status.json  per-source health from the latest run, plus known coverage gaps
 And new_jobs.md in the repo root: today's new postings in the watched fields
 (used by the workflow to open a GitHub issue, which emails you).
 """
@@ -17,18 +17,24 @@ import argparse
 import json
 import sys
 import traceback
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 import yaml
 
 from .adapters import ADAPTERS
 from .classify import categorize
+from .dedupe import mark_duplicates
 from .http import make_session
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 RETAIN_DAYS = 60
+EMPTY_DAYS = 1    # a source must be empty this long before its old postings are retired
+WORKERS = 24      # sites scraped at the same time
 WATCHED = ["IT", "HR"]  # fields reported in new_jobs.md
 
 
@@ -37,34 +43,53 @@ def load_sources(path: Path = ROOT / "sources.yaml") -> list[dict]:
     return cfg["sources"]
 
 
+def load_gaps(path: Path = ROOT / "sources.yaml") -> list[dict]:
+    return yaml.safe_load(path.read_text()).get("gaps", [])
+
+
+def _site(src: dict) -> str:
+    """Sources on the same site are scraped one after another, never together."""
+    url = src.get("url") or src.get("base") or (src.get("urls") or [""])[0]
+    return urlparse(url).netloc or src["type"]
+
+
+def scrape_one(session, src: dict):
+    started = datetime.now(timezone.utc)
+    jobs = None
+    try:
+        jobs = ADAPTERS[src["type"]](session, src)
+        for j in jobs:
+            j.categories = categorize(j.title, j.department)
+        state = {"state": "ok" if jobs else "empty", "count": len(jobs), "error": ""}
+        print(f"[{state['state']:5}] {src['id']:28} {len(jobs):4} jobs", flush=True)
+    except Exception as e:  # one broken source must never sink the run
+        jobs = None
+        state = {"state": "error", "count": 0, "error": f"{type(e).__name__}: {e}"[:300]}
+        print(f"[error] {src['id']:28} {type(e).__name__}: {e}\n{traceback.format_exc(limit=-2)}", flush=True)
+    return jobs, {
+        **state, "employer": src["employer"], "type": src["type"],
+        "home": src.get("home") or src.get("url") or (src.get("urls") or [""])[0] or src.get("base", ""),
+        "seconds": round((datetime.now(timezone.utc) - started).total_seconds(), 1),
+    }
+
+
 def scrape_all(sources: list[dict], only: set[str] | None = None):
-    session = make_session()
-    results, status = {}, {}
-    for src in sources:
-        if only and src["id"] not in only:
-            continue
-        if not only and not src.get("enabled", True):
-            continue
-        started = datetime.now(timezone.utc)
-        try:
-            jobs = ADAPTERS[src["type"]](session, src)
-            for j in jobs:
-                j.categories = categorize(j.title, j.department)
-            results[src["id"]] = jobs
-            state = "ok" if jobs else "empty"
-            status[src["id"]] = {"state": state, "count": len(jobs), "error": ""}
-            print(f"[{state:5}] {src['id']:28} {len(jobs):4} jobs", flush=True)
-        except Exception as e:  # one broken source must never sink the run
-            status[src["id"]] = {"state": "error", "count": 0,
-                                 "error": f"{type(e).__name__}: {e}"[:300]}
-            print(f"[error] {src['id']:28} {type(e).__name__}: {e}", flush=True)
-            traceback.print_exc(limit=2, file=sys.stdout)
-        status[src["id"]].update({
-            "employer": src["employer"], "type": src["type"],
-            "home": src.get("home") or src.get("url") or src.get("base", ""),
-            "seconds": round((datetime.now(timezone.utc) - started).total_seconds(), 1),
-        })
-    return results, status
+    chosen = [s for s in sources if (s["id"] in only if only else s.get("enabled", True))]
+    sites: dict[str, list[dict]] = {}
+    for src in chosen:
+        sites.setdefault(_site(src), []).append(src)
+
+    def scrape_site(group):
+        session = make_session()
+        return [(src["id"], *scrape_one(session, src)) for src in group]
+
+    done = {}
+    with ThreadPoolExecutor(WORKERS) as pool:
+        # biggest groups first, so a long one isn't left running alone at the end
+        for rows in pool.map(scrape_site, sorted(sites.values(), key=len, reverse=True)):
+            done.update({sid: (jobs, status) for sid, jobs, status in rows})
+    results = {s["id"]: done[s["id"]][0] for s in chosen if done[s["id"]][0] is not None}
+    return results, {s["id"]: done[s["id"]][1] for s in chosen}
 
 
 def merge(existing: dict[str, dict], results: dict[str, list], today: str) -> tuple[dict, list[dict]]:
@@ -89,18 +114,25 @@ def merge(existing: dict[str, dict], results: dict[str, list], today: str) -> tu
             d["last_seen"] = today
             d["active"] = True
             jobs[d["id"]] = d
-        if scraped:  # only retire jobs when the source actually returned something
-            for jid, d in jobs.items():
-                if d["source_id"] == source_id and jid not in seen_ids and d.get("active"):
+        # An empty result can be a hiccup, but small towns really do go down to zero
+        # postings, so retire those once the source has stayed empty for a while.
+        limit = (date.fromisoformat(today) - timedelta(days=EMPTY_DAYS)).isoformat()
+        for jid, d in jobs.items():
+            if d["source_id"] == source_id and jid not in seen_ids and d.get("active"):
+                if scraped or d.setdefault("missing_since", today) <= limit:
                     d["active"] = False
                     d["removed"] = today
+    for d in jobs.values():  # sources that are failing or gone can't tell us a posting closed
+        if d.get("active") and d.get("last_seen", today) < today and d.get("closes") and d["closes"] < today:
+            d["active"] = False
+            d["removed"] = today
     cutoff = (date.fromisoformat(today) - timedelta(days=RETAIN_DAYS)).isoformat()
     jobs = {k: v for k, v in jobs.items() if v.get("active") or v.get("last_seen", today) >= cutoff}
     return jobs, new
 
 
 def new_jobs_markdown(new: list[dict], today: str) -> str:
-    watched = [j for j in new if set(j["categories"]) & set(WATCHED)]
+    watched = [j for j in new if set(j["categories"]) & set(WATCHED) and not j.get("duplicate_of")]
     if not watched:
         return ""
     lines = [f"New {' / '.join(WATCHED)} postings found {today}:", ""]
@@ -131,26 +163,29 @@ def main(argv=None):
     existing = {}
     if jobs_path.exists():
         existing = {j["id"]: j for j in json.loads(jobs_path.read_text())["jobs"]}
-    today = date.today().isoformat()
+    today = datetime.now(ZoneInfo("America/Toronto")).date().isoformat()
     merged, new = merge(existing, results, today)
+    mark_duplicates(merged.values(), {s["id"] for s in sources if s.get("level") == "aggregator"})
 
     # keep the status of sources that weren't run this time (e.g. --only)
     old_status = json.loads(status_path.read_text())["sources"] if status_path.exists() else {}
-    old_status.update(status)
+    enabled = {s["id"] for s in sources if s.get("enabled", True)}
+    old_status = {k: v for k, v in old_status.items() if k in enabled} | status
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     jobs_path.write_text(json.dumps({
         "updated": now,
         "jobs": sorted(merged.values(), key=lambda j: (j["first_seen"], j["posted"]), reverse=True),
     }, indent=1, ensure_ascii=False))
-    status_path.write_text(json.dumps({"updated": now, "sources": old_status}, indent=1,
-                                      ensure_ascii=False))
+    status_path.write_text(json.dumps({"updated": now, "sources": old_status, "gaps": load_gaps()},
+                                      indent=1, ensure_ascii=False))
     # On the very first run everything is "new"; don't send a giant notification.
     first_run = not existing
     (ROOT / "new_jobs.md").write_text("" if first_run else new_jobs_markdown(new, today))
 
-    ok = sum(1 for s in status.values() if s["state"] == "ok")
-    print(f"\n{ok}/{len(status)} sources OK, {len(new)} new jobs, "
+    count = lambda state: sum(1 for s in status.values() if s["state"] == state)
+    print(f"\n{len(status)} sources: {count('ok')} with postings, {count('empty')} empty, "
+          f"{count('error')} failed; {len(new)} new jobs, "
           f"{sum(1 for j in merged.values() if j['active'])} active total")
     return 0
 

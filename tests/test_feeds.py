@@ -132,3 +132,49 @@ def test_tagging_false_positives():
     assert categorize("Activity Programmer - Neighbourhood Hubs") == []
     assert categorize("Registered Practical Nurse (ongoing recruitment)") == []
     assert categorize("Database Administrator") == ["IT"]
+
+
+def test_njoyn_uses_permanent_links():
+    j, = feeds.parse_njoyn(src(base="https://bwg.njoyn.com/CL", clid=124493), """<table>
+      <tr><th><a href="javascript:sortby('jobid ')">Job Number</a></th><th>Job Title</th><th>Category</th><th>Closing Date</th></tr>
+      <tr><td><a href="xweb.asp?tbtoken=SECRET&clid=124493&Page=JobDetails&Jobid=J1226-0026&lang=1">J1226-0026</a></td>
+          <td>Facility Labourer</td><td>Leisure</td><td>January 30, 2027</td></tr></table>""")
+    assert j.url == "https://bwg.njoyn.com/CL/xweb/xweb.asp?clid=124493&page=jobdetails&jobid=J1226-0026"
+    assert (j.title, j.department, j.closes) == ("Facility Labourer", "Leisure", "2027-01-30")
+
+
+def test_taleo():
+    j, = feeds.parse_taleo(src(org="T", cws=45), """<div class="oracletaleocwsv2-accordion-head-info"><h4>
+      <a class="viewJobLink" href="https://tre.tbe.taleo.net/x?rid=4832">Aquatics - Summer 2027</a></h4>
+      <div>Recreation and Culture</div><div>Part Time</div><div>1/31/27</div></div>
+      <a class="viewJobLink" href="https://tre.tbe.taleo.net/x?rid=4832">View</a>""")
+    assert (j.title, j.department, j.closes) == ("Aquatics - Summer 2027", "Recreation and Culture", "2027-01-31")
+
+
+def test_workable():
+    j, = feeds.parse_workable(src(account="n"), {"jobs": [{"title": "Clerk", "url": "https://apply.workable.com/j/1",
+                                                          "city": "Simcoe", "department": "Parks", "published_on": "2026-12-01"}]})
+    assert (j.location, j.posted) == ("Simcoe", "2026-12-01")
+
+
+def test_astro():
+    props = '{"jobs":[1,[[0,{"path":[0,"/clerk-CA-1-en"],"context":[0,{"title":[0,"Clerk"],"jobPath":[0,"/clerk-CA-1-en"]}]}]]]}'
+    j, = feeds.parse_astro(src(url="https://careers.barrie.ca/search/?q="),
+                           f"<astro-island props='{props}'></astro-island>")
+    assert (j.title, j.url) == ("Clerk", "https://careers.barrie.ca/careers/clerk-CA-1-en/")
+
+
+@pytest.mark.parametrize("title,tags", [
+    ("Lifeguard (Talent Pool)", []), ("Talent Acquisition Advisor", ["HR"]), ("Assistant Programmer - Youth", []),
+    ("Programmer Analyst", ["IT"]), ("School Crossing Guard (database)", []), ("Database Administrator", ["IT"]),
+    ("Summer Student Recruitment", []), ("Recruitment Specialist", ["HR"]), ("I.T. Security Coordinator", ["IT"]),
+    ("Student Assistant, Information Systems", ["IT"]), ("Web & Digital Experience Specialist", ["IT"]),
+    ("Deputy Chief Technology Officer, Project Delivery", ["IT"]), ("Health & Safety Intern", ["HR"]), ("Water Systems Engineer", [])])
+def test_watched_field_tags(title, tags):
+    assert categorize(title) == tags
+
+
+def test_job_id_clutter_removed():
+    from scraper.adapters.common import make_job
+    assert make_job(src(), title="Job ID #32399: Business Application Specialist", url="u").title == "Business Application Specialist"
+    assert make_job(src(), title="Director of Development - Job ID #2743", url="u").title == "Director of Development"

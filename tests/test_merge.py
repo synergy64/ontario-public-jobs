@@ -1,3 +1,4 @@
+from scraper.dedupe import mark_duplicates
 from scraper.models import Job
 from scraper.run import merge, new_jobs_markdown
 
@@ -32,3 +33,32 @@ def test_old_removed_jobs_pruned():
     jobs, _ = merge(jobs, {"a": [J("New")]}, "2026-01-02")
     jobs, _ = merge(jobs, {"a": [J("New")]}, "2026-04-01")
     assert [j["title"] for j in jobs.values()] == ["New"]
+
+
+def test_emptied_source_retires_jobs_after_a_while():
+    jobs, _ = merge({}, {"a": [J("Clerk")]}, "2026-12-01")
+    jobs, _ = merge(jobs, {"a": []}, "2026-12-02")
+    assert all(j["active"] for j in jobs.values())
+    jobs, _ = merge(jobs, {"a": []}, "2026-12-03")
+    assert not any(j["active"] for j in jobs.values())
+
+
+def test_failing_source_drops_postings_past_their_closing_date():
+    a, b = J("Closed"), J("Open")
+    a.closes, b.closes = "2026-12-02", "2026-12-30"
+    jobs, _ = merge({}, {"a": [a, b]}, "2026-12-01")
+    jobs, _ = merge(jobs, {}, "2026-12-03")
+    assert [j["title"] for j in jobs.values() if j["active"]] == ["Open"]
+
+
+def test_duplicates_prefer_the_employer():
+    def row(i, source, employer, title, closes=""):
+        return {"id": i, "source_id": source, "employer": employer, "title": title, "closes": closes,
+                "active": True, "first_seen": "2026-12-01", "categories": ["IT"], "url": "https://x/" + i}
+    rows = [row("1", "board", "The Corporation of the Town of Milton", "IT Analyst (12 Month Contract)"),
+            row("2", "milton", "Town of Milton", "IT Analyst"), row("3", "milton", "Town of Milton", "IT Analyst"),
+            row("4", "board", "Region of Durham", "Planner"), row("5", "x", "Durham County", "Planner"),
+            row("6", "board", "Town of Milton", "Mechanic")]
+    mark_duplicates(rows, {"board"})
+    assert {r["id"]: r.get("duplicate_of") for r in rows if r.get("duplicate_of")} == {"1": "2"}
+    assert new_jobs_markdown(rows, "2026-12-01").count("IT Analyst") == 2

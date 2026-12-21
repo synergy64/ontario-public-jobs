@@ -1,5 +1,5 @@
 """Source adapters. Each takes (session, source_config) and returns a list of Job."""
-from . import successfactors, icims, workday, rss, links, bamboohr, aspnet_search, feeds
+from . import successfactors, icims, workday, rss, links, bamboohr, aspnet_search, feeds, careers_page
 
 ADAPTERS = {
     "successfactors": successfactors.scrape,
@@ -9,5 +9,6 @@ ADAPTERS = {
     "links": links.scrape,
     "bamboohr": bamboohr.scrape,
     "aspnet_search": aspnet_search.scrape,
-    **feeds.ADAPTERS,  # ukg, dayforce, adp, avanti, talentpool, brantford, municipalworld
+    "careers_page": careers_page.scrape,
+    **feeds.ADAPTERS,  # hosted platforms: see the list at the top of feeds.py
 }

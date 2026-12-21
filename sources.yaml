@@ -7,8 +7,7 @@
 #   enabled   false = skipped by scheduled runs (still runnable with --only)
 #   verified  true once a real run has been checked by eye
 #
-# The first real run happens on GitHub (this was written without being able to
-# reach the sites), so `verified: false` entries may need their settings adjusted.
+# `verified: false` mostly means the site had no postings when the entry was added.
 
 sources:
 
@@ -60,6 +59,15 @@ sources:
     enabled: true
     verified: true               # tile layout; RSS feed is empty, HTML search used
 
+  - id: toronto-featured
+    employer: City of Toronto
+    level: city
+    type: careers_page           # executive and featured roles shown only on the front page
+    url: https://jobs.toronto.ca/jobsatcity/
+    skip: '^Senior Specialist'   # old links to filled jobs; current ones are in the main list
+    verify_links: true
+    verified: true
+
   - id: ottawa
     employer: City of Ottawa
     level: city
@@ -67,6 +75,15 @@ sources:
     base: https://jobs-emplois.ottawa.ca
     path: /city-jobs
     enabled: true
+    verified: true
+
+  - id: ottawa-featured
+    employer: City of Ottawa
+    level: city
+    type: careers_page           # executive and featured roles shown only on the front page
+    url: https://jobs-emplois.ottawa.ca/city-jobs?locale=en_GB
+    skip: '(?i)recruitment|paramedic service|crossing guard'
+    verify_links: true
     verified: true
 
   - id: mississauga
@@ -299,21 +316,2863 @@ sources:
     enabled: true
     verified: false              # no postings on 2026-12-21; same platform as Woodstock
 
+  # ---- All other municipalities, A to Z ----------------------------------
+  # Ontario has 444 municipalities (list: data.ontario.ca). `careers_page` reads an
+  # ordinary web page; the rest use a hosted hiring platform.
+
+  - id: addington-highlands
+    employer: Township of Addington Highlands
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://addingtonhighlands.ca/notices/
+    verified: true
+
+  - id: adelaide-metcalfe
+    employer: Township of Adelaide-Metcalfe
+    level: township
+    type: careers_page
+    url: https://www.adelaidemetcalfe.on.ca/contact-us/employment
+    verified: true
+
+  - id: adjala-tosorontio
+    employer: Township of Adjala-Tosorontio
+    level: township
+    type: careers_page
+    url: https://adjtos.ca/municipal-government/employment-opportunities/
+    verified: true
+
+  - id: admaston-bromley
+    employer: Township of Admaston/Bromley
+    level: township
+    type: careers_page
+    url: https://admastonbromley.com/employment-opportunities-tenders/
+    verified: false
+
+  - id: ajax
+    employer: Town of Ajax
+    level: town
+    type: workday
+    url: https://ajax.wd10.myworkdayjobs.com/Ajax
+    verified: true
+
+  - id: alberton
+    employer: Township of Alberton
+    level: township
+    type: careers_page
+    url: https://alberton.ca/employment/
+    verified: false
+
+  - id: alfred-and-plantagenet
+    employer: Township of Alfred and Plantagenet
+    level: township
+    type: careers_page
+    url: https://www.alfred-plantagenet.com/en/government-administration/job-postings-volunteering
+    verified: false
+
+  - id: algonquin-highlands
+    employer: Township of Algonquin Highlands
+    level: township
+    type: careers_page
+    url: https://www.algonquinhighlands.ca/municipal-services/employment-and-volunteer-opportunities/
+    verified: false
+
+  - id: alnwick-haldimand
+    employer: Township of Alnwick/Haldimand
+    level: township
+    type: careers_page
+    url: https://www.ahtwp.ca/careers
+    verified: true
+
+  - id: amaranth
+    employer: Township of Amaranth
+    level: township
+    type: careers_page
+    url: https://www.amaranth.ca/municipal-government/jobs/
+    verified: false
+
+  - id: amherstburg
+    employer: Town of Amherstburg
+    level: town
+    type: careers_page
+    url: https://www.amherstburg.ca/town-hall/careers/
+    verified: false
+
+  - id: armour
+    employer: Township of Armour
+    level: township
+    type: careers_page
+    url: https://www.armourtownship.ca/employment-notices
+    verified: true
+
+  - id: armstrong
+    employer: Township of Armstrong
+    level: township
+    type: careers_page
+    url: https://www.armstrongtownship.com/en/municipal-services/opportunities
+    verified: false
+
+  - id: arnprior
+    employer: Town of Arnprior
+    level: town
+    type: careers_page
+    url: https://www.arnprior.ca/business-and-development/employment/
+    verified: true
+
+  - id: arran-elderslie
+    employer: Municipality of Arran-Elderslie
+    level: township
+    type: careers_page
+    url: https://www.arran-elderslie.ca/government/council-and-administration/careers-and-volunteering/
+    verified: true
+
+  - id: ashfield-colborne-wawanosh
+    employer: Township of Ashfield-Colborne-Wawanosh
+    level: township
+    type: careers_page
+    url: https://acwtownship.ca/government/careers
+    verified: true
+
+  - id: asphodel-norwood
+    employer: Township of Asphodel-Norwood
+    level: township
+    type: careers_page
+    url: https://www.antownship.ca/township-services/employment/
+    verified: false
+
+  - id: assiginack
+    employer: Township of Assiginack
+    level: township
+    type: careers_page
+    url: https://www.assiginack.ca/administration/employment-opportunities
+    verified: true
+
+  - id: athens
+    employer: Township of Athens
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://athenstownship.ca/
+    verified: false
+
+  - id: atikokan
+    employer: Town of Atikokan
+    level: town
+    type: careers_page
+    url: https://atikokan.ca/town-administration/job-opportunities/
+    verified: true
+
+  - id: augusta
+    employer: Township of Augusta
+    level: township
+    type: careers_page
+    url: https://augusta.ca/employment/
+    verified: false
+
+  - id: aurora
+    employer: Town of Aurora
+    level: town
+    type: adp
+    cid: b1fead40-7a8c-4b14-87a0-dc031bab192d
+    verified: true
+
+  - id: aylmer
+    employer: Town of Aylmer
+    level: town
+    type: careers_page
+    url: https://aylmer.ca/town-hall/employment-opportunities/
+    verified: false
+
+  - id: baldwin
+    employer: Township of Baldwin
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://baldwin.ca/
+    verified: false
+
+  - id: bancroft
+    employer: Town of Bancroft
+    level: town
+    type: careers_page
+    url: https://www.bancroft.ca/town_hall/employment_opportunities
+    verified: false
+
+  - id: barrie
+    employer: City of Barrie
+    level: city
+    type: astro
+    url: https://careers.barrie.ca/search/?q=
+    verified: true
+
+  - id: bayham
+    employer: Municipality of Bayham
+    level: township
+    type: careers_page
+    url: https://www.bayham.on.ca/municipal-office/career-opportunities/
+    verified: false
+
+  - id: belleville
+    employer: City of Belleville
+    level: city
+    type: links
+    url: https://cityofbelleville.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: billings
+    employer: Township of Billings
+    level: township
+    type: careers_page
+    url: https://www.billingstwp.ca/townhall/careers/
+    verified: false
+
+  - id: black-river-matheson
+    employer: Township of Black River-Matheson
+    level: township
+    type: careers_page
+    url: https://www.twpbrm.ca/your-township-government/employment-opportunities/
+    verified: true
+
+  - id: blandford-blenheim
+    employer: Township of Blandford-Blenheim
+    level: township
+    type: careers_page
+    url: https://www.blandfordblenheim.ca/business-and-employment/employment-opportunities/
+    verified: false
+
+  - id: blind-river
+    employer: Town of Blind River
+    level: town
+    type: careers_page
+    url: https://www.blindriver.ca/town-hall/careers/
+    verified: true
+
+  - id: bluewater
+    employer: Municipality of Bluewater
+    level: township
+    type: careers_page
+    url: https://www.municipalityofbluewater.ca/municipal-office/careers/
+    verified: true
+
+  - id: bonfield
+    employer: Township of Bonfield
+    level: township
+    type: careers_page
+    url: https://www.bonfieldtownship.com/your-government/employment-opportunities/
+    verified: true
+
+  - id: bonnechere-valley
+    employer: Township of Bonnechere Valley
+    level: township
+    type: careers_page
+    url: https://www.bonnecherevalleytwp.com/residents/employment-opportunity/
+    verified: false
+
+  - id: bracebridge
+    employer: Town of Bracebridge
+    level: town
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5105CTBR/JobBoard/9be34d48-def7-4177-aacd-fd989ea7f8f5
+    verified: true
+
+  - id: bradford-west-gwillimbury
+    employer: Town of Bradford West Gwillimbury
+    level: town
+    type: njoyn
+    base: https://bwg.njoyn.com/CL
+    clid: 124493
+    verified: true
+
+  - id: brampton
+    employer: City of Brampton
+    level: city
+    type: successfactors_api
+    base: https://careers.brampton.ca
+    verified: true
+
+  - id: brant-county
+    employer: Brant County
+    level: county
+    type: links
+    url: https://countyofbrant.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: brighton
+    employer: Municipality of Brighton
+    level: township
+    type: careers_page
+    url: https://www.brighton.ca/council-government/careers-and-volunteering/current-job-opportunities/
+    verified: true
+
+  - id: brock
+    employer: Township of Brock
+    level: township
+    type: careers_page
+    url: https://www.townshipofbrock.ca/municipal-office/careers/
+    verified: false
+
+  - id: brockton
+    employer: Municipality of Brockton
+    level: township
+    type: careers_page
+    url: https://www.brockton.ca/news/careeremployment-news/
+    verified: false
+
+  - id: brockville
+    employer: City of Brockville
+    level: city
+    type: careers_page
+    url: https://brockville.com/city-services/careers/
+    verified: false
+
+  - id: bruce-county
+    employer: Bruce County
+    level: county
+    type: avanti
+    base: https://brucecounty.myavanti.ca/careers
+    verified: true
+
+  - id: bruce-mines
+    employer: Town of Bruce Mines
+    level: town
+    type: careers_page
+    url: https://brucemines.ca/government/employment-opportunities/
+    verified: true
+
+  - id: brudenell
+    employer: 'Township of Brudenell, Lyndoch and Raglan'
+    level: township
+    type: careers_page
+    url: https://blrtownship.ca/article/employment/
+    verified: false
+
+  - id: burks-falls
+    employer: Village of Burk’s Falls
+    level: township
+    type: careers_page
+    url: https://www.burksfalls.net/townhall/employment-opportunities
+    verified: false
+
+  - id: burlington
+    employer: City of Burlington
+    level: city
+    type: workday
+    url: https://cityofburlington.wd10.myworkdayjobs.com/cob
+    verified: true
+
+  - id: burpee-and-mills
+    employer: Township of Burpee and Mills
+    level: township
+    type: careers_page
+    url: https://www.burpeemills.com/municipality/employment-opportunity/
+    verified: false
+
+  - id: caledon
+    employer: Town of Caledon
+    level: town
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5003CALED/JobBoard/55e2803a-385b-47b1-b911-51dd7ed81d1e
+    verified: true
+
+  - id: callander
+    employer: Municipality of Callander
+    level: township
+    type: careers_page
+    url: http://mycallander.ca/en/local-government/careers
+    verified: false
+
+  - id: calvin
+    employer: Municipality of Calvin
+    level: township
+    type: careers_page
+    url: https://www.calvintownship.ca/en/municipal-services/employment-opportunities
+    verified: false
+
+  - id: cambridge
+    employer: City of Cambridge
+    level: city
+    type: careers_page
+    urls:
+      - https://www.cambridge.ca/mayor-city-council-government/careers/
+      - https://www.cambridge.ca/mayor-city-council-government/careers/current-opportunities/
+    verified: true
+
+  - id: carleton-place
+    employer: Town of Carleton Place
+    level: town
+    type: careers_page
+    url: https://carletonplace.ca/town/municipal-services-info/employment-opportunities
+    verified: true
+
+  - id: casey
+    employer: Township of Casey
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://casey.ca/
+    verified: false
+
+  - id: casselman
+    employer: Municipality of Casselman
+    level: township
+    type: careers_page
+    url: https://www.casselman.ca/en/my-municipality/administration/careers-2
+    verified: false
+
+  - id: cavan-monaghan
+    employer: Township of Cavan Monaghan
+    level: township
+    type: careers_page
+    url: https://www.cavanmonaghan.net/things-to-do/employment-opportunities/
+    verified: true
+
+  - id: central-elgin
+    employer: Municipality of Central Elgin
+    level: township
+    type: links
+    url: https://municipalityofcentralelgin.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: central-frontenac
+    employer: Township of Central Frontenac
+    level: township
+    type: careers_page
+    url: https://www.centralfrontenac.com/township-office/jobs/
+    verified: true
+
+  - id: central-huron
+    employer: Municipality of Central Huron
+    level: township
+    type: careers_page
+    url: https://www.centralhuron.ca/careers
+    verified: false
+
+  - id: central-manitoulin
+    employer: Municipality of Central Manitoulin
+    level: township
+    type: careers_page
+    url: https://www.centralmanitoulin.ca/our-government/careers/
+    verified: true
+
+  - id: centre-hastings
+    employer: Municipality of Centre Hastings
+    level: township
+    type: careers_page
+    url: https://www.centrehastings.com/our-municipality/careers/
+    verified: false
+
+  - id: centre-wellington
+    employer: Township of Centre Wellington
+    level: township
+    type: careers_page
+    url: https://www.centrewellington.ca/township-services/employment-opportunities/
+    verified: true
+
+  - id: chamberlain
+    employer: Township of Chamberlain
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.chamberlaintownship.com/
+    verified: false
+
+  - id: champlain
+    employer: Township of Champlain
+    level: township
+    type: careers_page
+    url: https://www.champlain.ca/job
+    verified: true
+
+  - id: chapleau
+    employer: Township of Chapleau
+    level: township
+    type: careers_page
+    url: https://chapleau.ca/business/resources/employment-volunteer-opportunities/
+    verified: true
+
+  - id: chapple
+    employer: Township of Chapple
+    level: township
+    type: careers_page
+    url: https://chapple.on.ca/employment/
+    verified: false
+
+  - id: charlton-and-dack
+    employer: Municipality of Charlton and Dack
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: http://www.charltonanddack.com/news-1
+    verified: false
+
+  - id: chatham-kent
+    employer: Municipality of Chatham-Kent
+    level: township
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5101COMCH/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2
+    verified: true
+
+  - id: chatsworth
+    employer: Township of Chatsworth
+    level: township
+    type: careers_page
+    url: https://chatsworth.ca/government/employment-opportunities/
+    verified: true
+
+  - id: chisholm
+    employer: Township of Chisholm
+    level: township
+    type: careers_page
+    url: http://www.chisholm.ca/en/your-government/employment-opportunity-1
+    verified: false
+
+  - id: clarence-rockland
+    employer: City of Clarence-Rockland
+    level: city
+    type: links
+    url: https://jobs.glowinthecloud.com/httpswwwingersollcatown-hallemployment-opportunities?l=en
+    link_pattern: employment-opportunities/\d+
+    context: li
+    selectors:
+      posted: .job-title .fw-normal span
+      department: '[title=Sectors] span'
+    verified: true
+
+  - id: clarington
+    employer: Municipality of Clarington
+    level: township
+    type: adp
+    cid: 09ed440f-e109-4f6f-ac03-075ea0a3a5e5
+    verified: true
+
+  - id: clearview
+    employer: Township of Clearview
+    level: township
+    type: careers_page
+    url: https://www.clearview.ca/news-events-meetings/employment-opportunities
+    verified: false
+
+  - id: cobalt
+    employer: Town of Cobalt
+    level: town
+    type: careers_page
+    url: https://cobalt.ca/residents/municipal-services/employment-opportunities/
+    verified: false
+
+  - id: cobourg
+    employer: Town of Cobourg
+    level: town
+    type: careers_page
+    url: https://www.cobourg.ca/our-government/jobs/
+    verified: true
+
+  - id: cochrane
+    employer: Town of Cochrane
+    level: town
+    type: careers_page
+    url: https://cochraneontario.com/living/employment-opportunities/
+    verified: true
+
+  - id: cockburn-island
+    employer: Township of Cockburn Island
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.cockburnisland.ca/
+    verified: false
+
+  - id: coleman
+    employer: Township of Coleman
+    level: township
+    type: careers_page
+    url: https://www.colemantownship.ca/township_hall/employment_opportunities
+    verified: false
+
+  - id: collingwood
+    employer: Town of Collingwood
+    level: town
+    type: careers_page
+    url: https://www.collingwood.ca/governance-engagement/careers-employment
+    verified: true
+
+  - id: conmee
+    employer: Township of Conmee
+    level: township
+    type: careers_page
+    url: https://www.conmee.com/p/employment
+    verified: false
+
+  - id: cornwall
+    employer: City of Cornwall
+    level: city
+    type: careers_page
+    url: https://www.cornwall.ca/en/government-council/careers/
+    verified: false
+
+  - id: cramahe
+    employer: Township of Cramahe
+    level: township
+    type: careers_page
+    url: https://www.cramahe.ca/municipal-government/careers/
+    verified: true
+
+  - id: dawn-euphemia
+    employer: Township of Dawn-Euphemia
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://dawneuphemia.ca/
+    verified: false
+
+  - id: dawson
+    employer: Township of Dawson
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://dawsontownship.weebly.com/
+    verified: false
+
+  - id: deep-river
+    employer: Town of Deep River
+    level: town
+    type: careers_page
+    url: https://www.deepriver.ca/residents/employment-opportunities/
+    verified: true
+
+  - id: deseronto
+    employer: Town of Deseronto
+    level: town
+    type: careers_page
+    url: http://www.deseronto.ca/residents/employment-opportunities
+    verified: true
+
+  - id: dorion
+    employer: Township of Dorion
+    level: township
+    type: careers_page
+    url: https://doriontownship.ca/township/employment
+    verified: true
+
+  - id: douro-dummer
+    employer: Township of Douro-Dummer
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.dourodummer.ca/
+    verified: false
+
+  - id: drummond-north-elmsley
+    employer: Township of Drummond/North Elmsley
+    level: township
+    type: careers_page
+    url: https://www.dnetownship.ca/township-services/employment
+    verified: false
+
+  - id: dryden
+    employer: City of Dryden
+    level: city
+    type: links
+    url: https://cityofdryden.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: dubreuilville
+    employer: Township of Dubreuilville
+    level: township
+    type: careers_page
+    url: https://dubreuilville.ca/township/employment-opportunities/
+    verified: true
+
+  - id: dufferin-county
+    employer: Dufferin County
+    level: county
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5111CCOD/JobBoard/9cb23a5e-5b79-42a8-9922-562d830c2091
+    verified: true
+
+  - id: dysart-et-al
+    employer: Municipality of Dysart et al
+    level: township
+    type: careers_page
+    url: https://www.dysartetal.ca/municipal-government/careers/
+    verified: false
+
+  - id: ear-falls
+    employer: Township of Ear Falls
+    level: township
+    type: careers_page
+    url: https://www.ear-falls.com/municipal-government/job-opportunities/
+    verified: false
+
+  - id: east-ferris
+    employer: Municipality of East Ferris
+    level: township
+    type: careers_page
+    url: https://eastferris.ca/en/your-government/employment-opportunities
+    verified: false
+
+  - id: east-garafraxa
+    employer: Township of East Garafraxa
+    level: township
+    type: careers_page
+    url: https://www.eastgarafraxa.ca/municipal-government/careers/
+    verified: false
+
+  - id: east-gwillimbury
+    employer: Town of East Gwillimbury
+    level: town
+    type: adp
+    cid: f5060f66-1f92-430e-b67b-c5e16cd9318f
+    verified: true
+
+  - id: east-hawkesbury
+    employer: Township of East Hawkesbury
+    level: township
+    type: careers_page
+    url: https://www.easthawkesbury.ca/en/township-hall/job-postings-and-volunteering/
+    verified: false
+
+  - id: east-zorra-tavistock
+    employer: Township of East Zorra-Tavistock
+    level: township
+    type: careers_page
+    url: https://www.ezt.ca/township-office/careers/
+    verified: false
+
+  - id: edwardsburgh-cardinal
+    employer: Township of Edwardsburgh/Cardinal
+    level: township
+    type: careers_page
+    url: https://www.twpec.ca/township-hall/job-postings/
+    verified: true
+
+  - id: elizabethtown-kitley
+    employer: Township of Elizabethtown-Kitley
+    level: township
+    type: careers_page
+    url: https://www.ektwp.ca/town-hall/employment-opportunities/
+    verified: true
+
+  - id: elliot-lake
+    employer: City of Elliot Lake
+    level: city
+    type: careers_page
+    url: https://www.elliotlake.ca/city-hall/jobs/
+    verified: true
+
+  - id: emo
+    employer: Township of Emo
+    level: township
+    type: careers_page
+    url: https://emo.ca/tenders-careers/
+    verified: false
+
+  - id: englehart
+    employer: Town of Englehart
+    level: town
+    type: careers_page
+    url: https://englehart.ca/employment-opportunities
+    verified: false
+
+  - id: enniskillen
+    employer: Township of Enniskillen
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://www.enniskillen.ca/category/notices/
+    verified: false
+
+  - id: erin
+    employer: Town of Erin
+    level: town
+    type: adp
+    cid: 5d9aaa90-d2fa-4d27-afd3-61bb294d8dc9
+    verified: true
+
+  - id: espanola
+    employer: Town of Espanola
+    level: town
+    type: careers_page
+    url: https://www.espanola.ca/town-government/career-opportunities
+    verified: false
+
+  - id: essa
+    employer: Township of Essa
+    level: township
+    type: careers_page
+    url: https://www.essatownship.on.ca/business-employment/employment-and-volunteering/
+    verified: true
+
+  - id: essex-county
+    employer: Essex County
+    level: county
+    type: careers_page
+    url: https://www.countyofessex.ca/county-government/careers-and-volunteering/
+    verified: false
+
+  - id: essex-town
+    employer: Town of Essex
+    level: town
+    type: careers_page
+    url: https://www.essex.ca/town-hall/employment/
+    verified: false
+
+  - id: evanturel
+    employer: Township of Evanturel
+    level: township
+    type: careers_page
+    url: https://evanturel.com/index.asp?SEC=CB56CC67-1A8C-459D-887A-1C5E83DB6A58
+    verified: true
+
+  - id: fort-erie
+    employer: Town of Fort Erie
+    level: town
+    type: links
+    url: https://forterie.hiringplatform.com/list/careers
+    link_pattern: '/processes/[0-9a-f-]+\?'
+    context: .vidcruiter-job-item
+    verified: false
+
+  - id: fort-frances
+    employer: Town of Fort Frances
+    level: town
+    type: careers_page
+    url: https://www.fortfrances.ca/jobs
+    verified: true
+
+  - id: french-river
+    employer: Municipality of French River
+    level: township
+    type: careers_page
+    url: https://www.frenchriver.ca/employment-opportunities
+    verified: false
+
+  - id: front-of-yonge
+    employer: Township of Front of Yonge
+    level: township
+    type: careers_page
+    url: https://mallorytown.ca/employment-opportunities/
+    verified: false
+
+  - id: frontenac-county
+    employer: Frontenac County
+    level: county
+    type: careers_page
+    url: https://www.frontenaccounty.ca/government/careers/
+    skip: '^(Personal Support Worker|Dietary Aide|Cook|Ferry Operator|.* Care Paramedic)$'
+    verified: false
+
+  - id: frontenac-islands
+    employer: Township of Frontenac Islands
+    level: township
+    type: careers_page
+    url: https://www.frontenacislands.ca/township-services/careers/
+    verified: false
+
+  - id: gananoque
+    employer: Town of Gananoque
+    level: town
+    type: careers_page
+    url: https://www.gananoque.ca/town-hall/human-resources/employment-opportunities
+    verified: true
+
+  - id: georgian-bay
+    employer: Township of Georgian Bay
+    level: township
+    type: careers_page
+    url: https://www.gbtownship.ca/township-hall/employment/
+    verified: true
+
+  - id: georgian-bluffs
+    employer: Township of Georgian Bluffs
+    level: township
+    type: careers_page
+    url: https://www.georgianbluffs.ca/our-government/careers/
+    verified: true
+
+  - id: gillies
+    employer: Township of Gillies
+    level: township
+    type: careers_page
+    url: https://www.gilliestownship.com/our-government/careers/
+    verified: true
+
+  - id: goderich
+    employer: Town of Goderich
+    level: town
+    type: careers_page
+    url: https://www.goderich.ca/news/career-opportunities/
+    verified: true
+
+  - id: gordon-barrie-island
+    employer: Municipality of Gordon/Barrie Island
+    level: township
+    type: careers_page
+    url: https://www.gordonbarrieisland.ca/jobs/
+    verified: false
+
+  - id: gore-bay
+    employer: Town of Gore Bay
+    level: town
+    type: careers_page
+    url: https://www.gorebay.ca/our-government/career-opportunities/
+    verified: false
+
+  - id: grand-valley
+    employer: Town of Grand Valley
+    level: town
+    type: careers_page
+    url: https://www.townofgrandvalley.ca/municipal-government/employment/
+    verified: false
+
+  - id: gravenhurst
+    employer: Town of Gravenhurst
+    level: town
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5107TCOG/JobBoard/256b8483-67a3-4ffb-8e82-4d76e6a94e05
+    verified: true
+
+  - id: greater-madawaska
+    employer: Township of Greater Madawaska
+    level: township
+    type: careers_page
+    url: https://www.greatermadawaska.com/township/careers/
+    verified: false
+
+  - id: greater-napanee
+    employer: Town of Greater Napanee
+    level: town
+    type: careers_page
+    url: https://www.greaternapanee.com/town-hall/careers-and-volunteering/
+    verified: false
+
+  - id: greater-sudbury
+    employer: City of Greater Sudbury
+    level: city
+    type: careers_page
+    urls:
+      - https://www.greatersudbury.ca/city-hall/jobs-at-the-city/
+      - https://www.greatersudbury.ca/city-hall/jobs-at-the-city/career-opportunities/
+    verified: true
+
+  - id: greenstone
+    employer: Municipality of Greenstone
+    level: township
+    type: careers_page
+    url: https://www.greenstone.ca/our-government/careers
+    verified: true
+
+  - id: grey-county
+    employer: Grey County
+    level: county
+    type: dayforce
+    namespace: greycounty
+    verified: true
+
+  - id: grey-highlands
+    employer: Municipality of Grey Highlands
+    level: township
+    type: careers_page
+    url: https://www.greyhighlands.ca/your-government/career-opportunities/
+    verified: false
+
+  - id: grimsby
+    employer: Town of Grimsby
+    level: town
+    type: careers_page
+    urls:
+      - https://www.grimsby.ca/town-hall/careers/
+      - https://www.grimsby.ca/town-hall/careers/current-opportunities/
+    verified: true
+
+  - id: guelph
+    employer: City of Guelph
+    level: city   # partial: the main job board could not be reached
+    type: careers_page
+    url: https://guelph.ca/employment-careers/careers-jobs/part-time-and-seasonal/
+    skip: '^Crossing Guards$'
+    verified: false
+
+  - id: guelph-eramosa
+    employer: Township of Guelph/Eramosa
+    level: township
+    type: careers_page
+    url: https://www.get.on.ca/township-services/employment
+    verified: true
+
+  - id: haldimand-county
+    employer: Haldimand County
+    level: county
+    type: careers_page
+    urls:
+      - https://www.haldimandcounty.ca/news/job-postings/
+      - https://www.haldimandcounty.ca/government-administration/careers-and-volunteering/student-employment/
+    verified: true
+
+  - id: haliburton-county
+    employer: Haliburton County
+    level: county
+    type: careers_page
+    url: https://www.haliburtoncounty.ca/county-office/careers/
+    verified: false
+
+  - id: halton-hills
+    employer: Town of Halton Hills
+    level: town
+    type: dayforce
+    namespace: haltonhills
+    verified: true
+
+  - id: halton-region
+    employer: Halton Region
+    level: region
+    type: successfactors
+    base: https://careers.halton.ca
+    verified: true
+
+  - id: halton-featured
+    employer: Halton Region
+    level: region
+    type: careers_page           # executive and featured roles shown only on the front page
+    url: https://careers.halton.ca/
+    skip: '(?i)paramedic services'
+    verify_links: true
+    verified: true
+
+  - id: hanover
+    employer: Town of Hanover
+    level: town
+    type: careers_page
+    url: https://www.hanover.ca/council-government/careers
+    verified: false
+
+  - id: harley
+    employer: Township of Harley
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://harley.ca/
+    verified: false
+
+  - id: harris
+    employer: Township of Harris
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://harristownship.weebly.com/
+    verified: false
+
+  - id: hastings-county
+    employer: Hastings County
+    level: county
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5104CCOH/JobBoard/3bc4a2fd-51ca-4ae2-a6c0-8aabfc0f6788
+    verified: true
+
+  - id: hastings-highlands
+    employer: Municipality of Hastings Highlands
+    level: township
+    type: careers_page
+    url: https://www.hastingshighlands.ca/living-here/careers-and-volunteering/careers-with-hastings-highlands/
+    verified: true
+
+  - id: havelock-belmont-methuen
+    employer: Township of Havelock-Belmont-Methuen
+    level: township
+    type: careers_page
+    url: https://www.hbmtwp.ca/township-services/careers-and-volunteering/
+    verified: true
+
+  - id: hawkesbury
+    employer: Town of Hawkesbury
+    level: town
+    type: careers_page
+    url: https://www.hawkesbury.ca/en/careers
+    verified: true
+
+  - id: head
+    employer: 'Township of Head, Clara and Maria'
+    level: township
+    type: careers_page
+    url: http://townshipsofheadclaramaria.ca/careers
+    verified: false
+
+  - id: hearst
+    employer: Town of Hearst
+    level: town
+    type: careers_page
+    url: https://www.hearst.ca/en/town-hall/administration/employment-offers/
+    verified: false
+
+  - id: highlands-east
+    employer: Municipality of Highlands East
+    level: township
+    type: careers_page
+    url: https://www.highlandseast.ca/news-and-notices/?CategoryNames=Career+Opportunities&TagWhiteList=
+    verified: false
+
+  - id: hilliard
+    employer: Township of Hilliard
+    level: township
+    type: careers_page
+    urls:
+      - https://townshipofhilliard.ca/municipal-government/rfqs-and-rfps/
+      - https://townshipofhilliard.ca/news-and-notices/
+    verified: false
+
+  - id: hilton
+    employer: Township of Hilton
+    level: township
+    type: careers_page
+    url: https://www.hiltontownship.ca/news/job-postings/
+    verified: false
+
+  - id: hilton-beach
+    employer: Village of Hilton Beach
+    level: township
+    type: careers_page
+    url: https://hiltonbeach.com/notice-category/job-postings/
+    verified: true
+
+  - id: hornepayne
+    employer: Township of Hornepayne
+    level: township
+    type: careers_page
+    url: https://www.townshipofhornepayne.ca/our-government/job-opportunities/
+    verified: false
+
+  - id: horton
+    employer: Township of Horton
+    level: township
+    type: careers_page
+    url: https://www.hortontownship.ca/careers
+    verified: false
+
+  - id: howick
+    employer: Township of Howick
+    level: township
+    type: careers_page
+    url: https://www.howick.ca/township-services/employment-opportunities-in-howick
+    verified: true
+
+  - id: hudson
+    employer: Township of Hudson
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: http://hudson.ca/
+    verified: false
+
+  - id: huntsville
+    employer: Town of Huntsville
+    level: town
+    type: careers_page
+    url: https://www.huntsville.ca/news/careers/
+    verified: true
+
+  - id: huron-county
+    employer: Huron County
+    level: county
+    type: careers_page
+    url: https://www.huroncounty.ca/jobs/
+    verified: true
+
+  - id: huron-east
+    employer: Municipality of Huron East
+    level: township
+    type: careers_page
+    url: https://www.huroneast.com/your-government/job-opportunities/
+    verified: true
+
+  - id: huron-kinloss
+    employer: Township of Huron-Kinloss
+    level: township
+    type: careers_page
+    url: https://www.huronkinloss.com/town-hall/careers/
+    verified: false
+
+  - id: huron-shores
+    employer: Municipality of Huron Shores
+    level: township
+    type: careers_page
+    url: https://huronshores.ca/business/employment/
+    verified: false
+
+  - id: ignace
+    employer: Township of Ignace
+    level: township
+    type: careers_page
+    url: https://www.ignace.ca/town-hall/jobs-opportunities/jobs
+    verified: true
+
+  - id: innisfil
+    employer: Town of Innisfil
+    level: town
+    type: links
+    url: https://innisfil.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+    link_pattern: '(?i)hrsmart\.com/.*(?:viewDetail|JobDetail|jobId=|/Posting/view/)'
+    verified: true
+
+  - id: iroquois-falls
+    employer: Town of Iroquois Falls
+    level: town
+    type: careers_page
+    url: https://www.iroquoisfalls.com/council-administration/careers/
+    verified: true
+
+  - id: james
+    employer: Township of James
+    level: township
+    type: careers_page
+    url: https://elklake.ca/employment
+    verified: true
+
+  - id: jocelyn
+    employer: Township of Jocelyn
+    level: township
+    type: careers_page
+    url: https://jocelyn.ca/township-office/employment-opportunities/
+    verified: true
+
+  - id: johnson
+    employer: Township of Johnson
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://johnsontownship.ca/
+    verified: false
+
+  - id: joly
+    employer: Township of Joly
+    level: township
+    type: careers_page
+    url: https://townshipofjoly.com/government-joly-township/employment-opportunities/
+    verified: false
+
+  - id: kapuskasing
+    employer: Town of Kapuskasing
+    level: town
+    type: careers_page
+    url: https://www.kapuskasing.ca/council-administration/employment-opportunities/
+    verified: true
+
+  - id: kawartha-lakes
+    employer: City of Kawartha Lakes
+    level: city
+    type: taleo
+    org: CITYOFKA
+    cws: 37
+    verified: true
+
+  - id: kearney
+    employer: Town of Kearney
+    level: town
+    type: careers_page
+    url: https://www.townofkearney.ca/employment-opportunities
+    verified: true
+
+  - id: kenora
+    employer: City of Kenora
+    level: city
+    type: bamboohr
+    base: https://kenora.bamboohr.com
+    verified: true
+
+  - id: kerns
+    employer: Township of Kerns
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: http://kerns.ca/
+    verified: false
+
+  - id: killaloe
+    employer: 'Township of Killaloe, Hagarty and Richards'
+    level: township
+    type: careers_page
+    url: https://www.killaloe-hagarty-richards.ca/municipal-office/job-posting
+    verified: true
+
+  - id: killarney
+    employer: Municipality of Killarney
+    level: township
+    type: careers_page
+    url: https://www.municipalityofkillarney.ca/municipal-services/job-opportunities
+    verified: false
+
+  - id: kincardine
+    employer: Municipality of Kincardine
+    level: township
+    type: careers_page
+    url: https://www.kincardine.ca/our-services/careers/
+    verified: false
+
+  - id: king
+    employer: Township of King
+    level: township
+    type: careers_page
+    url: https://www.king.ca/employment
+    verified: true
+
+  - id: kingsville
+    employer: Town of Kingsville
+    level: town
+    type: links
+    url: https://townofkingsville.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: kirkland-lake
+    employer: Town of Kirkland Lake
+    level: town
+    type: careers_page
+    url: https://www.kirklandlake.ca/town_hall/career_opportunities
+    verified: false
+
+  - id: la-vallee
+    employer: Township of La Vallee
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://lavallee.ca/category/public-notices/
+    verified: false
+
+  - id: laird
+    employer: Township of Laird
+    level: township
+    type: careers_page
+    url: https://lairdtownship.ca/employment-opportunities/
+    verified: false
+
+  - id: lake-of-bays
+    employer: Township of Lake of Bays
+    level: township
+    type: careers_page
+    url: https://www.lakeofbays.on.ca/municipal-services/employment/
+    verified: false
+
+  - id: lake-of-the-woods
+    employer: Township of Lake of the Woods
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://www.lakeofthewoods.ca/category/public-notice/
+    verified: false
+
+  - id: lakeshore
+    employer: Municipality of Lakeshore
+    level: township
+    type: dayforce
+    namespace: lakeshore
+    verified: true
+
+  - id: lambton-shores
+    employer: Municipality of Lambton Shores
+    level: township
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5100COMLB/JobBoard/6de500a3-d10c-48fb-9d33-b96b97d7d17b
+    verified: true
+
+  - id: lanark-county
+    employer: Lanark County
+    level: county
+    type: careers_page
+    url: https://www.lanarkcounty.ca/working/careers/
+    verified: true
+
+  - id: lanark-highlands
+    employer: Township of Lanark Highlands
+    level: township
+    type: careers_page
+    urls:
+      - https://www.lanarkhighlands.ca/town-hall/employment-opportunities
+      - https://www.lanarkhighlands.ca/town-hall/employment-opportunities/casual-receptionist
+    verified: true
+
+  - id: larder-lake
+    employer: Township of Larder Lake
+    level: township
+    type: careers_page
+    url: https://www.larderlake.ca/municipal-services/careers/
+    verified: true
+
+  - id: lasalle
+    employer: Town of LaSalle
+    level: town
+    type: careers_page
+    url: https://www.lasalle.ca/town-hall/careers/
+    verified: false
+
+  - id: latchford
+    employer: Town of Latchford
+    level: town
+    type: careers_page
+    url: https://www.latchford.ca/our-government/employment-opportunities/
+    verified: false
+
+  - id: laurentian-hills
+    employer: Town of Laurentian Hills
+    level: town
+    type: careers_page
+    url: https://www.laurentianhills.ca/resources/job-opportunities/
+    verified: false
+
+  - id: laurentian-valley
+    employer: Township of Laurentian Valley
+    level: township
+    type: careers_page
+    url: https://www.lvtownship.ca/lv-government-services/careers/
+    verified: false
+
+  - id: leamington
+    employer: Municipality of Leamington
+    level: township
+    type: adp
+    cid: 1b5a89ec-9b9d-4cfe-afa6-d9c2e3278d41
+    verified: true
+
+  - id: leeds-and-grenville
+    employer: United Counties of Leeds and Grenville
+    level: county
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5002CULG/JobBoard/32c48e4b-90d1-4199-8e13-7849c2e3437c
+    verified: true
+
+  - id: leeds-and-the-thousand-islands
+    employer: Township of Leeds and the Thousand Islands
+    level: township
+    type: careers_page
+    url: https://www.leeds1000islands.ca/township-government/careers/
+    verified: false
+
+  - id: lincoln
+    employer: Town of Lincoln
+    level: town
+    type: careers_page
+    url: https://www.lincoln.ca/careers-volunteering
+    verified: true
+
+  - id: loyalist
+    employer: Township of Loyalist
+    level: township
+    type: careers_page
+    url: https://www.loyalist.ca/council-and-administration/careers/
+    verified: false
+
   - id: lucan-biddulph
     employer: Township of Lucan Biddulph
     level: township
-    type: links
+    type: careers_page
     url: https://www.lucanbiddulph.on.ca/town-hall/employment-careers
-    link_pattern: '(?i)/sites/default/files/.+\.pdf$'
-    enabled: false               # postings are plain text on the page, nothing to link to
     verified: false
 
-# Employers still to add. Run scripts/probe.py on these to see what they use.
-# (The first set of guessed URLs was mostly wrong; real careers links go here.)
-candidates:
-  - {name: Town of Oakville,          url: https://www.oakville.ca/town-hall/careers/}   # Taleo
-  - {name: City of Peterborough,      url: https://www.peterborough.ca/en/city-hall/careers.aspx}  # SuccessFactors
-  - {name: County of Simcoe,          url: https://www.simcoe.ca/careers}   # PDF postings + RSS
-  - {name: City of Cambridge,         url: https://www.cambridge.ca/en/your-city/careers.aspx}
-  - {name: City of Windsor,           url: https://www.citywindsor.ca/cityhall/Careers}
-  - {name: City of Kingston,          url: https://www.cityofkingston.ca/city-hall/careers}
+  - id: machin
+    employer: Township of Machin
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://www.visitmachin.com/p/local-notices
+    verified: false
+
+  - id: madawaska-valley
+    employer: Township of Madawaska Valley
+    level: township
+    type: careers_page
+    url: https://www.madawaskavalley.ca/your-local-government/employment-opportunities/
+    verified: false
+
+  - id: magnetawan
+    employer: Municipality of Magnetawan
+    level: township
+    type: careers_page
+    url: https://magnetawan.com/government/employment-opportunities
+    verified: true
+
+  - id: manitouwadge
+    employer: Township of Manitouwadge
+    level: township
+    type: careers_page
+    url: https://www.manitouwadge.ca/news/job-opportunities/
+    verified: false
+
+  - id: mapleton
+    employer: Township of Mapleton
+    level: township
+    type: careers_page
+    url: https://www.mapleton.ca/administration-and-town-hall/employment/
+    verified: false
+
+  - id: marathon
+    employer: Town of Marathon
+    level: town
+    type: careers_page
+    url: https://www.marathon.ca/town-hall/careers/
+    verified: false
+
+  - id: markham
+    employer: City of Markham
+    level: city
+    type: adp
+    cid: 04bf51f8-d2dd-4641-ba92-183522f6e8b3
+    verified: true
+
+  - id: markstay-warren
+    employer: Municipality of Markstay-Warren
+    level: township
+    type: careers_page
+    url: https://markstay-warren.ca/municipal-services/career-opportunities/
+    verified: true
+
+  - id: marmora-and-lake
+    employer: Municipality of Marmora and Lake
+    level: township
+    type: careers_page
+    url: https://marmoraandlake.ca/careersandvolunteeropportunities
+    verified: true
+
+  - id: matachewan
+    employer: Township of Matachewan
+    level: township
+    type: careers_page
+    url: https://www.matachewan.com/jobs/
+    verified: false
+
+  - id: mattawa
+    employer: Town of Mattawa
+    level: town
+    type: careers_page
+    url: https://www.mattawa.ca/en/your-government/employment-opportunities
+    verified: false
+
+  - id: mattawan
+    employer: Municipality of Mattawan
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://mattawan.ca/
+    verified: false
+
+  - id: mattice-val-cote
+    employer: Township of Mattice-Val Côté
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.matticevalcote.ca/
+    verified: false
+
+  - id: mcdougall
+    employer: Township of McDougall
+    level: township
+    type: careers_page
+    url: https://www.mcdougall.ca/p/employment-opportunities
+    verified: false
+
+  - id: mcgarry
+    employer: Township of McGarry
+    level: township
+    type: careers_page
+    url: https://mcgarry.ca/employment-opportunities
+    verified: false
+
+  - id: mckellar
+    employer: Township of McKellar
+    level: township
+    type: careers_page
+    url: https://www.mckellar.ca/your-township/employment-opportunities
+    verified: true
+
+  - id: mcmurrich-monteith
+    employer: Township of McMurrich/Monteith
+    level: township
+    type: careers_page
+    url: https://www.mcmurrichmonteith.com/opportunities
+    verified: false
+
+  - id: mcnab-braeside
+    employer: Township of McNab/Braeside
+    level: township
+    type: careers_page
+    urls:
+      - https://www.mcnabbraeside.com/municipal-services/opportunities/
+      - https://www.mcnabbraeside.com/municipal-services/opportunities/job-postings/
+    verified: false
+
+  - id: meaford
+    employer: Municipality of Meaford
+    level: township
+    type: careers_page
+    url: https://www.meaford.ca/careers/
+    verified: true
+
+  - id: melancthon
+    employer: Township of Melancthon
+    level: township
+    type: careers_page
+    url: https://melancthontownship.ca/municipal-services/employment-opportunity/
+    verified: false
+
+  - id: merrickville-wolford
+    employer: Village of Merrickville-Wolford
+    level: township
+    type: careers_page
+    url: https://www.merrickville-wolford.ca/governance/career-opportunities
+    verified: true
+
+  - id: middlesex-centre
+    employer: Municipality of Middlesex Centre
+    level: township
+    type: dayforce
+    namespace: middlesex
+    verified: false
+
+  - id: midland
+    employer: Town of Midland
+    level: town
+    type: adp
+    cid: b3dc7fb4-546d-4c57-a2f4-0ab75313ff85
+    verified: false
+
+  - id: milton
+    employer: Town of Milton
+    level: town
+    type: workday
+    url: https://milton.wd10.myworkdayjobs.com/TownOfMilton
+    verified: true
+
+  - id: minden-hills
+    employer: Township of Minden Hills
+    level: township
+    type: careers_page
+    urls:
+      - https://www.mindenhills.ca/news/career-opportunities/
+      - https://www.mindenhills.ca/your-municipal-government/careers/
+    verified: true
+
+  - id: minto
+    employer: Town of Minto
+    level: town
+    type: careers_page
+    url: https://www.town.minto.on.ca/government/careers
+    verified: false
+
+  - id: mississippi-mills
+    employer: Municipality of Mississippi Mills
+    level: township
+    type: careers_page
+    url: https://www.mississippimills.ca/municipal-hall/jobs/
+    verified: false
+
+  - id: mono
+    employer: Town of Mono
+    level: town
+    type: careers_page
+    url: https://townofmono.com/jobs
+    verified: true
+
+  - id: montague
+    employer: Township of Montague
+    level: township
+    type: careers_page
+    url: https://www.montaguetownship.ca/government/media-centre/employment-opportunities
+    verified: false
+
+  - id: moosonee
+    employer: Town of Moosonee
+    level: town
+    type: careers_page
+    url: http://www.moosonee.ca/careers/
+    verified: true
+
+  - id: morley
+    employer: Township of Morley
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://townshipofmorley.ca/public-notices/
+    verified: false
+
+  - id: morris-turnberry
+    employer: Municipality of Morris-Turnberry
+    level: township
+    type: careers_page
+    url: https://morristurnberry.ca/government/employment
+    verified: false
+
+  - id: mulmur
+    employer: Township of Mulmur
+    level: township
+    type: careers_page
+    url: https://mulmur.ca/work/employment
+    verified: true
+
+  - id: muskoka
+    employer: District of Muskoka
+    level: region
+    type: ukg
+    url: https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d
+    verified: true
+
+  - id: muskoka-lakes
+    employer: Township of Muskoka Lakes
+    level: township
+    type: careers_page
+    url: https://www.muskokalakes.ca/township-hall/careers/
+    verified: false
+
+  - id: nairn-and-hyman
+    employer: Township of Nairn and Hyman
+    level: township
+    type: careers_page
+    url: https://nairncentre.ca/municipal-services/job-opportunities/
+    verified: false
+
+  - id: neebing
+    employer: Municipality of Neebing
+    level: township
+    type: careers_page
+    url: https://www.neebing.org/your-local-government/careers/
+    verified: false
+
+  - id: new-tecumseth
+    employer: Town of New Tecumseth
+    level: town
+    type: njoyn
+    base: https://tecumseth.njoyn.com/CL3
+    clid: 56628
+    verified: true
+
+  - id: newbury
+    employer: Village of Newbury
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.newbury.ca/
+    verified: false
+
+  - id: newmarket
+    employer: Town of Newmarket
+    level: town
+    type: links
+    url: https://newmarket.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+    link_pattern: '(?i)hrsmart\.com/.*(?:viewDetail|JobDetail|jobId=|/Posting/view/)'
+    verified: true
+
+  - id: niagara-falls
+    employer: City of Niagara Falls
+    level: city
+    type: workday
+    url: https://niagarafalls.wd10.myworkdayjobs.com/CNF
+    verified: true
+
+  - id: niagara-on-the-lake
+    employer: Town of Niagara-on-the-Lake
+    level: town
+    type: careers_page
+    url: https://www.notl.com/apply-job
+    verified: true
+
+  - id: nipigon
+    employer: Township of Nipigon
+    level: township
+    type: careers_page
+    url: https://www.nipigon.net/invest-grow/business-development/employment-opportunities
+    verified: true
+
+  - id: nipissing
+    employer: Township of Nipissing
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://nipissingtownship.com/
+    verified: false
+
+  - id: norfolk-county
+    employer: Norfolk County
+    level: county
+    type: workable
+    account: norfolk-county
+    verified: true
+
+  - id: north-algona-wilberforce
+    employer: Township of North Algona Wilberforce
+    level: township
+    type: careers_page
+    url: https://nalgonawil.com/opportunities-tenders/
+    verified: true
+
+  - id: north-bay
+    employer: City of North Bay
+    level: city
+    type: careers_page
+    url: https://northbay.ca/city-government/careers/
+    verified: true
+
+  - id: north-dumfries
+    employer: Township of North Dumfries
+    level: township
+    type: careers_page
+    url: https://www.northdumfries.ca/township-services/employment-opportunities-and-volunteering/
+    verified: true
+
+  - id: north-dundas
+    employer: Township of North Dundas
+    level: township
+    type: careers_page
+    url: https://www.northdundas.com/community-recreation/career-opportunities
+    verified: true
+
+  - id: north-frontenac
+    employer: Township of North Frontenac
+    level: township
+    type: careers_page
+    url: https://www.northfrontenac.com/township-services/careers-and-volunteering/
+    verified: false
+
+  - id: north-glengarry
+    employer: Township of North Glengarry
+    level: township
+    type: careers_page
+    url: https://www.northglengarry.ca/working-here/careers/
+    verified: true
+
+  - id: north-grenville
+    employer: Municipality of North Grenville
+    level: township
+    type: careers_page
+    url: https://www.northgrenville.ca/council-government/municipal-government/careers
+    verified: false
+
+  - id: north-huron
+    employer: Township of North Huron
+    level: township
+    type: careers_page
+    url: https://www.northhuron.ca/municipal-government/careers/
+    verified: true
+
+  - id: north-kawartha
+    employer: Township of North Kawartha
+    level: township
+    type: careers_page
+    url: https://www.northkawartha.ca/living-here/employment-and-volunteer-opportunities/
+    verified: false
+
+  - id: north-middlesex
+    employer: Municipality of North Middlesex
+    level: township
+    type: careers_page
+    url: https://www.northmiddlesex.on.ca/careers
+    verified: true
+
+  - id: north-perth
+    employer: Municipality of North Perth
+    level: township
+    type: adp
+    cid: 0939b7ee-dace-4f4a-8077-8b915b316ffc
+    verified: true
+
+  - id: north-stormont
+    employer: Township of North Stormont
+    level: township
+    type: careers_page
+    urls:
+      - https://www.northstormont.ca/work-with-us
+      - https://www.northstormont.ca/council-administration/employment-opportunities/apply-now-mechanic-township-north-stormont-public
+    verified: true
+
+  - id: northeastern-manitoulin-and-the-islands
+    employer: Town of Northeastern Manitoulin and The Islands
+    level: town
+    type: careers_page
+    url: https://www.townofnemi.on.ca/p/employment
+    verified: false
+
+  - id: northern-bruce-peninsula
+    employer: Municipality of Northern Bruce Peninsula
+    level: township
+    type: careers_page
+    url: https://www.northbrucepeninsula.ca/government/employment-opportunities/
+    verified: false
+
+  - id: northumberland-county
+    employer: Northumberland County
+    level: county
+    type: careers_page
+    url: https://northumberland.ca/county-government/careers/
+    verified: true
+
+  - id: norwich
+    employer: Township of Norwich
+    level: township
+    type: careers_page
+    url: https://www.norwich.ca/our-township/employment/
+    verified: true
+
+  - id: oakville
+    employer: Town of Oakville
+    level: town
+    type: taleo
+    org: TOWNOFOA
+    cws: 45
+    verified: true
+
+  - id: oconnor
+    employer: Township of O’Connor
+    level: township
+    type: careers_page
+    url: https://www.oconnortownship.ca/careers
+    verified: true
+
+  - id: oil-springs
+    employer: Village of Oil Springs
+    level: township
+    type: careers_page
+    url: https://www.oilsprings.ca/municipal-office/employment-opportunities/
+    verified: false
+
+  - id: oliver-paipoonge
+    employer: Municipality of Oliver Paipoonge
+    level: township
+    type: careers_page
+    url: https://oliverpaipoonge.ca/municipal-office/employment/
+    verified: false
+
+  - id: opasatika
+    employer: Township of Opasatika
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.opasatika.net/
+    verified: false
+
+  - id: orangeville
+    employer: Town of Orangeville
+    level: town
+    type: dayforce
+    namespace: orangeville
+    verified: true
+
+  - id: orillia
+    employer: City of Orillia
+    level: city
+    type: links
+    url: https://orillia.hiringplatform.ca/list/careers
+    link_pattern: '/processes/[0-9a-f-]+\?'
+    context: .vidcruiter-job-item
+    verified: true
+
+  - id: oro-medonte
+    employer: Township of Oro-Medonte
+    level: township
+    type: adp
+    cid: 9f2305d4-136e-4d59-8ca5-961997f27eb5
+    cc_id: 19000101_000001
+    verified: false
+
+  - id: oro-medonte-2
+    employer: Township of Oro-Medonte
+    level: township
+    type: adp
+    cid: 9f2305d4-136e-4d59-8ca5-961997f27eb5
+    cc_id: 9200685307538_2
+    verified: false
+
+  - id: oro-medonte-3
+    employer: Township of Oro-Medonte
+    level: township
+    type: adp
+    cid: 9f2305d4-136e-4d59-8ca5-961997f27eb5
+    cc_id: 9200720014078_2
+    verified: false
+
+  - id: oshawa
+    employer: City of Oshawa
+    level: city
+    type: njoyn
+    base: https://cityofoshawa.njoyn.com/CL
+    clid: 126638
+    verified: true
+
+  - id: otonabee-south-monaghan
+    employer: Township of Otonabee-South Monaghan
+    level: township
+    type: careers_page
+    url: https://www.osmtownship.ca/municipal-services/career-volunteer-opportunities/
+    verified: false
+
+  - id: owen-sound
+    employer: City of Owen Sound
+    level: city
+    type: careers_page
+    url: https://www.owensound.ca/city-government/careers/
+    verified: false
+
+  - id: papineau-cameron
+    employer: Township of Papineau-Cameron
+    level: township
+    type: careers_page
+    url: http://papineaucameron.ca/employment-opportunities/
+    verified: false
+
+  - id: parry-sound
+    employer: Town of Parry Sound
+    level: town
+    type: careers_page
+    url: https://www.parrysound.ca/government/employment-opportunities/
+    verified: true
+
+  - id: pelee
+    employer: Township of Pelee
+    level: township
+    type: careers_page
+    url: https://www.pelee.org/municipality/employment/
+    verified: true
+
+  - id: pelham
+    employer: Town of Pelham
+    level: town
+    type: careers_page
+    url: https://www.pelham.ca/pelham-government/careers/
+    verified: true
+
+  - id: pembroke
+    employer: City of Pembroke
+    level: city
+    type: careers_page
+    url: https://www.pembroke.ca/city-government/careers/
+    verified: true
+
+  - id: penetanguishene
+    employer: Town of Penetanguishene
+    level: town
+    type: adp
+    cid: 58364102-bf29-4c81-ba6b-3f929ecc8fb7
+    cc_id: 9201111269085_2
+    verified: true
+
+  - id: perry
+    employer: Township of Perry
+    level: township
+    type: careers_page
+    url: https://townshipofperry.ca/employment-opportunities/
+    verified: false
+
+  - id: perth-east
+    employer: Township of Perth East
+    level: township
+    type: links
+    url: https://townshipofpertheast.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: perth-south
+    employer: Township of Perth South
+    level: township
+    type: careers_page
+    url: https://www.perthsouth.ca/township-office/careers-and-employment/
+    verified: false
+
+  - id: perth-town
+    employer: Town of Perth
+    level: town
+    type: careers_page
+    url: https://www.perth.ca/our-government/employment-opportunities/
+    verified: true
+
+  - id: petawawa
+    employer: Town of Petawawa
+    level: town
+    type: careers_page
+    url: https://petawawa.ca/category/careers/
+    verified: false
+
+  - id: peterborough-city
+    employer: City of Peterborough
+    level: city
+    type: careers_page
+    url: https://www.peterborough.ca/council-city-hall/careers/
+    verified: true
+
+  - id: peterborough-county
+    employer: Peterborough County
+    level: county
+    type: links
+    url: https://peterboroughcounty.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: petrolia
+    employer: Town of Petrolia
+    level: town
+    type: careers_page
+    url: https://town.petrolia.on.ca/town-hall/employment/
+    verified: false
+
+  - id: pickering
+    employer: City of Pickering
+    level: city
+    type: careers_page
+    url: https://www.pickering.ca/council-city-administration/employment-opportunities/
+    verified: true
+
+  - id: pickle-lake
+    employer: Township of Pickle Lake
+    level: township
+    type: careers_page
+    url: https://picklelake.ca/employment-opportunities/
+    verified: false
+
+  - id: plummer-additional
+    employer: Township of Plummer Additional
+    level: township
+    type: careers_page
+    url: https://plummertownship.ca/township-office/employment-opportunities/
+    verified: false
+
+  - id: plympton-wyoming
+    employer: Town of Plympton-Wyoming
+    level: town
+    type: careers_page
+    url: https://www.plympton-wyoming.com/municipal-office/careers-and-volunteering/
+    verified: true
+
+  - id: point-edward
+    employer: Village of Point Edward
+    level: township
+    type: careers_page
+    url: https://www.villageofpointedward.com/municipal-office/tenders-job-postings
+    verified: true
+
+  - id: port-colborne
+    employer: City of Port Colborne
+    level: city
+    type: workday
+    url: https://portcolborne.wd10.myworkdayjobs.com/CPC
+    verified: true
+
+  - id: port-hope
+    employer: Municipality of Port Hope
+    level: township
+    type: careers_page
+    url: https://www.porthope.ca/your-municipal-government/careers
+    verified: false
+
+  - id: powassan
+    employer: Municipality of Powassan
+    level: township
+    type: careers_page
+    url: https://www.powassan.net/your-municipal-government/employment/
+    verified: true
+
+  - id: prescott
+    employer: Town of Prescott
+    level: town
+    type: careers_page
+    url: https://www.prescott.ca/town-hall/career-opportunities/
+    verified: true
+
+  - id: prescott-and-russell
+    employer: United Counties of Prescott and Russell
+    level: county
+    type: careers_page
+    url: https://www.prescott-russell.on.ca/travailler/offres_demploi
+    verified: false
+
+  - id: prince
+    employer: Township of Prince
+    level: township
+    type: careers_page
+    url: https://www.princetownship.ca/join-our-team.html
+    verified: true
+
+  - id: prince-edward-county
+    employer: Prince Edward County
+    level: county
+    type: careers_page
+    url: https://www.thecounty.ca/residents/employment/
+    verified: true
+
+  - id: puslinch
+    employer: Township of Puslinch
+    level: township
+    type: careers_page
+    url: https://puslinch.ca/doing-business/careers/
+    verified: true
+
+  - id: rainy-river
+    employer: Town of Rainy River
+    level: town
+    type: careers_page
+    url: https://www.rainyriver.ca/en/your-government/employment-tenders-rfps
+    verified: true
+
+  - id: ramara
+    employer: Township of Ramara
+    level: township
+    type: careers_page
+    url: https://www.ramara.ca/municipal-office/employment-opportunities/
+    verified: false
+
+  - id: red-lake
+    employer: Municipality of Red Lake
+    level: township
+    type: careers_page
+    url: http://www.red-lake.com/our-government/jobs/
+    verified: true
+
+  - id: red-rock
+    employer: Township of Red Rock
+    level: township
+    type: careers_page
+    url: https://redrocktownship.com/community/employment-opportunities/
+    verified: false
+
+  - id: renfrew-county
+    employer: Renfrew County
+    level: county
+    type: careers_page
+    url: https://www.countyofrenfrew.on.ca/county-government/careers/
+    verified: true
+
+  - id: renfrew-town
+    employer: Town of Renfrew
+    level: town
+    type: careers_page
+    url: https://www.renfrew.ca/en/town-hall/careers
+    verified: false
+
+  - id: richmond-hill
+    employer: City of Richmond Hill
+    level: city
+    type: successfactors
+    base: https://jobs.richmondhill.ca
+    verified: true
+
+  - id: rideau-lakes
+    employer: Township of Rideau Lakes
+    level: township
+    type: careers_page
+    url: https://www.rideaulakes.ca/municipal-government/careers
+    verified: true
+
+  - id: russell
+    employer: Township of Russell
+    level: township
+    type: ukg
+    url: https://recruiting.ultipro.ca/TOW5103TORL/JobBoard/bdfdfd4d-71a2-4d16-b666-de17f169c72b
+    verified: true
+
+  - id: ryerson
+    employer: Township of Ryerson
+    level: township
+    type: careers_page
+    url: https://www.ryersontownship.ca/town-hall/employment-opportunities
+    verified: true
+
+  - id: sables-spanish-rivers
+    employer: Township of Sables-Spanish Rivers
+    level: township
+    type: careers_page
+    url: https://www.sables-spanish.ca/employment-opportunities/
+    verified: false
+
+  - id: saugeen-shores
+    employer: Town of Saugeen Shores
+    level: town
+    type: links
+    url: https://saugeenshores.hiringplatform.ca/list/careers
+    link_pattern: '/processes/[0-9a-f-]+\?'
+    context: .vidcruiter-job-item
+    verified: true
+
+  - id: sault-ste-marie
+    employer: City of Sault Ste. Marie
+    level: city
+    type: careers_page
+    url: https://saultstemarie.ca/work/employment/
+    verified: true
+
+  - id: schreiber
+    employer: Township of Schreiber
+    level: township
+    type: careers_page
+    url: https://schreiber.ca/municipal-job-postings/
+    verified: true
+
+  - id: scugog
+    employer: Township of Scugog
+    level: township
+    type: careers_page
+    url: https://www.scugog.ca/council-and-administration/careers-and-volunteering/current-opportunities/
+    verified: true
+
+  - id: seguin
+    employer: Township of Seguin
+    level: township
+    type: careers_page
+    url: https://www.seguin.ca/employment
+    verified: true
+
+  - id: selwyn
+    employer: Township of Selwyn
+    level: township
+    type: careers_page
+    url: https://www.selwyntownship.ca/employment/
+    verified: false
+
+  - id: severn
+    employer: Township of Severn
+    level: township
+    type: careers_page
+    url: https://www.severn.ca/our-government/job-postings/
+    verified: true
+
+  - id: shelburne
+    employer: Town of Shelburne
+    level: town
+    type: careers_page
+    url: https://www.shelburne.ca/town-hall/career-opportunities-employment-information/
+    verified: false
+
+  - id: shuniah
+    employer: Municipality of Shuniah
+    level: township
+    type: careers_page
+    url: https://www.shuniah.org/documents/employment/
+    verified: false
+
+  - id: simcoe-county
+    employer: Simcoe County
+    level: county
+    type: links
+    url: https://simcoe.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+    link_pattern: '(?i)hrsmart\.com/.*(?:viewDetail|JobDetail|jobId=|/Posting/view/)'
+    verified: true
+
+  - id: sioux-lookout
+    employer: Municipality of Sioux Lookout
+    level: township
+    type: careers_page
+    url: https://www.siouxlookout.ca/join-our-team
+    verified: true
+
+  - id: sioux-narrows-nestor-falls
+    employer: Township of Sioux Narrows-Nestor Falls
+    level: township   # no careers page; watches the home page
+    type: careers_page
+    url: https://www.snnf.ca/
+    verified: false
+
+  - id: smiths-falls
+    employer: Town of Smiths Falls
+    level: town
+    type: careers_page
+    url: https://www.smithsfalls.ca/council-administration/careers/
+    verified: false
+
+  - id: smooth-rock-falls
+    employer: Town of Smooth Rock Falls
+    level: town
+    type: careers_page
+    url: https://smoothrockfalls.ca/municipal/careers/
+    verified: true
+
+  - id: south-algonquin
+    employer: Township of South Algonquin
+    level: township
+    type: careers_page
+    url: https://www.southalgonquin.ca/article/employment/
+    verified: false
+
+  - id: south-bruce
+    employer: Municipality of South Bruce
+    level: township
+    type: careers_page
+    url: https://www.southbruce.ca/careers/
+    verified: true
+
+  - id: south-bruce-peninsula
+    employer: Town of South Bruce Peninsula
+    level: town
+    type: careers_page
+    url: https://southbrucepeninsula.com/about-south-bruce-peninsula/town-information/careers/
+    verified: false
+
+  - id: south-dundas
+    employer: Municipality of South Dundas
+    level: township
+    type: careers_page
+    url: https://www.southdundas.com/municipal-centre/job-opportunities
+    verified: false
+
+  - id: south-frontenac
+    employer: Township of South Frontenac
+    level: township
+    type: careers_page
+    urls:
+      - https://www.southfrontenac.net/our-government/careers-with-south-frontenac/
+      - https://www.southfrontenac.net/studentjobs
+    verified: true
+
+  - id: south-glengarry
+    employer: Township of South Glengarry
+    level: township
+    type: careers_page
+    url: https://www.southglengarry.com/municipal-services/careers/
+    verified: true
+
+  - id: south-huron
+    employer: Municipality of South Huron
+    level: township
+    type: careers_page
+    url: https://www.southhuron.ca/government/careers-and-volunteer-opportunities/
+    verified: false
+
+  - id: south-river
+    employer: Village of South River
+    level: township
+    type: careers_page
+    url: https://southriver.ca/en/municipal-information/job-opportunities
+    verified: true
+
+  - id: south-stormont
+    employer: Township of South Stormont
+    level: township
+    type: careers_page
+    url: https://www.southstormont.ca/your-local-government/careers/
+    verified: true
+
+  - id: south-west-oxford
+    employer: Township of South-West Oxford
+    level: township
+    type: careers_page
+    url: https://www.swox.org/township-services/careers/
+    verified: true
+
+  - id: southgate
+    employer: Township of Southgate
+    level: township
+    type: careers_page
+    urls:
+      - https://www.southgate.ca/current-opportunities/
+      - https://www.southgate.ca/current-opportunities/employment-opportunities/
+    verified: true
+
+  - id: southwest-middlesex
+    employer: Municipality of Southwest Middlesex
+    level: township
+    type: careers_page
+    url: https://www.southwestmiddlesex.ca/administration/structure/menus/main-navigation/join-our-team
+    verified: false
+
+  - id: spanish
+    employer: Town of Spanish
+    level: town
+    type: careers_page
+    url: https://www.townofspanish.com/town-hall/employment-and-volunteer-opportunites/
+    verified: false
+
+  - id: springwater
+    employer: Township of Springwater
+    level: township
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3
+    verified: true
+
+  - id: st-catharines
+    employer: City of St. Catharines
+    level: city
+    type: taleo
+    org: COSC
+    cws: 37
+    verified: true
+
+  - id: st-charles
+    employer: Municipality of St.-Charles
+    level: township
+    type: careers_page
+    url: https://stcharlesontario.ca/municipality/employment/
+    verified: false
+
+  - id: st-joseph
+    employer: Township of St. Joseph
+    level: township
+    type: careers_page
+    url: https://stjosephtownship.com/jobs/
+    verified: false
+
+  - id: stirling-rawdon
+    employer: Township of Stirling-Rawdon
+    level: township
+    type: careers_page
+    url: https://www.stirling-rawdon.com/township-government/careers/
+    verified: false
+
+  - id: stone-mills
+    employer: Township of Stone Mills
+    level: township
+    type: careers_page
+    url: https://www.stonemills.com/our-government/careers/
+    verified: false
+
+  - id: stormont
+    employer: 'United Counties of Stormont, Dundas and Glengarry'
+    level: county
+    type: careers_page
+    url: https://www.sdgcounties.ca/work-with-us
+    verified: false
+
+  - id: strong
+    employer: Township of Strong
+    level: township
+    type: careers_page
+    url: https://www.strongtownship.com/local-government/employment-opportunities/
+    verified: false
+
+  - id: sundridge
+    employer: Village of Sundridge
+    level: township
+    type: careers_page
+    url: https://www.sundridge.ca/jobs
+    verified: false
+
+  - id: tarbutt
+    employer: Township of Tarbutt
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://tarbutt.ca/notices/
+    verified: false
+
+  - id: tay
+    employer: Township of Tay
+    level: township
+    type: careers_page
+    url: https://www.tay.ca/municipal-government/employment/
+    verified: true
+
+  - id: tay-valley
+    employer: Township of Tay Valley
+    level: township
+    type: careers_page
+    url: https://www.tayvalleytwp.ca/municipal-government/career-opportunities/
+    verified: true
+
+  - id: tecumseh
+    employer: Town of Tecumseh
+    level: town
+    type: dayforce
+    namespace: tecumseh
+    board: Employment-Opportunities
+    verified: false
+
+  - id: tehkummah
+    employer: Township of Tehkummah
+    level: township   # no careers page; watches the notices page
+    type: careers_page
+    url: https://tehkummah.ca/notices/
+    verified: false
+
+  - id: temiskaming-shores
+    employer: City of Temiskaming Shores
+    level: city
+    type: careers_page
+    url: https://www.temiskamingshores.ca/news/employment-opportunities/
+    verified: true
+
+  - id: terrace-bay
+    employer: Township of Terrace Bay
+    level: township
+    type: careers_page
+    url: https://www.terracebay.ca/living-here/community/employment-opportunities/
+    verified: true
+
+  - id: thames-centre
+    employer: Municipality of Thames Centre
+    level: township
+    type: careers_page
+    url: https://www.thamescentre.on.ca/council-and-administration/employment-opportunities/
+    verified: false
+
+  - id: the-archipelago
+    employer: Township of The Archipelago
+    level: township
+    type: careers_page
+    url: https://www.thearchipelago.on.ca/employment-opportunities
+    verified: false
+
+  - id: the-blue-mountains
+    employer: Town of The Blue Mountains
+    level: town
+    type: dayforce
+    namespace: thebluemtns
+    verified: true
+
+  - id: the-nation-municipality
+    employer: The Nation Municipality
+    level: township
+    type: careers_page
+    url: https://www.nationmun.ca/town-hall/careers
+    verified: false
+
+  - id: the-north-shore
+    employer: Township of The North Shore
+    level: township
+    type: careers_page
+    url: https://townshipofthenorthshore.ca/governing/employment/
+    verified: true
+
+  - id: thessalon
+    employer: Town of Thessalon
+    level: town
+    type: careers_page
+    url: https://thessalon.ca/council-and-government/employment-opportunities/
+    verified: true
+
+  - id: thorold
+    employer: City of Thorold
+    level: city
+    type: careers_page
+    url: https://www.thorold.ca/council-administration/jobs/
+    verified: false
+
+  - id: thunder-bay
+    employer: City of Thunder Bay
+    level: city   # partial: the main job board could not be reached
+    type: careers_page
+    url: https://www.thunderbay.ca/city-hall/jobs/recreation-and-culture-jobs/
+    verified: true
+
+  - id: timmins
+    employer: City of Timmins
+    level: city
+    type: links
+    url: https://www.timmins.ca/blog/one.aspx?portalId=14995344     # the feed behind its careers page
+    link_pattern: 'portletAction=viewpost'
+    home: https://www.timmins.ca/our_services/news_and_alerts/current_career_opportunities
+    verified: true
+
+  - id: tiny
+    employer: Township of Tiny
+    level: township
+    type: careers_page
+    urls:
+      - https://www.tiny.ca/township-hall/employment-opportunities
+      - https://www.tiny.ca/township-hall/employment-opportunities/seasonal-positions-spring-and-summer-2027
+    verified: true
+
+  - id: trent-hills
+    employer: Municipality of Trent Hills
+    level: township
+    type: careers_page
+    url: https://www.trenthills.ca/council-administration/jobs-and-volunteering/
+    verified: true
+
+  - id: trent-lakes
+    employer: Municipality of Trent Lakes
+    level: township
+    type: careers_page
+    url: https://www.trentlakes.ca/government/careers-and-volunteering/
+    verified: true
+
+  - id: tweed
+    employer: Municipality of Tweed
+    level: township
+    type: careers_page
+    url: https://www.tweed.ca/bidopportunitiesc12
+    verified: true
+
+  - id: val-rita-harty
+    employer: Township of Val Rita-Harty
+    level: township
+    type: careers_page
+    url: https://valharty.ca/municipality/careers/
+    verified: false
+
+  - id: wainfleet
+    employer: Township of Wainfleet
+    level: township
+    type: careers_page
+    url: https://www.wainfleet.ca/careers
+    verified: false
+
+  - id: wasaga-beach
+    employer: Town of Wasaga Beach
+    level: town
+    type: careers_page
+    url: https://www.wasagabeach.com/our-organization/careers/
+    verified: false
+
+  - id: wawa
+    employer: Municipality of Wawa
+    level: township
+    type: careers_page
+    url: https://www.wawa.cc/your-government/employment-opportunities/
+    verified: true
+
+  - id: welland
+    employer: City of Welland
+    level: city
+    type: avanti
+    base: https://welland.myavanti.ca/careers
+    verified: true
+
+  - id: wellesley
+    employer: Township of Wellesley
+    level: township
+    type: careers_page
+    url: https://www.wellesley.ca/council-and-administration/careers/
+    verified: false
+
+  - id: wellington-county
+    employer: Wellington County
+    level: county
+    type: successfactors
+    base: https://careers.wellington.ca
+    verified: true
+
+  - id: wellington-north
+    employer: Township of Wellington North
+    level: township
+    type: careers_page
+    url: https://www.wellington-north.com/government/employment-opportunities
+    verified: false
+
+  - id: west-grey
+    employer: Municipality of West Grey
+    level: township
+    type: careers_page
+    url: https://www.westgrey.com/municipal-government/careers/
+    verified: true
+
+  - id: west-lincoln
+    employer: Township of West Lincoln
+    level: township
+    type: careers_page
+    url: https://www.westlincoln.ca/township-office/jobs/
+    verified: true
+
+  - id: west-nipissing
+    employer: Municipality of West Nipissing
+    level: township
+    type: careers_page
+    url: https://www.westnipissing.ca/town-hall/employment/
+    verified: true
+
+  - id: west-perth
+    employer: Municipality of West Perth
+    level: township
+    type: careers_page
+    url: https://www.westperth.com/government-administration/careers-and-volunteering/
+    verified: true
+
+  - id: westport
+    employer: Village of Westport
+    level: township
+    type: careers_page
+    url: https://villageofwestport.ca/employment-opportunities/
+    verified: false
+
+  - id: whitby
+    employer: Town of Whitby
+    level: town
+    type: workday
+    url: https://whitby.wd10.myworkdayjobs.com/EXT
+    verified: true
+
+  - id: white-river
+    employer: Township of White River
+    level: township
+    type: careers_page
+    url: https://www.whiteriver.ca/employment-opportunities
+    verified: true
+
+  - id: whitestone
+    employer: Municipality of Whitestone
+    level: township
+    type: careers_page
+    url: https://www.whitestone.ca/p/employment-opportunities
+    verified: true
+
+  - id: whitewater-region-township
+    employer: Township of Whitewater Region
+    level: region
+    type: careers_page
+    url: https://www.whitewaterregion.ca/services/employment-opportunities/
+    verified: true
+
+  - id: wilmot
+    employer: Township of Wilmot
+    level: township
+    type: careers_page
+    url: https://www.wilmot.ca/township-office/jobs-and-volunteering/job-opportunities/
+    verified: true
+
+  - id: windsor
+    employer: City of Windsor
+    level: city
+    type: links
+    url: https://cityofwindsor.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: 'li:has(.fa-map-marker)'
+      department: 'li:has(.fa-sitemap)'
+    verified: true
+
+  - id: woolwich
+    employer: Township of Woolwich
+    level: township
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5109CTWO/JobBoard/b189ae55-adcb-417a-b7ce-318b7d198f81
+    verified: true
+
+  - id: zorra
+    employer: Township of Zorra
+    level: township
+    type: careers_page
+    url: https://www.zorra.ca/our-township/employment/
+    verified: true
+
+# Employers that can't be covered automatically. Shown on the page so they can be
+# checked by hand. Never work around a CAPTCHA or bot check to fill one of these.
+gaps:
+  - {employer: AMO job bank, url: https://www.amo.on.ca/, reason: website blocks automated visits}
+  - {employer: Township of Beckwith, reason: website looks compromised (serves spam folders)}
+  - {employer: Municipality of Brooke-Alvinston, url: http://brookealvinston.com/home/, reason: website blocks automated visits}
+  - {employer: Township of Carling, url: https://www.carling.ca, reason: website could not be reached}
+  - {employer: Township of Carlow/Mayo, url: http://www.carlowmayo.ca/, reason: website blocks automated visits}
+  - {employer: Region of Durham, url: https://www.durham.ca/regional-government/careers-and-volunteering/job-postings/, reason: PeopleSoft job board needs a live browser session}
+  - {employer: Municipality of Dutton/Dunwich, url: http://www.duttondunwich.on.ca/, reason: website blocks automated visits}
+  - {employer: Township of Faraday, url: http://www.faraday.ca/, reason: website blocks automated visits}
+  - {employer: Township of Fauquier-Strickland, url: https://www.fauquierstrickland.com/, reason: careers page only loads in a browser}
+  - {employer: Town of Georgina, url: https://georgina-careers.vipcloud.ca/, reason: vipcloud app needs a live browser session}
+  - {employer: City of Guelph (main board), url: https://guelph.ca/employment-careers/careers-jobs/, reason: job board is out of order; only part-time and seasonal page covered}
+  - {employer: City of Kingston, url: https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/, reason: job board is behind a bot check}
+  - {employer: Lennox and Addington County, url: http://www.lennox-addington.on.ca/, reason: website blocks automated visits}
+  - {employer: Township of Limerick, url: https://www.limericktownship.ca, reason: website could not be reached}
+  - {employer: 'Township of Macdonald, Meredith and Aberdeen Additional', url: https://www.mmatownship.ca, reason: website could not be reached}
+  - {employer: Township of Machar, reason: its listed web address now belongs to an unrelated gambling site}
+  - {employer: Township of Madoc, url: http://www.madoc.ca/, reason: website blocks automated visits}
+  - {employer: Township of Malahide, url: http://www.malahide.ca/, reason: website blocks automated visits}
+  - {employer: Township of Moonbeam, url: https://www.moonbeam.ca/, reason: careers page only loads in a browser}
+  - {employer: Niagara Region, url: https://www.niagararegion.ca/government-and-council/careers-and-volunteering/, reason: PeopleSoft job board needs a live browser session}
+  - {employer: Ontario Public Service, url: https://www.gojobs.gov.on.ca/Search.aspx, reason: search is protected by a CAPTCHA}
+  - {employer: Region of Peel, url: https://peelregion.ca/about/careers-peel, reason: old job board is gone and the new one has not been found}
+  - {employer: City of Quinte West, url: https://www.quintewest.ca, reason: website blocks automated visits}
+  - {employer: Township of Southwold, url: https://www.southwold.ca, reason: website blocks automated visits}
+  - {employer: Township of St. Clair, url: https://www.stclairtownship.ca, reason: website blocks automated visits}
+  - {employer: Municipality of Temagami, url: http://www.temagami.ca/, reason: website blocks automated visits}
+  - {employer: City of Thunder Bay (main board), url: https://careers.thunderbay.ca/careers-home, reason: job board could not be reached; only recreation jobs covered}
+  - {employer: Township of Tudor and Cashel, url: https://www.tudorandcashel.com, reason: website blocks automated visits}
+  - {employer: Township of Tyendinaga, url: http://www.tyendinagatownship.com/, reason: website blocks automated visits}
+  - {employer: Township of Uxbridge, url: https://www.uxbridge.ca, reason: website blocks automated visits}
+  - {employer: City of Vaughan, url: https://www.vaughan.ca, reason: website blocks automated visits}
+  - {employer: Township of Warwick, url: http://www.warwicktownship.ca/, reason: website blocks automated visits}
+  - {employer: Municipality of West Elgin, url: http://www.westelgin.net/, reason: website blocks automated visits}
+  - {employer: Town of Whitchurch-Stouffville, url: https://www.stouffville.ca/town-hall/careers/, reason: vipcloud app needs a live browser session}
+  - {employer: Township of Wollaston, url: https://wollaston.ca/, reason: website blocks automated visits}

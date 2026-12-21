@@ -82,7 +82,7 @@ footer{color:var(--soft);font-size:14px}
       <div class="fig hot"><b id="fNew">–</b><span>new since your last visit</span></div>
       <div class="fig"><b id="fShown">–</b><span>matching your filters</span></div>
       <div class="fig"><b id="fSoon">–</b><span>closing within 7 days</span></div>
-      <div class="fig"><b id="fSrc">–</b><span>sources checked today</span></div>
+      <div class="fig"><b id="fSrc">–</b><span>sources reached today</span></div>
     </div>
   </div>
 </header>
@@ -118,6 +118,10 @@ footer{color:var(--soft);font-size:14px}
       <summary>Source health</summary>
       <div class="scroll"><table class="stack"><thead><tr><th>Employer</th><th>Status</th><th>Postings</th><th>Detail</th></tr></thead><tbody id="srcRows"></tbody></table></div>
     </details>
+    <details id="gapsBox" hidden>
+      <summary>Not covered: check these by hand</summary>
+      <div class="scroll"><table class="stack"><thead><tr><th>Employer</th><th>Why</th></tr></thead><tbody id="gapRows"></tbody></table></div>
+    </details>
   </div>
 </main>
 
@@ -147,7 +151,7 @@ else { lastSeen = visit.cur; store.set("visit", {prev: visit.cur, cur: today}); 
 const CATS = ["IT", "HR", "All"];
 let state = Object.assign({cats: ["IT", "HR"], q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
 let stars = new Set(store.get("stars", []));
-let jobs = [], status = {};
+let jobs = [], status = {}, gaps = [];
 
 function renderCats() {
   $("cats").innerHTML = CATS.map(c => {
@@ -159,7 +163,7 @@ function renderCats() {
 function filtered() {
   const q = state.q.trim().toLowerCase();
   let out = jobs.filter(j =>
-    (state.showClosed || j.active !== false) &&
+    (state.showClosed || j.active !== false) && !j.duplicate_of &&
     (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
     (!state.emp || j.employer === state.emp) &&
     (!state.onlyNew || j.first_seen > lastSeen) &&
@@ -203,7 +207,7 @@ function render() {
       </div></li>`;
   }).join("");
   $("empty").hidden = rows.length > 0;
-  const active = jobs.filter(j => j.active !== false);
+  const active = jobs.filter(j => j.active !== false && !j.duplicate_of);
   const inCats = active.filter(j => !state.cats.length || j.categories.some(c => state.cats.includes(c)));
   $("fNew").textContent = inCats.filter(j => j.first_seen > lastSeen).length;
   $("fShown").textContent = rows.length;
@@ -216,11 +220,14 @@ function render() {
 
 function renderStatus() {
   const s = Object.values(status);
-  $("fSrc").textContent = s.length ? `${s.filter(x => x.state === "ok").length}/${s.length}` : "–";
-  $("srcRows").innerHTML = s.sort((a, b) => a.employer.localeCompare(b.employer)).map(x =>
+  $("fSrc").textContent = s.length ? `${s.filter(x => x.state !== "error").length}/${s.length}` : "–";
+  $("srcRows").innerHTML = s.sort((a, b) => (b.state === "error") - (a.state === "error") || a.employer.localeCompare(b.employer)).map(x =>
     `<tr><td><a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.employer)}</a></td>
      <td class="st-${esc(x.state)}">${esc({ok: "Working", empty: "No postings found", error: "Failed"}[x.state] || x.state)}</td>
      <td>${esc(x.count)}</td><td>${esc(x.error)}</td></tr>`).join("");
+  $("gapsBox").hidden = !gaps.length;
+  $("gapRows").innerHTML = gaps.map(g =>
+    `<tr><td>${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.employer)}</a>` : esc(g.employer)}</td><td>${esc(g.reason)}</td></tr>`).join("");
 }
 
 async function load(path) {
@@ -252,11 +259,11 @@ addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(
 (async () => {
   try {
     const [jd, sd] = await Promise.all([load("data/jobs.json"), load("data/status.json").catch(() => ({sources: {}}))]);
-    jobs = jd.jobs || []; status = sd.sources || {};
+    jobs = jd.jobs || []; status = sd.sources || {}; gaps = sd.gaps || [];
     $("sampleNote").hidden = !jd.sample;
     const when = jd.updated ? new Date(jd.updated).toLocaleString("en-CA", {dateStyle: "medium", timeStyle: "short"}) : "never";
     $("updated").textContent = `Municipal, regional and provincial postings in one list. Updated ${when.replace(/\.$/, "")}.`;
-    const emps = [...new Set(jobs.map(j => j.employer))].sort();
+    const emps = [...new Set(jobs.filter(j => !j.duplicate_of).map(j => j.employer))].sort((a, b) => a.localeCompare(b));
     $("emp").insertAdjacentHTML("beforeend", emps.map(e => `<option>${esc(e)}</option>`).join(""));
   } catch (err) {
     $("updated").textContent = "Couldn't load postings yet. The first daily run may not have happened.";

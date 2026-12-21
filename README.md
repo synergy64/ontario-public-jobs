@@ -20,29 +20,32 @@ A source that fails never breaks the run. Its previous postings stay listed, and
 
 ## Sources
 
-| Source | Platform |
-|---|---|
-| Municipal World, AMCTO (many municipalities) | JSON feed, HTML |
-| Toronto, Ottawa, Mississauga, London, Region of Waterloo | SuccessFactors |
-| Kitchener | SuccessFactors (newer API) |
-| Hamilton | BambooHR |
-| Elgin County, St. Thomas | Dayforce |
-| Lambton County, Middlesex County, Strathroy-Caradoc | UKG |
-| Woodstock, Tillsonburg, Perth County | JazzHR |
-| Sarnia (ADP), St. Marys (Avanti), Waterloo (TalentPoolBuilder), Brantford (own feed) | JSON feeds |
-| York Region, Oxford County, Ingersoll, Stratford | HTML |
+Every one of Ontario's 444 municipalities was checked (list from data.ontario.ca). `sources.yaml` holds each one's entry; the page's **Source health** table shows how each did in the last run.
 
-Turned off: Ontario Public Service (search answers with a CAPTCHA), AMO (blocks scripts), Peel (old site gone), Durham (PeopleSoft), Lucan Biddulph (plain-text postings).
+| How it's read | Examples |
+|---|---|
+| `careers_page`: ordinary web page or PDFs (about 320, mostly small towns) | Goderich, Kapuskasing, West Nipissing |
+| SuccessFactors | Toronto, Ottawa, Mississauga, Brampton, Halton, Richmond Hill |
+| UKG, Dayforce, ADP, Workday | Windsor area, Muskoka, Markham, Milton, Whitby |
+| JazzHR, HRSmart, VidCruiter, BambooHR, Avanti, Njoyn, Taleo, Workable, others | Windsor, York, Orillia, Hamilton, Welland, Oshawa, Oakville, Norfolk |
+| Job boards covering many employers | Municipal World, AMCTO |
+
+`gaps:` at the end of `sources.yaml` lists the employers that can't be covered, with the reason. They appear on the page under **Not covered** so they can be checked by hand. Most block automated visits; the tracker doesn't work around that.
+
+`careers_page` reads job titles from pages with no fixed structure, so expect the odd miss or stray entry. Use `skip:` to silence a repeat offender. About 20 tiny townships have no careers page; their notices or home page is watched instead.
+
+The same posting on a job board and on the employer's own site is shown once (`scraper/dedupe.py`).
 
 ## Adding a source
 
-1. Run **Actions → Probe a careers page** with the employer's careers URL (or leave blank to probe every `candidates:` entry). It reports which hiring platform the site uses (Workday, iCIMS, SuccessFactors, Taleo, ADP, Dayforce…) and the job links it found.
+1. Run **Actions → Probe a careers page** with the employer's careers URL. It reports which hiring platform the site uses (Workday, iCIMS, SuccessFactors, Taleo, ADP, Dayforce…) and the job links it found.
 2. Add an entry to `sources.yaml` using the matching `type`:
    - `successfactors`: `base`, `path`
    - `icims`: `base`
    - `workday`: `url` (the public `myworkdayjobs.com` careers URL)
+   - `careers_page`: `url` (or `urls`), optional `skip`; try this first for a small town
    - `rss`: `url`
-   - `ukg`, `dayforce`, `adp`, `avanti`, `talentpool`, `successfactors_api`: see the top of `scraper/adapters/feeds.py`
+   - `ukg`, `dayforce`, `adp`, `avanti`, `talentpool`, `successfactors_api`, `njoyn`, `taleo`, `workable`: see the top of `scraper/adapters/feeds.py`
    - `links`: `url` (or `urls`), `link_pattern` regex, optional `columns`, `exclude_pattern`, `employer_from_text`
 3. Test it: **Actions → Daily job scrape → Run workflow** with `only` set to the new id, or locally:
 

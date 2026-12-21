@@ -1,4 +1,4 @@
-"""Hiring platforms that publish their job list as JSON.
+"""Hosted hiring platforms, most of which publish their job list as JSON.
 
 One small `parse_*` (pure, tested) and `scrape_*` (network) pair per platform:
   ukg           url: https://recruiting.ultipro.ca/<CODE>/JobBoard/<guid>
@@ -7,6 +7,10 @@ One small `parse_*` (pure, tested) and `scrape_*` (network) pair per platform:
   avanti        base: https://townofstmarys.myavanti.ca/careers
   talentpool    base: https://cityofwaterloo.talentpoolbuilder.com
   successfactors_api  base: https://jobs.kitchener.ca   (newer SuccessFactors sites)
+  njoyn         base: https://bwg.njoyn.com/CL    clid: 124493
+  taleo         org: COSC   cws: 37                 (Taleo Business Edition, tre.tbe.taleo.net)
+  workable      account: norfolk-county
+  astro         url: https://careers.barrie.ca/search/?q=    (job list embedded in the page)
   brantford     (City of Brantford's own feed; no options)
   municipalworld  [province: Ontario]  (aggregator)
 """
@@ -23,7 +27,7 @@ from bs4 import BeautifulSoup
 
 from ..dates import parse_date
 from ..http import DELAY, TIMEOUT, get, post_json
-from .common import clean, dedupe, make_job
+from .common import absolute, clean, dedupe, make_job
 
 TORONTO = ZoneInfo("America/Toronto")
 MAX_PAGES = 20
@@ -240,6 +244,114 @@ def scrape_successfactors_api(session, src: dict):
             return jobs
     print(f"  {src['id']}: site reports {total} jobs, found {len(jobs)}")
     return jobs
+
+
+# ---- Njoyn -----------------------------------------------------------------
+
+def parse_njoyn(src: dict, html: str):
+    soup, jobs = BeautifulSoup(html, "html.parser"), []
+    base, clid = src["base"].rstrip("/"), src["clid"]
+    for a in soup.find_all("a", href=re.compile(r"(?i)[?&]jobid=[^&]")):
+        row = a.find_parent("tr")
+        if row is None:
+            continue
+        heads = [clean(h.get_text(" ")).lower() for h in row.find_parent("table").find_all("th")]
+        cells = dict(zip(heads, (clean(c.get_text(" ")) for c in row.find_all("td"))))
+        job_id = re.search(r"(?i)[?&]jobid=([^&]+)", a["href"])[1]
+        # the page's own links carry a session token; this form is permanent
+        jobs.append(make_job(
+            src, title=cells.get("vacancy") or cells.get("job title") or clean(a.get_text()),
+            url=f"{base}/xweb/xweb.asp?clid={clid}&page=jobdetails&jobid={job_id}",
+            department=cells.get("category", ""), posted=parse_date(cells.get("date posted")),
+            closes=parse_date(cells.get("closing date"))))
+    return dedupe(jobs)
+
+
+def scrape_njoyn(session, src: dict):
+    r = get(session, f"{src['base'].rstrip('/')}/xweb/xweb.asp?clid={src['clid']}&page=joblisting")
+    if "session has expired" in r.text:
+        raise ValueError("Njoyn returned its 'session expired' page")
+    return parse_njoyn(src, r.text)
+
+
+# ---- Taleo Business Edition ------------------------------------------------
+
+def parse_taleo(src: dict, html: str):
+    jobs = []
+    for a in BeautifulSoup(html, "html.parser").select("a.viewJobLink[href*='rid=']"):
+        head = a.find_parent(class_=re.compile("accordion-head-info"))
+        if head is None:  # the "View" button repeats the title link
+            continue
+        extra = [clean(d.get_text(" ")) for d in head.find_all("div")]
+        jobs.append(make_job(
+            src, title=clean(a.get_text()), url=absolute("https://tre.tbe.taleo.net/", a["href"]),
+            department=extra[0] if extra and not _us_date(extra[0]) else "",
+            closes=next((d for d in map(_us_date, extra) if d), "")))
+    return dedupe(jobs)
+
+
+def scrape_taleo(session, src: dict):
+    root = src.get("base", "https://tre.tbe.taleo.net/tre01/ats/careers/v2")
+    who = f"org={src['org']}&cws={src['cws']}"
+    jobs = parse_taleo(src, get(session, f"{root}/searchResults?{who}").text)
+    for _ in range(MAX_PAGES):
+        if not jobs or len(jobs) % 10:
+            break
+        more = parse_taleo(src, get(session, f"{root}/searchResults?next&rowFrom={len(jobs)}&act=null"
+                                             f"&sortColumn=null&sortOrder=null&{who}").text)
+        merged = dedupe(jobs + more)
+        if len(merged) == len(jobs):
+            break
+        jobs = merged
+    return jobs
+
+
+# ---- Workable --------------------------------------------------------------
+
+def parse_workable(src: dict, data: dict):
+    return dedupe([make_job(
+        src, title=clean(r.get("title")), url=r["url"], location=clean(r.get("city")),
+        department=clean(r.get("department")), posted=parse_date(r.get("published_on")),
+    ) for r in data.get("jobs", [])])
+
+
+def scrape_workable(session, src: dict):
+    return parse_workable(src, get(
+        session, f"https://apply.workable.com/api/v1/widget/accounts/{src['account']}").json())
+
+
+# ---- Job lists embedded in Astro pages (City of Barrie) ---------------------
+
+def _astro(value):
+    """Undo Astro's [type, value] wrapping of component properties."""
+    if isinstance(value, dict):
+        return {k: _astro(v) for k, v in value.items()}
+    if isinstance(value, list) and len(value) == 2 and value[0] == 1 and isinstance(value[1], list):
+        return [_astro(v) for v in value[1]]
+    if isinstance(value, list) and len(value) == 2 and isinstance(value[0], int):
+        return _astro(value[1])
+    return value
+
+
+def parse_astro(src: dict, html: str):
+    root = re.match(r"https?://[^/]+", src["url"])[0]
+    for island in BeautifulSoup(html, "html.parser").find_all("astro-island", props=True):
+        props = json.loads(island["props"])
+        if "jobs" not in props:
+            continue
+        jobs = []
+        for r in _astro(props["jobs"]):
+            c = r.get("context") or r
+            jobs.append(make_job(
+                src, title=clean(c.get("title") or c.get("jobTitle")),
+                url=f"{root}/careers{c.get('jobPath') or r['path']}/",
+                posted=parse_date(c.get("datePosted") or c.get("postedDate"))))
+        return dedupe(jobs)
+    raise ValueError("no embedded job list found")
+
+
+def scrape_astro(session, src: dict):
+    return parse_astro(src, get(session, src["url"]).text)
 
 
 # ---- City of Brantford -----------------------------------------------------

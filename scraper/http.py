@@ -11,7 +11,7 @@ USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/124.0 Safari/537.36 ontario-public-jobs/1.0"
 )
-TIMEOUT = 30
+TIMEOUT = (10, 30)  # connect, read
 DELAY = 1.0  # seconds between requests to the same source
 
 
