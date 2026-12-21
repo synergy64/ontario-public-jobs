@@ -3,7 +3,7 @@
 #   id        unique short name (used in URLs/ids — don't change once live)
 #   employer  display name
 #   level     province | region | county | city | town | township | aggregator
-#   type      successfactors | icims | workday | rss | links   (see scraper/adapters/)
+#   type      a name from ADAPTERS in scraper/adapters/__init__.py
 #   enabled   false = skipped by the daily run (still runnable with --only)
 #   verified  true once a real run has been checked by eye
 #
@@ -20,9 +20,8 @@ sources:
     url: https://www.gojobs.gov.on.ca/Search.aspx
     button: ctl00$MainContent$btnSearch
     link_pattern: '(?i)JobID=\d+'
-    enabled: true
-    verified: false              # 2026-12-21: form confirmed; result markup not yet seen
-    # NB: a desktop-browser User-Agent gets a Radware bot challenge here; the default one works.
+    enabled: false               # 2026-12-21: submitting the search returns a CAPTCHA page; do not work around it
+    verified: false
 
   # ---- Aggregators (cover many smaller municipalities) --------------------
   - id: amo-job-bank
@@ -32,7 +31,7 @@ sources:
     url: https://www.amo.on.ca/jobs
     link_pattern: '(?i)amo\.on\.ca/(?:system/files/assets/job/file/.+\.pdf|jobs/[a-z0-9-]{6,})$'
     employer_from_text: true
-    enabled: false               # 2026-12-21: Cloudflare returns 403 to GitHub's servers
+    enabled: false               # 2026-12-21: Cloudflare returns 403 to scripts (GitHub and home connection)
     verified: false
 
   - id: amcto-job-board
@@ -114,6 +113,201 @@ sources:
     enabled: false               # PeopleSoft portal, needs a dedicated adapter
     verified: false
 
+  # ---- From City Jobs bookmarks, checked against live pages 2026-12-21 ----
+  - id: municipal-world
+    employer: Various (Municipal World)
+    level: aggregator
+    type: municipalworld
+    home: https://www.municipalworld.com/jobs/?location=Ontario
+    province: Ontario
+    enabled: true
+    verified: true
+
+  - id: brantford
+    employer: City of Brantford
+    level: city
+    type: brantford
+    home: https://www.brantford.ca/your-government/careers/current-opportunities/
+    enabled: true
+    verified: true
+
+  - id: elgin-county
+    employer: Elgin County
+    level: county
+    type: dayforce
+    home: https://jobs.dayforcehcm.com/en-CA/elgincounty/CANDIDATEPORTAL
+    namespace: elgincounty
+    enabled: true
+    verified: true
+
+  - id: st-thomas
+    employer: City of St. Thomas
+    level: city
+    type: dayforce
+    home: https://jobs.dayforcehcm.com/en-CA/stthomas/CANDIDATEPORTAL
+    namespace: stthomas
+    enabled: true
+    verified: true
+
+  - id: ingersoll
+    employer: Town of Ingersoll
+    level: town
+    type: links
+    url: https://jobs.glowinthecloud.com/httpswwwingersollcatown-hallemployment-opportunities?l=en
+    link_pattern: 'employment-opportunities/\d+'
+    context: li
+    selectors:
+      posted: .job-title .fw-normal span
+      department: '[title=Sectors] span'
+    enabled: true
+    verified: true
+
+  - id: kitchener
+    employer: City of Kitchener
+    level: city
+    type: successfactors_api
+    base: https://jobs.kitchener.ca
+    enabled: true
+    verified: true
+
+  - id: london
+    employer: City of London
+    level: city
+    type: successfactors
+    base: https://careers.london.ca
+    path: ""
+    enabled: true
+    verified: true
+
+  - id: waterloo-region
+    employer: Region of Waterloo
+    level: region
+    type: successfactors
+    base: https://careers.regionofwaterloo.ca
+    path: /RoW
+    closes_field: customfield2
+    enabled: true
+    verified: true
+
+  - id: waterloo
+    employer: City of Waterloo
+    level: city
+    type: talentpool
+    base: https://cityofwaterloo.talentpoolbuilder.com
+    enabled: true
+    verified: true
+
+  - id: lambton-county
+    employer: Lambton County
+    level: county
+    type: ukg
+    url: https://recruiting.ultipro.ca/COR5004CLMB/JobBoard/6b014206-1003-40c3-98a0-b2340f1971da
+    enabled: true
+    verified: true
+
+  - id: strathroy-caradoc
+    employer: Municipality of Strathroy-Caradoc
+    level: town
+    type: ukg
+    url: https://recruiting.ultipro.ca/MID5003MIRO/JobBoard/f7856d33-0f8f-4e61-813d-475b72891935
+    enabled: true
+    verified: true
+
+  - id: middlesex-county
+    employer: Middlesex County
+    level: county
+    type: ukg
+    url: https://recruiting.ultipro.ca/MID5000MICO/JobBoard/b5b40613-19d1-4941-a944-d44937d2561e
+    enabled: true
+    verified: true
+
+  - id: oxford-county
+    employer: Oxford County
+    level: county
+    type: links
+    url: https://www.oxfordcounty.ca/your-government/career-opportunities/
+    link_pattern: '/careers/posts/[^/]+/?$'
+    context: .Posting__Item
+    selectors:
+      posted: .Posting__Date
+    enabled: true
+    verified: true
+
+  - id: sarnia
+    employer: City of Sarnia
+    level: city
+    type: adp
+    home: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ba4d624-1cab-4482-861f-900704c3df0d&ccId=19000101_000001&type=JS&lang=en_CA&selectedMenuKey=CareerCenter
+    cid: 9ba4d624-1cab-4482-861f-900704c3df0d
+    enabled: true
+    verified: true
+
+  - id: st-marys
+    employer: Town of St. Marys
+    level: town
+    type: avanti
+    base: https://townofstmarys.myavanti.ca/careers
+    enabled: true
+    verified: true
+
+  - id: stratford
+    employer: City of Stratford
+    level: city
+    type: links
+    url: https://stratford.hiringplatform.ca/list/careers
+    link_pattern: '/processes/[0-9a-f-]+\?'
+    context: .vidcruiter-job-item
+    enabled: true
+    verified: true
+
+  - id: tillsonburg
+    employer: Town of Tillsonburg
+    level: town
+    type: links
+    url: https://townoftillsonburg.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: li:has(.fa-map-marker)
+      department: li:has(.fa-sitemap)
+    enabled: true
+    verified: true
+
+  - id: woodstock
+    employer: City of Woodstock
+    level: city
+    type: links
+    url: https://cityofwoodstock.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: li:has(.fa-map-marker)
+      department: li:has(.fa-sitemap)
+    enabled: true
+    verified: true
+
+  - id: perth-county
+    employer: Perth County
+    level: county
+    type: links
+    url: https://perthcounty.applytojob.com/apply
+    link_pattern: 'applytojob\.com/apply/[A-Za-z0-9]+/.+'
+    context: .list-group-item
+    selectors:
+      location: li:has(.fa-map-marker)
+      department: li:has(.fa-sitemap)
+    enabled: true
+    verified: false              # no postings on 2026-12-21; same platform as Woodstock
+
+  - id: lucan-biddulph
+    employer: Township of Lucan Biddulph
+    level: township
+    type: links
+    url: https://www.lucanbiddulph.on.ca/town-hall/employment-careers
+    link_pattern: '(?i)/sites/default/files/.+\.pdf$'
+    enabled: false               # postings are plain text on the page, nothing to link to
+    verified: false
+
 # Employers still to add. Run scripts/probe.py on these to see what they use.
 # (The first set of guessed URLs was mostly wrong; real careers links go here.)
 candidates:
@@ -123,4 +317,3 @@ candidates:
   - {name: City of Cambridge,         url: https://www.cambridge.ca/en/your-city/careers.aspx}
   - {name: City of Windsor,           url: https://www.citywindsor.ca/cityhall/Careers}
   - {name: City of Kingston,          url: https://www.cityofkingston.ca/city-hall/careers}
-  - {name: City of Brantford,         url: https://www.brantford.ca/en/your-government/careers.aspx}

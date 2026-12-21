@@ -11,6 +11,7 @@ Config:
   columns: {department: 1, location: 2, closes: 4}  (optional, 0-based <td> indices)
   employer_from_text: true                          (aggregators: guess employer from text)
   selectors: {employer: ".org", closes: ".date"}    (optional CSS selectors inside each listing)
+  context: ".job-item"                              (optional CSS selector for one listing block)
 """
 from __future__ import annotations
 
@@ -67,11 +68,22 @@ def _context(a):
     return node, []
 
 
+class _Blocks:
+    """Membership by identity (bs4 tags compare by content, which is slow and ambiguous)."""
+
+    def __init__(self, tags):
+        self.ids = {id(t) for t in tags}
+
+    def __contains__(self, tag):
+        return id(tag) in self.ids
+
+
 def parse_page(src: dict, html: str, page_url: str):
     soup = BeautifulSoup(html, "html.parser")
     pat = re.compile(src["link_pattern"])
     excl = re.compile(src["exclude_pattern"]) if src.get("exclude_pattern") else None
     cols = src.get("columns", {})
+    blocks = _Blocks(soup.select(src["context"])) if src.get("context") else ()
     jobs = []
     for a in soup.find_all("a", href=True):
         url = absolute(page_url, a["href"])
@@ -79,6 +91,8 @@ def parse_page(src: dict, html: str, page_url: str):
             continue
         title = clean(a.get_text()) or clean(a.get("title"))
         ctx, cells = _context(a)
+        if src.get("context"):  # e.g. ".job-item": the block holding one whole listing
+            ctx = a.find_parent(lambda el: el in blocks) or ctx
         ctx_text = clean(ctx.get_text(" "))
         if GENERIC_LINK.match(title):  # "View Job" etc: take the title from the listing itself
             title = _title_from_context(ctx, a)

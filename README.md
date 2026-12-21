@@ -20,19 +20,19 @@ A source that fails never breaks the run. Its previous postings stay listed, and
 
 ## Sources
 
-| Source | Platform | Status |
-|---|---|---|
-| Ontario Public Service (gojobs.gov.on.ca) | HTML links | enabled, unverified |
-| AMO job bank (many small municipalities) | HTML links / PDFs | enabled, unverified |
-| AMCTO job board (many small municipalities) | HTML links | enabled, unverified |
-| City of Toronto | SuccessFactors | enabled, unverified |
-| City of Ottawa | SuccessFactors | enabled, unverified |
-| City of Mississauga | SuccessFactors | enabled, unverified |
-| Region of Peel | iCIMS | enabled, unverified |
-| Durham Region, Hamilton, York Region | unknown | disabled until probed |
-| ~28 more cities/regions/counties | unknown | listed under `candidates:` |
+| Source | Platform |
+|---|---|
+| Municipal World, AMCTO (many municipalities) | JSON feed, HTML |
+| Toronto, Ottawa, Mississauga, London, Region of Waterloo | SuccessFactors |
+| Kitchener | SuccessFactors (newer API) |
+| Hamilton | BambooHR |
+| Elgin County, St. Thomas | Dayforce |
+| Lambton County, Middlesex County, Strathroy-Caradoc | UKG |
+| Woodstock, Tillsonburg, Perth County | JazzHR |
+| Sarnia (ADP), St. Marys (Avanti), Waterloo (TalentPoolBuilder), Brantford (own feed) | JSON feeds |
+| York Region, Oxford County, Ingersoll, Stratford | HTML |
 
-"Unverified" means the scraper was written from knowledge of each platform without being able to load the live site, so the first run may show some sources as *Failed* or *No postings found*.
+Turned off: Ontario Public Service (search answers with a CAPTCHA), AMO (blocks scripts), Peel (old site gone), Durham (PeopleSoft), Lucan Biddulph (plain-text postings).
 
 ## Adding a source
 
@@ -42,6 +42,7 @@ A source that fails never breaks the run. Its previous postings stay listed, and
    - `icims`: `base`
    - `workday`: `url` (the public `myworkdayjobs.com` careers URL)
    - `rss`: `url`
+   - `ukg`, `dayforce`, `adp`, `avanti`, `talentpool`, `successfactors_api`: see the top of `scraper/adapters/feeds.py`
    - `links`: `url` (or `urls`), `link_pattern` regex, optional `columns`, `exclude_pattern`, `employer_from_text`
 3. Test it: **Actions → Daily job scrape → Run workflow** with `only` set to the new id, or locally:
 

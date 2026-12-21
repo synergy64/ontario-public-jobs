@@ -4,6 +4,7 @@ Tries the site's RSS feed first, then falls back to paging through the HTML sear
 Config:
   base: https://jobs.mississauga.ca          (scheme + host)
   path: /city-jobs                           (site prefix before /search, may be "")
+  closes_field: customfield2                 (optional: tile field holding the closing date)
 """
 from __future__ import annotations
 
@@ -27,15 +28,18 @@ def parse_search_page(src: dict, html: str, page_url: str):
         if not a:
             continue
         # table layout uses .jobX spans; tile layout uses ids like job-123-desktop-section-date-value
-        loc = row.select_one(".jobLocation, [data-col='location'], [id$='-desktop-section-location-value']")
+        loc = row.select_one(".jobLocation, [data-col='location'], [id$='-desktop-section-location-value'], "
+                             "[id$='-desktop-section-city-value']")
         date = row.select_one(".jobDate, [data-col='referencedate'], [id$='-desktop-section-date-value']")
         dept = row.select_one(".jobDepartment, .jobFacility, [data-col='department'], "
-                              "[id$='-desktop-section-department-value']")
+                              "[id$='-desktop-section-department-value'], [id$='-desktop-section-dept-value']")
+        closes = row.select_one(f"[id$='-desktop-section-{src['closes_field']}-value']") if src.get("closes_field") else None
         jobs.append(make_job(
             src, title=clean(a.get_text()), url=absolute(page_url, a["href"]),
             location=clean(loc.get_text()) if loc else "",
             department=clean(dept.get_text()) if dept else "",
             posted=parse_date(date.get_text()) if date else "",
+            closes=parse_date(closes.get_text()) if closes else "",
         ))
     return dedupe(jobs)
 

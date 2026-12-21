@@ -25,7 +25,7 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
             r"web (?:developer|designer|content)", r"(?-i:\bUX\b)", r"(?-i:\bUI\b)",
             r"infrastructure (?:analyst|specialist|administrator)", r"telecom", r"(?-i:\bSCADA\b)",
         ],
-        "exclude": [r"road|transportation infrastructure", r"(?:recreation|aquatics?|camp|fitness|arts|community|seniors?|youth) programmer"],
+        "exclude": [r"road|transportation infrastructure", r"water systems?", r"(?:recreation|aquatics?|camp|fitness|arts|community|seniors?|youth|activity) programmer"],
     },
     "HR": {
         "include": [
@@ -38,7 +38,7 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
             r"attendance management", r"health (?:and|&) safety (?:advisor|specialist|coordinator|consultant|officer|lead|manager)",
             r"equity,? diversity", r"human rights", r"(?:coordinator|advisor|specialist|consultant|officer|manager),? (?:occupational )?health (?:and|&) safety", r"(?-i:\bDEI\b)", r"(?-i:\bEDI\b)", r"wellness (?:coordinator|specialist)",
         ],
-        "exclude": [r"recreation (?:staffing|programmer)"],
+        "exclude": [r"recreation (?:staffing|programmer)", r"fire ?fighter", r"ongoing recruitment"],
     },
 }
 
