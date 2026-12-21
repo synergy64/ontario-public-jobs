@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:34:10+00:00",
+ "updated": "2026-12-21T20:56:33+00:00",
  "sources": {
   "ontario-public-service": {
    "state": "empty",
@@ -26,7 +26,7 @@
    "employer": "Various (AMCTO job board)",
    "type": "links",
    "home": "",
-   "seconds": 6.8
+   "seconds": 5.0
   },
   "toronto": {
    "state": "ok",
@@ -35,7 +35,7 @@
    "employer": "City of Toronto",
    "type": "successfactors",
    "home": "https://jobs.toronto.ca",
-   "seconds": 5.3
+   "seconds": 4.9
   },
   "ottawa": {
    "state": "ok",
@@ -44,7 +44,7 @@
    "employer": "City of Ottawa",
    "type": "successfactors",
    "home": "https://jobs-emplois.ottawa.ca",
-   "seconds": 7.7
+   "seconds": 7.1
   },
   "mississauga": {
    "state": "ok",
@@ -53,7 +53,7 @@
    "employer": "City of Mississauga",
    "type": "successfactors",
    "home": "https://jobs.mississauga.ca",
-   "seconds": 2.8
+   "seconds": 2.4
   },
   "peel-region": {
    "state": "error",
@@ -63,6 +63,195 @@
    "type": "icims",
    "home": "https://careers-peelregion.icims.com",
    "seconds": 13.2
+  },
+  "hamilton": {
+   "state": "ok",
+   "count": 27,
+   "error": "",
+   "employer": "City of Hamilton",
+   "type": "bamboohr",
+   "home": "https://cityofhamilton.bamboohr.com",
+   "seconds": 1.4
+  },
+  "york-region": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "York Region",
+   "type": "links",
+   "home": "https://york.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+   "seconds": 1.5
+  },
+  "municipal-world": {
+   "state": "ok",
+   "count": 42,
+   "error": "",
+   "employer": "Various (Municipal World)",
+   "type": "municipalworld",
+   "home": "https://www.municipalworld.com/jobs/?location=Ontario",
+   "seconds": 1.4
+  },
+  "brantford": {
+   "state": "ok",
+   "count": 30,
+   "error": "",
+   "employer": "City of Brantford",
+   "type": "brantford",
+   "home": "https://www.brantford.ca/your-government/careers/current-opportunities/",
+   "seconds": 1.2
+  },
+  "elgin-county": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Elgin County",
+   "type": "dayforce",
+   "home": "https://jobs.dayforcehcm.com/en-CA/elgincounty/CANDIDATEPORTAL",
+   "seconds": 3.6
+  },
+  "st-thomas": {
+   "state": "ok",
+   "count": 19,
+   "error": "",
+   "employer": "City of St. Thomas",
+   "type": "dayforce",
+   "home": "https://jobs.dayforcehcm.com/en-CA/stthomas/CANDIDATEPORTAL",
+   "seconds": 3.5
+  },
+  "ingersoll": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "Town of Ingersoll",
+   "type": "links",
+   "home": "https://jobs.glowinthecloud.com/httpswwwingersollcatown-hallemployment-opportunities?l=en",
+   "seconds": 1.3
+  },
+  "kitchener": {
+   "state": "ok",
+   "count": 22,
+   "error": "",
+   "employer": "City of Kitchener",
+   "type": "successfactors_api",
+   "home": "https://jobs.kitchener.ca",
+   "seconds": 8.2
+  },
+  "london": {
+   "state": "ok",
+   "count": 18,
+   "error": "",
+   "employer": "City of London",
+   "type": "successfactors",
+   "home": "https://careers.london.ca",
+   "seconds": 2.4
+  },
+  "waterloo-region": {
+   "state": "ok",
+   "count": 24,
+   "error": "",
+   "employer": "Region of Waterloo",
+   "type": "successfactors",
+   "home": "https://careers.regionofwaterloo.ca",
+   "seconds": 3.6
+  },
+  "waterloo": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "City of Waterloo",
+   "type": "talentpool",
+   "home": "https://cityofwaterloo.talentpoolbuilder.com",
+   "seconds": 2.7
+  },
+  "lambton-county": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "Lambton County",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5004CLMB/JobBoard/6b014206-1003-40c3-98a0-b2340f1971da",
+   "seconds": 1.2
+  },
+  "strathroy-caradoc": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Municipality of Strathroy-Caradoc",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/MID5003MIRO/JobBoard/f7856d33-0f8f-4e61-813d-475b72891935",
+   "seconds": 1.1
+  },
+  "middlesex-county": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Middlesex County",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/MID5000MICO/JobBoard/b5b40613-19d1-4941-a944-d44937d2561e",
+   "seconds": 1.2
+  },
+  "oxford-county": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Oxford County",
+   "type": "links",
+   "home": "https://www.oxfordcounty.ca/your-government/career-opportunities/",
+   "seconds": 1.3
+  },
+  "sarnia": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "City of Sarnia",
+   "type": "adp",
+   "home": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ba4d624-1cab-4482-861f-900704c3df0d&ccId=19000101_000001&type=JS&lang=en_CA&selectedMenuKey=CareerCenter",
+   "seconds": 1.2
+  },
+  "st-marys": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of St. Marys",
+   "type": "avanti",
+   "home": "https://townofstmarys.myavanti.ca/careers",
+   "seconds": 1.3
+  },
+  "stratford": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "City of Stratford",
+   "type": "links",
+   "home": "https://stratford.hiringplatform.ca/list/careers",
+   "seconds": 1.8
+  },
+  "tillsonburg": {
+   "state": "ok",
+   "count": 15,
+   "error": "",
+   "employer": "Town of Tillsonburg",
+   "type": "links",
+   "home": "https://townoftillsonburg.applytojob.com/apply",
+   "seconds": 1.1
+  },
+  "woodstock": {
+   "state": "ok",
+   "count": 20,
+   "error": "",
+   "employer": "City of Woodstock",
+   "type": "links",
+   "home": "https://cityofwoodstock.applytojob.com/apply",
+   "seconds": 1.2
+  },
+  "perth-county": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Perth County",
+   "type": "links",
+   "home": "https://perthcounty.applytojob.com/apply",
+   "seconds": 1.1
   }
  }
 }
