@@ -1,0 +1,68 @@
+{
+ "updated": "2026-12-21T20:34:10+00:00",
+ "sources": {
+  "ontario-public-service": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Ontario Public Service",
+   "type": "links",
+   "home": "https://www.gojobs.gov.on.ca/Search.aspx",
+   "seconds": 1.8
+  },
+  "amo-job-bank": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.amo.on.ca/jobs",
+   "employer": "Various (AMO job bank)",
+   "type": "links",
+   "home": "https://www.amo.on.ca/jobs",
+   "seconds": 1.2
+  },
+  "amcto-job-board": {
+   "state": "ok",
+   "count": 18,
+   "error": "",
+   "employer": "Various (AMCTO job board)",
+   "type": "links",
+   "home": "",
+   "seconds": 6.8
+  },
+  "toronto": {
+   "state": "ok",
+   "count": 32,
+   "error": "",
+   "employer": "City of Toronto",
+   "type": "successfactors",
+   "home": "https://jobs.toronto.ca",
+   "seconds": 5.3
+  },
+  "ottawa": {
+   "state": "ok",
+   "count": 78,
+   "error": "",
+   "employer": "City of Ottawa",
+   "type": "successfactors",
+   "home": "https://jobs-emplois.ottawa.ca",
+   "seconds": 7.7
+  },
+  "mississauga": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "City of Mississauga",
+   "type": "successfactors",
+   "home": "https://jobs.mississauga.ca",
+   "seconds": 2.8
+  },
+  "peel-region": {
+   "state": "error",
+   "count": 0,
+   "error": "ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&o=a (Caused by NameResolutionError(\"HTTPSConnection(host='careers-peelregion.icims.com', port=443): Failed to resolve 'careers-peelregion.icims.com' ([Err",
+   "employer": "Region of Peel",
+   "type": "icims",
+   "home": "https://careers-peelregion.icims.com",
+   "seconds": 13.2
+  }
+ }
+}
