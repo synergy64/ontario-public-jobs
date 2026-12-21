@@ -1,0 +1,45 @@
+[ok   ] toronto                        32 jobs
+[ok   ] ottawa                         78 jobs
+[ok   ] mississauga                    12 jobs
+  toronto: INFECTION PREVENTION & CONTROL MANAGER |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-INFECTION-PREVENTION-&-CONTROL-MANAGER-ON-na/609124717/
+  toronto: PEOPLE SERVICES CONSULTANT |  |  | ['HR'] | https://jobs.toronto.ca/jobsatcity/job/Toronto-PEOPLE-SERVICES-CONSULTANT-ON-M5V3C6/609116517/
+  toronto: SR CONSULTANT HUMAN RIGHTS EDHR |  |  | ['HR'] | https://jobs.toronto.ca/jobsatcity/job/Toronto-SR-CONSULTANT-HUMAN-RIGHTS-EDHR-ON-M/607245117/
+  toronto: REGISTERED NURSE LTC BILINGUAL (FRENCH/ENGLISH) - INFIRMIER/INFIRMIÈRE AUTORISÉ(E) (LTC) - BILINGUE |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-REGISTERED-NURSE-LTC-BILINGUAL-%28FRENCHENGLISH%29-INFIRMIERINFIRMI%C3%88RE-AUTORIS%C3%89%28E%29-%28LTC%29-BILINGUE-ON-M5V-3C6/609097617/
+  toronto: BUDGET & OPERATIONS ANALYST |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/T-BUDGET-&-OPERATIONS-ANALYST-ON-M/609082917/
+  toronto: PUBLIC HEALTH NURSE |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-PUBLIC-HEALTH-NURSE-ON-m5v/609086017/
+  toronto: COMPLEMENTARY CARE ASSISTANT |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/t-COMPLEMENTARY-CARE-ASSISTANT-ON-m/609082117/
+  toronto: SUPERVISOR FACILITY SERVICES |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-SUPERVISOR-FACILITY-SERVICES-ON-M5V-3C6/609098517/
+  toronto: MANAGER RESIDENT SERVICES |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/t-MANAGER-RESIDENT-SERVICES-ON-m/609052117/
+  toronto: SENIOR DIRECTOR, CAPITAL & PARKS PLANNING |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/toronto-SENIOR-DIRECTOR%2C-CAPITAL-&-PARKS-PLANNING-ON-m5v3c6/608079517/
+  toronto: SENIOR DIRECTOR, COMMUNITY RECREATION |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/toronto-SENIOR-DIRECTOR%2C-COMMUNITY-RECREATION-ON-m5v3c6/608080517/
+  toronto: SENIOR DIRECTOR, PARKS OPERATIONS |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/toronto-SENIOR-DIRECTOR%2C-PARKS-OPERATIONS-ON-m5v3c6/608080117/
+  toronto: FIREFIGHTER COMMUNICATIONS |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-FIREFIGHTER-COMMUNICATIONS-ON-M5V-3C6/609010817/
+  toronto: MARINE CAPTAIN GRADE 1 |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-MARINE-CAPTAIN-GRADE-1-ON-M/608934817/
+  toronto: SUPPORT ASSISTANT C |  |  | [] | https://jobs.toronto.ca/jobsatcity/job/Toronto-SUPPORT-ASSISTANT-C-ON-M2N-4S5/607602617/
+  ottawa: Communications Officer Trainee- Emergency Medical Dispatcher |  | 2026-12-21 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Communications-Officer-Trainee-Emergency-Medical-Dispatcher-ON-Ottawa%2C-ON/1291413247/
+  ottawa: Intermediate Systems Dev/Integrator - AppSec |  | 2026-12-21 | ['IT'] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Intermediate-Systems-DevIntegrator-AppSec-ON-Ottawa%2C-ON/1291884147/
+  ottawa: Bus Operator |  | 2026-12-20 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Bus-Operator-ON-Ottawa%2C-ON/1291407447/
+  ottawa: Supervising Librarian |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Supervising-Librarian-ON-Ottawa%2C-ON/1291718147/
+  ottawa: Receptionist/Clerk - CAS Pool |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-ReceptionistClerk-CAS-Pool-ON-Ottawa%2C-ON/1291495247/
+  ottawa: Specialist, Collections (Part-time) |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Specialist%2C-Collections-%28Part-time%29-ON-Ottawa%2C-ON/1291400547/
+  ottawa: Industrial Electrician/Operator |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Industrial-ElectricianOperator-ON-Ottawa%2C-ON/1291402947/
+  ottawa: Industrial Millwright/Operator |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Industrial-MillwrightOperator-ON-Ottawa%2C-ON/1291402847/
+  ottawa: Activities Coordinator - LTC CAS Pool |  | 2026-12-19 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Activities-Coordinator-LTC-CAS-Pool-ON-Ottawa%2C-ON/1291490947/
+  ottawa: COOP Student, Engineering Assistant-Transit |  | 2026-12-18 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-COOP-Student%2C-Engineering-Assistant-Transit-ON-Ottawa%2C-ON/1291880147/
+  ottawa: Development Information Officer |  | 2026-12-18 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Development-Information-Officer-ON-Ottawa%2C-ON/1291879547/
+  ottawa: Building Technical Clerk |  | 2026-12-16 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Building-Technical-Clerk-ON-Ottawa%2C-ON/1291870747/
+  ottawa: Administrator, Corporate Radio System |  | 2026-12-16 | ['IT'] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Administrator%2C-Corporate-Radio-System-ON-Ottawa%2C-ON/1291872047/
+  ottawa: Licensed Mechanic (Truck & Coach - 310T) |  | 2026-12-15 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Licensed-Mechanic-%28Truck-&-Coach-310T%29-ON-Ottawa%2C-ON/1291390647/
+  ottawa: Transit Communications Officer |  | 2026-12-15 | [] | https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Transit-Communications-Officer-ON-Ottawa%2C-ON/1291865547/
+  mississauga: Mechanic, Transit |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Mechanic%2C-Transit-ON/602051917/
+  mississauga: Golf Turf Operations - Student Labourer (Spring 2027) |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Turf-Operations-Student-Labourer-%28Spring-2027%29-ON/609138217/
+  mississauga: Golf Turf Operations - Part Time Equipment Operator (Spring 2027) |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Turf-Operations-Part-Time-Equipment-Operator-%28Spring-2027%29-ON/609138517/
+  mississauga: Golf Turf Operations - Long Term Temporary Labourer (Spring 2027) |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Turf-Operations-Long-Term-Temporary-Labourer-%28Spring-2027%29-ON/609138117/
+  mississauga: Golf Pro Shop Attendant |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Pro-Shop-Attendant-ON/609121517/
+  mississauga: Golf Attendant - Power Carts |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Attendant-Power-Carts-ON/609121917/
+  mississauga: Golf Attendant - Player Assistant |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Attendant-Player-Assistant-ON/609122017/
+  mississauga: Pro Shop Shift Coordinator |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Pro-Shop-Shift-Coordinator-ON/609121417/
+  mississauga: Golf Starter |  | 2026-12-18 | [] | https://jobs.mississauga.ca/job/Mississauga-Golf-Starter-ON/609121817/
+  mississauga: Supervisor, Transit Vehicle Maintenance |  | 2026-12-15 | [] | https://jobs.mississauga.ca/job/Mississauga-Supervisor%2C-Transit-Vehicle-Maintenance-ON/605440317/
+  mississauga: Trainer, Transit Equipment |  | 2026-12-14 | [] | https://jobs.mississauga.ca/job/Mississauga-Trainer%2C-Transit-Equipment-ON/608945917/
+  mississauga: Camp Counsellor, Arts - Culture March Break 2027 |  | 2026-12-10 | [] | https://jobs.mississauga.ca/job/Mississauga-Camp-Counsellor%2C-Arts-Culture-March-Break-2027-ON/608857817/

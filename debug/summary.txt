@@ -1,0 +1,24 @@
+amcto bot 200 143146 final=https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board server=nginx
+amcto browser 200 143146 final=https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board server=nginx
+gojobs bot 200 501385 final=https://www.gojobs.gov.on.ca/Search.aspx server=None
+gojobs browser 200 15052 final=https://validate.perfdrive.com/?ssa=0002a42e-4f30-4e31-b22f-c471f48d6db4&ssb=10126280762&ssc=https%3A%2F%2Fwww.gojobs.gov.on.ca%2FSearch.aspx&ssi=cad5330a-cstr-47c9-9a28-61f5dce66f38&ssk=botmanager_support@radware.com&ssm=03457018785106767108951485276693&ssn=e69af025d70ad2f629dd2af0c1b735fe6212182bbf2c-710b-4639-9fc9b8&sso=19985e0f-1a57f398e9a89df57d59b33c492dd81d67a57ffac856ef30&ssp=00791205441797884946179787332897162&ssq=16924548541458392569185414863838377035691&ssr=MjAuNTcuMjMuMTI4&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxODJiYmYyYy03MTBiLTQ2MzktOWUwZi0xYTU3ZjM5OGU5YTgxLTE3OTc4ODU0MTQ5MTIwLTAwNjRiZGJlZjM2NDI0MzdiYzQxMCJ9 server=Apache
+amo bot 403 5400 final=https://www.amo.on.ca/jobs server=cloudflare
+amo browser 403 5309 final=https://www.amo.on.ca/jobs server=cloudflare
+peel bot ERROR ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&o=a (Caused by NameResolutionError("HTTPSConnection(host='careers-peelr
+peel browser ERROR ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&o=a (Caused by NameResolutionError("HTTPSConnection(host='careers-peelr
+peel-home bot ERROR ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs (Caused by NameResolutionError("HTTPSConnection(host='careers-peelregion.icims.com', port=443):
+peel-home browser ERROR ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs (Caused by NameResolutionError("HTTPSConnection(host='careers-peelregion.icims.com', port=443):
+toronto-html bot 200 222662 final=https://jobs.toronto.ca/jobsatcity/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=Apache
+toronto-html browser 200 222663 final=https://jobs.toronto.ca/jobsatcity/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=Apache
+toronto-rss bot 200 97 final=https://jobs.toronto.ca/services/rss/job/?locale=en_US&keywords=() server=Apache
+toronto-rss browser 200 97 final=https://jobs.toronto.ca/services/rss/job/?locale=en_US&keywords=() server=Apache
+mississauga-html bot 200 64284 final=https://jobs.mississauga.ca/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=nginx
+mississauga-html browser 200 64285 final=https://jobs.mississauga.ca/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=nginx
+ottawa-html bot 200 105696 final=https://jobs-emplois.ottawa.ca/city-jobs/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=Apache
+ottawa-html browser 200 105696 final=https://jobs-emplois.ottawa.ca/city-jobs/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 server=Apache
+durham bot 200 130339 final=https://www.durham.ca/regional-government/careers-and-volunteering/job-postings/ server=None
+durham browser 200 130339 final=https://www.durham.ca/regional-government/careers-and-volunteering/job-postings/ server=None
+hamilton bot 200 1042780 final=https://www.hamilton.ca/city-council/jobs-city server=cloudflare
+hamilton browser 200 1042780 final=https://www.hamilton.ca/city-council/jobs-city server=cloudflare
+york bot 200 230071 final=https://www.york.ca/york-region/careers server=cloudflare
+york browser 200 230071 final=https://www.york.ca/york-region/careers server=cloudflare

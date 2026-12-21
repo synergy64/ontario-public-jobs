@@ -1,0 +1,199 @@
+
+=== City of Brampton
+    https://www.brampton.ca/EN/City-Hall/Careers/Pages/Welcome.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.brampton.ca/EN/City-Hall/Careers/Pages/Welcome.aspx
+
+=== City of Markham
+    https://www.markham.ca/about-city-markham/careers
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.markham.ca/about-city-markham/careers
+
+=== City of Vaughan
+    https://www.vaughan.ca/about-city-vaughan/careers
+    platforms: -
+    ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.vaughan.ca/about-city-vaughan/careers
+
+=== City of Richmond Hill
+    https://www.richmondhill.ca/en/find-or-learn-about/Careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.richmondhill.ca/en/find-or-learn-about/Careers.aspx
+
+=== Halton Region
+    https://www.halton.ca/The-Region/Careers
+    platforms: -
+    ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.halton.ca/The-Region/Careers
+
+=== Town of Oakville
+    https://www.oakville.ca/town-hall/careers/
+    platforms: taleo
+    link: 'Skip to Content' -> https://www.oakville.ca/town-hall/careers/
+    link: 'Why Oakville Because we value our people.' -> https://www.oakville.ca/town-hall/careers/why-oakville/
+    link: 'Our Culture A place to work, live, grow and be recognized.' -> https://www.oakville.ca/town-hall/careers/our-culture/
+    link: 'Current Opportunities Explore jobs and volunteer opportuniti' -> https://www.oakville.ca/town-hall/careers/current-opportunities/
+    link: 'Inclusion, Diversity, Equity and Accessibility We strive to ' -> https://www.oakville.ca/town-hall/careers/idea-in-recruitment/
+
+=== City of Burlington
+    https://www.burlington.ca/en/your-city/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.burlington.ca/en/your-city/careers.aspx
+
+=== Town of Milton
+    https://www.milton.ca/en/town-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.milton.ca/en/town-hall/careers.aspx
+
+=== Region of Waterloo
+    https://www.regionofwaterloo.ca/en/regional-government/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.regionofwaterloo.ca/en/regional-government/careers.aspx
+
+=== City of Kitchener
+    https://www.kitchener.ca/en/city-services/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.kitchener.ca/en/city-services/careers.aspx
+
+=== City of Waterloo
+    https://www.waterloo.ca/en/government/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.waterloo.ca/en/government/careers.aspx
+
+=== City of Cambridge
+    https://www.cambridge.ca/en/your-city/careers.aspx
+    platforms: -
+    link: 'Skip to main content' -> https://www.cambridge.ca/mayor-city-council-government/careers/
+    link: 'Skip to footer' -> https://www.cambridge.ca/mayor-city-council-government/careers/
+    link: 'Careers' -> https://www.cambridge.ca/mayor-city-council-government/careers/
+    link: 'Current Opportunities' -> https://www.cambridge.ca/mayor-city-council-government/careers/current-opportunities/
+    link: 'Benefits and Employee Experience' -> https://www.cambridge.ca/mayor-city-council-government/careers/benefits-and-employee-experience/
+    link: 'Working in Cambridge' -> https://www.cambridge.ca/mayor-city-council-government/careers/working-in-cambridge/
+    link: 'Common Questions' -> https://www.cambridge.ca/mayor-city-council-government/careers/common-questions-about-the-hiring-process/
+    link: 'Join the Beneva Recreation Complex team' -> https://www.cambridge.ca/mayor-city-council-government/careers/join-the-beneva-recreation-complex-team/
+    link: 'Volunteering' -> https://www.cambridge.ca/mayor-city-council-government/careers/volunteering/
+    link: 'Common Questions about the Hiring Process' -> https://www.cambridge.ca/mayor-city-council-government/careers/common-questions-about-the-hiring-process/
+    link: 'Join the Beneva Recreation Complex Team' -> https://www.cambridge.ca/mayor-city-council-government/careers/join-the-beneva-recreation-complex-team/
+    link: 'Employee Code of Conduct' -> https://www.cambridge.ca/mayor-city-council-government/careers/employee-code-of-conduct/
+
+=== City of London
+    https://london.ca/government/careers
+    platforms: -
+    ERROR: HTTPError: 403 Client Error: Forbidden for url: https://london.ca/government/careers
+
+=== City of Windsor
+    https://www.citywindsor.ca/cityhall/Careers
+    platforms: -
+    link: '' -> https://www.citywindsor.ca/cityhall/Careers
+    link: 'Employment Opportunities' -> https://www.citywindsor.ca/city-hall/employment-opportunities
+    link: 'Employment and Training Services (ETS)' -> https://www.citywindsor.ca/residents/ets-for-success
+    link: 'Physician Recruitment' -> https://www.citywindsor.ca/business/physician-recruitment
+    link: 'Job Postings' -> https://www.citywindsor.ca/city-hall/employment-opportunities/current-job-postings
+
+=== Niagara Region
+    https://www.niagararegion.ca/business/careers/
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.niagararegion.ca/business/careers/
+
+=== City of St. Catharines
+    https://www.stcatharines.ca/en/city-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.stcatharines.ca/en/city-hall/careers.aspx
+
+=== City of Oshawa
+    https://www.oshawa.ca/en/city-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.oshawa.ca/en/city-hall/careers.aspx
+
+=== Town of Whitby
+    https://www.whitby.ca/en/town-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.whitby.ca/en/town-hall/careers.aspx
+
+=== City of Pickering
+    https://www.pickering.ca/en/city-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.pickering.ca/en/city-hall/careers.aspx
+
+=== City of Barrie
+    https://www.barrie.ca/government-news/careers
+    platforms: -
+    ERROR: HTTPError: 403 Client Error: Forbidden for url: https://www.barrie.ca/government-news/careers-employment-ARCHIVED
+
+=== County of Simcoe
+    https://www.simcoe.ca/careers
+    platforms: pdf-postings, rss-feed
+    link: 'Skip to Main Content' -> https://simcoe.ca/residents/paramedic-services/careers/
+    link: 'JOBS' -> https://simcoe.ca/hr
+    link: 'Employment' -> https://simcoe.ca/hr
+    link: '' -> https://simcoe.ca/residents/paramedic-services/careers/
+    link: 'Career Opportunity' -> https://simcoe.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+    link: 'HERE' -> https://simcoe.ca/wp-content/uploads/2026/09/2026-Fall-Recruitment-Important-Dates-Updated-.docx
+    link: 'HERE' -> https://simcoe.ca/wp-content/uploads/2025/12/2026-Spring-Recruitment-Package.pdf
+    link: 'Career Opportunities– Join Our Team' -> https://simcoe.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+
+=== City of Guelph
+    https://guelph.ca/city-hall/jobs-and-careers/
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://guelph.ca/city-hall/jobs-and-careers/
+
+=== City of Kingston
+    https://www.cityofkingston.ca/city-hall/careers
+    platforms: -
+    link: 'Skip to main content' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/
+    link: 'Skip to footer' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/
+    link: 'I Want To' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/
+    link: 'Careers and Volunteering' -> https://www.cityofkingston.ca/careers-and-volunteering/
+    link: 'applicant resources.' -> https://www.cityofkingston.ca/careers-and-volunteering/applicant-resources/
+    link: 'Current Career Opportunities Discover our current career opp' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/current-career-opportunities/
+    link: 'Student Opportunities Discover our current student job oppor' -> https://www.cityofkingston.ca/careers-and-volunteering/student-opportunities/
+    link: 'Volunteer Firefighter Recruitment Serve your community and g' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/volunteer-firefighter-recruitment/
+    link: 'Bus Operator Recruitment Help keep Kingston moving! Learn mo' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/bus-operator-recruitment/
+    link: 'Crossing Guard Recruitment Join our school crossing guard te' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/crossing-guard-recruitment/
+    link: 'Lifeguards & Swim Instructors Join the aquatics team, meet n' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/lifeguards-swim-instructors/
+    link: 'Career Opportunities' -> https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/
+
+=== City of Greater Sudbury
+    https://www.greatersudbury.ca/city-hall/careers/
+    platforms: -
+    ERROR: ConnectionError: HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Max retries exceeded with url: /city-hall/careers/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.greatersudbu
+
+=== City of Thunder Bay
+    https://www.thunderbay.ca/en/city-hall/careers.aspx
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.thunderbay.ca/en/city-hall/careers.aspx
+
+=== City of Peterborough
+    https://www.peterborough.ca/en/city-hall/careers.aspx
+    platforms: successfactors
+    link: 'Skip to main content' -> https://www.peterborough.ca/council-city-hall/careers/
+    link: 'Skip to footer' -> https://www.peterborough.ca/council-city-hall/careers/
+    link: 'Sponsorship Opportunities' -> https://www.peterborough.ca/business-building-development/sponsorship-opportunities/
+    link: 'Careers' -> https://www.peterborough.ca/council-city-hall/careers/
+    link: 'Physician Recruitment' -> https://www.peterborough.ca/council-city-hall/physician-recruitment/
+    link: 'Permanent opportunities' -> https://www.peterborough.ca/council-city-hall/careers/
+    link: 'Development Engineering Technologist II' -> https://career17.sapsf.com/sfcareer/jobreqcareer?jobId=245&company=thecorpo01
+    link: 'Inspector, Large and Complex Buildings' -> https://career17.sapsf.com/sfcareer/jobreqcareer?jobId=244&company=thecorpo01
+    link: 'Junior Leader, School Age Program' -> https://career17.sapsf.com/sfcareer/jobreqcareer?jobId=255&company=thecorpo01
+    link: 'Maintenance Operator - WTP' -> https://career17.sapsf.com/sfcareer/jobreqcareer?jobId=201&company=thecorpo01
+    link: 'Zoning Administrator' -> https://career17.sapsf.com/sfcareer/jobreqcareer?jobId=242&company=thecorpo01?jobId=242&company=thecorpo01
+    link: 'Temporary and Seasonal opportunities' -> https://www.peterborough.ca/council-city-hall/careers/
+
+=== County of Wellington
+    https://www.wellington.ca/careers
+    platforms: -
+    ERROR: HTTPError: 404 Client Error: Not Found for url: https://www.wellington.ca/careers
+
+=== City of Brantford
+    https://www.brantford.ca/en/your-government/careers.aspx
+    platforms: -
+    link: 'Skip to main content' -> https://www.brantford.ca/your-government/careers/
+    link: 'Skip to footer' -> https://www.brantford.ca/your-government/careers/
+    link: 'Careers' -> https://www.brantford.ca/your-government/careers/
+    link: 'Jobs and Volunteering' -> https://www.brantford.ca/your-government/careers/
+    link: 'I Want To' -> https://www.brantford.ca/your-government/careers/
+    link: 'Who We Are' -> https://www.brantford.ca/your-government/careers/who-we-are/
+    link: 'Why Brantford' -> https://www.brantford.ca/your-government/careers/why-brantford/
+    link: 'Current Opportunities' -> https://www.brantford.ca/your-government/careers/current-opportunities/
+    link: 'Resources' -> https://www.brantford.ca/your-government/careers/resources/
+    link: 'Current Opportunities Check our listing of current job openi' -> https://www.brantford.ca/your-government/careers/current-opportunities/
+    link: 'Why Brantford Why the City of Brantford is a career destinat' -> https://www.brantford.ca/your-government/careers/why-brantford/
+    link: 'Volunteer Opportunities Discover rewarding volunteer opportu' -> https://www.brantford.ca/things-to-do/volunteering/
