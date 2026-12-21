@@ -4,10 +4,16 @@
 # runs in its own copy of the repo, never in a working copy.
 export PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin
 
+# GitHub access: a key limited to this repo, kept in the macOS keychain (see
+# README). Only the commands run through with_key see it, never the scraper.
+KEY=$(security find-generic-password -a "$USER" -s ontario-public-jobs-key -w 2>/dev/null)
+with_key() { GH_TOKEN="$KEY" GIT_TERMINAL_PROMPT=0 "$@"; }
+
 main() {
   local home="$HOME/Library/Application Support/ontario-public-jobs"
   cd "$home/repo" || exit 1
   echo "=== $(date '+%F %T')"
+  [ -n "$KEY" ] || echo "No limited key in the keychain; using this Mac's normal GitHub sign-in"
   for i in {1..20}; do  # the network can take a moment after waking
     curl -sfo /dev/null --max-time 10 https://github.com && break
     [ "$i" = 20 ] && { echo "No network"; exit 1; }
@@ -24,10 +30,10 @@ main() {
     git diff --cached --quiet && { echo "No changes"; exit 0; }
     git -c user.name="job-scraper-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
       commit -q -m "Update job postings from blocked sites $(date +%F)"
-    if git push -q origin HEAD:main; then
+    if with_key git push -q origin HEAD:main; then
       echo "Pushed"
       # opened by a workflow, since GitHub doesn't email you about your own issues
-      [ -s new_jobs.md ] && gh workflow run alert.yml -f body="$(cat new_jobs.md)"
+      [ -s new_jobs.md ] && with_key gh workflow run alert.yml -f body="$(cat new_jobs.md)"
       exit 0
     fi
   done

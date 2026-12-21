@@ -68,6 +68,14 @@ Student, summer, co-op, intern and camp counsellor jobs are never shown or repor
 
 Some sites refuse GitHub's servers but answer a home connection. `scripts/mac_scrape.sh` scrapes just those (`--blocked`) and pushes the results; `.github/workflows/alert.yml` then opens the notification issue. macOS runs it at 3:30 am and 3:30 pm (or on waking, if asleep then) through `~/Library/LaunchAgents/com.synergy64.ontario-public-jobs.plist`, using a separate copy of this repo in `~/Library/Application Support/ontario-public-jobs`. The log is `scrape.log` in that folder.
 
+The job signs in to GitHub with a key that only works on this repo: a fine-grained personal access token with **Contents** and **Actions** set to *Read and write*. To add or replace it, run this and paste the token when asked (nothing shows as you paste):
+
+```bash
+security add-generic-password -U -a "$USER" -s ontario-public-jobs-key -w
+```
+
+Without a key, the job uses the Mac's normal `gh` sign-in and says so in the log. If the key expires, the log shows "Could not push".
+
 To stop it:
 
 ```bash
