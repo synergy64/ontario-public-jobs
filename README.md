@@ -1,10 +1,10 @@
 # Ontario public jobs
 
-One page listing job postings from Ontario municipalities, regions, aggregator job boards and the Ontario Public Service, refreshed every morning, filtered by default to **IT** and **HR** roles.
+One page listing job postings from Ontario municipalities, regions, aggregator job boards and the Ontario Public Service, refreshed twice a day, filtered by default to **IT** and **HR** roles.
 
 ## How it works
 
-1. **Daily scrape** (`.github/workflows/scrape.yml`, 5:17 am Toronto time): `scraper/run.py` visits every enabled source in `sources.yaml`, tags each posting by field (`scraper/classify.py`) and merges the results into `docs/data/jobs.json`. It records when each posting was first seen and marks postings removed when they disappear.
+1. **Twice-daily scrape** (`.github/workflows/scrape.yml`, 3:07 am and 3:07 pm Toronto time): `scraper/run.py` visits every enabled source in `sources.yaml`, tags each posting by field (`scraper/classify.py`) and merges the results into `docs/data/jobs.json`. It records when each posting was first seen and marks postings removed when they disappear.
 2. **Web page** (`docs/index.html`, served by GitHub Pages): search, filter by field or employer, "New since your last visit" badges, closing-soon flags, starred postings, and a source-health table.
 3. **Notifications**: when new IT/HR postings appear, the workflow opens a GitHub issue listing them. GitHub emails you about new issues in repositories you watch.
 
@@ -16,7 +16,7 @@ A source that fails never breaks the run. Its previous postings stay listed, and
 2. **Settings → Pages**: Source = *Deploy from a branch*, Branch = `main`, folder = `/docs`. (Pages on a free account needs a public repo.)
 3. **Settings → Actions → General → Workflow permissions**: *Read and write permissions*.
 4. **Actions → Daily job scrape → Run workflow** to do the first run now. The first run sends no notification, since every posting would count as new.
-5. Watch the repo (**Watch → All activity**, or **Custom → Issues**) to get the daily emails.
+5. Watch the repo (**Watch → All activity**, or **Custom → Issues**) to get the emails.
 
 ## Sources
 

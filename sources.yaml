@@ -1,10 +1,10 @@
-# Job sources. Each entry is scraped once a day by .github/workflows/scrape.yml.
+# Job sources. Each entry is scraped twice a day by .github/workflows/scrape.yml.
 #
 #   id        unique short name (used in URLs/ids — don't change once live)
 #   employer  display name
 #   level     province | region | county | city | town | township | aggregator
 #   type      a name from ADAPTERS in scraper/adapters/__init__.py
-#   enabled   false = skipped by the daily run (still runnable with --only)
+#   enabled   false = skipped by scheduled runs (still runnable with --only)
 #   verified  true once a real run has been checked by eye
 #
 # The first real run happens on GitHub (this was written without being able to

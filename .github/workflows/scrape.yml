@@ -2,7 +2,8 @@ name: Daily job scrape
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # 10:17 UTC = 5:17 am Toronto (EST) / 6:17 am (EDT)
+    - cron: "7 3,15 * * *"   # 3:07 am and 3:07 pm; GitHub may delay or drop runs set for exactly on the hour
+      timezone: "America/Toronto"
   workflow_dispatch:
     inputs:
       only:
@@ -48,7 +49,7 @@ jobs:
         run: |
           if [ -s new_jobs.md ]; then
             echo "[Open the full list](https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/)" >> new_jobs.md
-            gh issue create --title "New IT/HR postings $(date -u +%F)" --body-file new_jobs.md
+            gh issue create --title "New IT/HR postings $(TZ=America/Toronto date '+%F %-I %p')" --body-file new_jobs.md
           else
             echo "No new watched postings today"
           fi
