@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 RETAIN_DAYS = 60
 EMPTY_DAYS = 1    # a source must be empty this long before its old postings are retired
+STALE_DAYS = 14   # unconfirmed this long (site failing or blocked) = assume it is gone
 WORKERS = 24      # sites scraped at the same time
 WATCHED = ["IT", "HR"]  # fields reported in new_jobs.md
 
@@ -122,8 +123,10 @@ def merge(existing: dict[str, dict], results: dict[str, list], today: str) -> tu
                 if scraped or d.setdefault("missing_since", today) <= limit:
                     d["active"] = False
                     d["removed"] = today
+    stale = (date.fromisoformat(today) - timedelta(days=STALE_DAYS)).isoformat()
     for d in jobs.values():  # sources that are failing or gone can't tell us a posting closed
-        if d.get("active") and d.get("last_seen", today) < today and d.get("closes") and d["closes"] < today:
+        if d.get("active") and (d.get("last_seen", today) < stale or (
+                d.get("last_seen", today) < today and d.get("closes") and d["closes"] < today)):
             d["active"] = False
             d["removed"] = today
     cutoff = (date.fromisoformat(today) - timedelta(days=RETAIN_DAYS)).isoformat()

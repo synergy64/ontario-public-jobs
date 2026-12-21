@@ -62,3 +62,11 @@ def test_duplicates_prefer_the_employer():
     mark_duplicates(rows, {"board"})
     assert {r["id"]: r.get("duplicate_of") for r in rows if r.get("duplicate_of")} == {"1": "2"}
     assert new_jobs_markdown(rows, "2026-12-01").count("IT Analyst") == 2
+
+
+def test_unconfirmed_postings_expire():
+    jobs, _ = merge({}, {"a": [J("Clerk")]}, "2026-12-01")
+    jobs, _ = merge(jobs, {}, "2026-12-15")
+    assert all(j["active"] for j in jobs.values())
+    jobs, _ = merge(jobs, {}, "2026-12-16")
+    assert not any(j["active"] for j in jobs.values())
