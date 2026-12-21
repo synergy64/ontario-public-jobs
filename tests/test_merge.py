@@ -1,6 +1,8 @@
 from scraper.dedupe import mark_duplicates
 from scraper.models import Job
-from scraper.run import merge, new_jobs_markdown
+from datetime import datetime, timedelta, timezone
+
+from scraper.run import blocked_sources, merge, merge_status, new_jobs_markdown
 
 
 def J(title, src="a"):
@@ -70,3 +72,15 @@ def test_unconfirmed_postings_expire():
     assert all(j["active"] for j in jobs.values())
     jobs, _ = merge(jobs, {}, "2026-12-16")
     assert not any(j["active"] for j in jobs.values())
+
+
+def test_home_runs_cover_blocked_sources():
+    now, on = datetime(2026, 12, 21, 8, tzinfo=timezone.utc), {"a", "b"}
+    err, ok = {"state": "error", "count": 0}, {"state": "ok", "count": 3}
+    s = merge_status({"gone": ok}, {"a": err, "b": ok}, on, now)
+    assert set(s) == on and blocked_sources(s) == {"a"}
+    s = merge_status(s, {"a": ok}, on, now, via_home=True)
+    assert s["a"]["state"] == "ok" and blocked_sources(s) == {"a"}       # stays on the home list
+    assert merge_status(s, {"a": err}, on, now + timedelta(hours=12))["a"]["state"] == "ok"
+    assert merge_status(s, {"a": err}, on, now + timedelta(hours=40))["a"]["state"] == "error"
+    assert blocked_sources(merge_status(s, {"a": ok}, on, now)) == set()  # GitHub can read it again

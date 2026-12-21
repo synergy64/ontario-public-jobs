@@ -54,6 +54,16 @@ pip install -r requirements.txt
 python -m scraper.run --dry-run --only my-new-source
 ```
 
+## Covering blocked sites from a Mac
+
+Some sites refuse GitHub's servers but answer a home connection. `scripts/mac_scrape.sh` scrapes just those (`--blocked`) and pushes the results; `.github/workflows/alert.yml` then opens the notification issue. macOS runs it at 3:30 am and 3:30 pm (or on waking, if asleep then) through `~/Library/LaunchAgents/com.synergy64.ontario-public-jobs.plist`, using a separate copy of this repo in `~/Library/Application Support/ontario-public-jobs`. The log is `scrape.log` in that folder.
+
+To stop it:
+
+```bash
+launchctl bootout gui/$(id -u)/com.synergy64.ontario-public-jobs; rm ~/Library/LaunchAgents/com.synergy64.ontario-public-jobs.plist
+```
+
 ## Changing the fields
 
 Edit `CATEGORIES` in `scraper/classify.py` (keyword regexes per field), the `WATCHED` list in `scraper/run.py` (which fields trigger the notification issue), and `CATS` / the default `cats` in `docs/index.html`.

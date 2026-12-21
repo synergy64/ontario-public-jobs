@@ -1,0 +1,23 @@
+name: New postings alert
+
+on:
+  workflow_dispatch:   # started by scripts/mac_scrape.sh
+    inputs:
+      body:
+        description: "Issue text"
+        required: true
+
+permissions:
+  issues: write
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BODY: ${{ inputs.body }}
+        run: |
+          printf '%s\n\n[Open the full list](https://%s.github.io/%s/)\n' "$BODY" "$GITHUB_REPOSITORY_OWNER" "${GITHUB_REPOSITORY#*/}" > body.md
+          gh issue create --title "New IT/HR postings $(TZ=America/Toronto date '+%F %-I %p')" --body-file body.md
