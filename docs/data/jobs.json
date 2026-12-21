@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:32:09+00:00",
+ "updated": "2026-12-21T21:34:02+00:00",
  "jobs": [
   {
    "source_id": "municipal-world",
@@ -15430,7 +15430,8 @@
    "id": "f1f31834bdf235ac",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true
+   "active": false,
+   "removed": "2026-12-21"
   },
   {
    "source_id": "belleville",
@@ -21450,7 +21451,8 @@
    "id": "c9333c829368220c",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true
+   "active": false,
+   "removed": "2026-12-21"
   },
   {
    "source_id": "parry-sound",
@@ -25370,7 +25372,8 @@
    "id": "25968846da417614",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true
+   "active": false,
+   "removed": "2026-12-21"
   },
   {
    "source_id": "windsor",
@@ -26634,6 +26637,22 @@
    "level": "township",
    "categories": [],
    "id": "fce6fd9e1605a00c",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true
+  },
+  {
+   "source_id": "markstay-warren",
+   "employer": "Municipality of Markstay-Warren",
+   "title": "Facility Operator – Casual Part-Time",
+   "url": "https://markstay-warren.ca/wp-content/uploads/2026/11/Facility-Operator-Casual-Part-Time-Job-Posting-Description.pdf",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "closes": "",
+   "level": "township",
+   "categories": [],
+   "id": "c97efcdff5e09dac",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "active": true
