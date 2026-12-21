@@ -119,3 +119,56 @@ def test_classify_real_titles():
     assert categorize("PEOPLE SERVICES CONSULTANT") == ["HR"]
     assert categorize("Senior Engineer, Infrastructure Projects") == []
     assert categorize("Public Health Inspector") == []
+
+
+# ---- Fixtures saved from the live sites on 2026-12-21 ----------------------
+
+def test_amcto_live_page():
+    import yaml
+    src = next(s for s in yaml.safe_load(open("sources.yaml"))["sources"] if s["id"] == "amcto-job-board")
+    jobs = links.parse_page(src, read("amcto_live.html"),
+                            "https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board")
+    assert len(jobs) >= 10
+    j = jobs[0]
+    assert j.title == "Chief Building Official/By-Law Enforcement Officer"
+    assert j.employer == "Municipality of Red Lake"
+    assert j.closes == "2026-12-24"
+    assert all(x.title != "View Job" for x in jobs)
+
+
+def test_toronto_tiles_live_page():
+    src = {"id": "toronto", "employer": "City of Toronto"}
+    jobs = successfactors.parse_search_page(src, read("toronto_tiles_live.html"),
+                                            "https://jobs.toronto.ca/jobsatcity/search/")
+    assert len(jobs) == 25          # first page of 32; the scraper pages through the rest
+    assert jobs[0].title == "INFECTION PREVENTION & CONTROL MANAGER"
+    assert jobs[0].department == "Audit, Compliance & Inspections"
+    assert sum(1 for j in jobs if j.posted) == 25
+
+
+def test_mississauga_live_page():
+    src = {"id": "mississauga", "employer": "City of Mississauga"}
+    jobs = successfactors.parse_search_page(src, read("mississauga_live.html"), "https://jobs.mississauga.ca/search/")
+    assert len(jobs) == 12
+    assert jobs[0].title == "Mechanic, Transit" and jobs[0].posted == "2026-12-18"
+
+
+def test_bamboohr():
+    from scraper.adapters import bamboohr
+    src = {"id": "ham", "employer": "City of Hamilton", "base": "https://cityofhamilton.bamboohr.com"}
+    jobs = bamboohr.parse(src, {"result": [
+        {"id": "812", "jobOpeningName": "Senior Business Analyst", "departmentLabel": "IT",
+         "location": {"city": "Hamilton", "state": "Ontario"}, "isRemote": None}]})
+    assert jobs[0].url == "https://cityofhamilton.bamboohr.com/careers/812"
+    assert jobs[0].location == "Hamilton, Ontario"
+
+
+def test_aspnet_form_fields():
+    from scraper.adapters import aspnet_search
+    html = """<form><input type=hidden name=__VIEWSTATE value=abc>
+      <input type=text name=q><input type=checkbox name=c1 value=on checked>
+      <input type=checkbox name=c2 value=on><select name=s><option value=1>a</option>
+      <option value=2 selected>b</option></select>
+      <input type=submit name="ctl00$MainContent$btnSearch" value=Search></form>"""
+    d = aspnet_search.form_fields(html, "ctl00$MainContent$btnSearch")
+    assert d == {"__VIEWSTATE": "abc", "q": "", "c1": "on", "s": "2", "ctl00$MainContent$btnSearch": "Search"}

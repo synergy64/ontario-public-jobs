@@ -26,9 +26,11 @@ def parse_search_page(src: dict, html: str, page_url: str):
         a = row.select_one("a.jobTitle-link") or row.select_one("a[href*='/job/']")
         if not a:
             continue
-        loc = row.select_one(".jobLocation, [data-col='location']")
-        date = row.select_one(".jobDate, [data-col='referencedate']")
-        dept = row.select_one(".jobDepartment, .jobFacility, [data-col='department']")
+        # table layout uses .jobX spans; tile layout uses ids like job-123-desktop-section-date-value
+        loc = row.select_one(".jobLocation, [data-col='location'], [id$='-desktop-section-location-value']")
+        date = row.select_one(".jobDate, [data-col='referencedate'], [id$='-desktop-section-date-value']")
+        dept = row.select_one(".jobDepartment, .jobFacility, [data-col='department'], "
+                              "[id$='-desktop-section-department-value']")
         jobs.append(make_job(
             src, title=clean(a.get_text()), url=absolute(page_url, a["href"]),
             location=clean(loc.get_text()) if loc else "",

@@ -16,11 +16,13 @@ sources:
   - id: ontario-public-service
     employer: Ontario Public Service
     level: province
-    type: links
+    type: aspnet_search          # jobs only appear after pressing Search
     url: https://www.gojobs.gov.on.ca/Search.aspx
-    link_pattern: '(?i)Preview\.aspx\?.*JobID=\d+'
+    button: ctl00$MainContent$btnSearch
+    link_pattern: '(?i)JobID=\d+'
     enabled: true
-    verified: false
+    verified: false              # 2026-12-21: form confirmed; result markup not yet seen
+    # NB: a desktop-browser User-Agent gets a Radware bot challenge here; the default one works.
 
   # ---- Aggregators (cover many smaller municipalities) --------------------
   - id: amo-job-bank
@@ -30,7 +32,7 @@ sources:
     url: https://www.amo.on.ca/jobs
     link_pattern: '(?i)amo\.on\.ca/(?:system/files/assets/job/file/.+\.pdf|jobs/[a-z0-9-]{6,})$'
     employer_from_text: true
-    enabled: true
+    enabled: false               # 2026-12-21: Cloudflare returns 403 to GitHub's servers
     verified: false
 
   - id: amcto-job-board
@@ -42,11 +44,12 @@ sources:
       - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=1
       - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=2
       - https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board?page=3
-    link_pattern: '(?i)amcto\.com/(?:job-board|jobs?|careers?|node)/[a-z0-9-]{4,}$'
-    exclude_pattern: '(?i)/municipal-careers/job-board'
-    employer_from_text: true
+    link_pattern: '(?i)/municipal-careers/job-board/[a-z0-9-]{4,}$'
+    selectors:
+      employer: .views-field-field-organization
+      closes: .views-field-field-date
     enabled: true
-    verified: false
+    verified: true               # 2026-12-21 against the live page
 
   # ---- Cities & regions with known hiring platforms -----------------------
   - id: toronto
@@ -56,7 +59,7 @@ sources:
     base: https://jobs.toronto.ca
     path: /jobsatcity
     enabled: true
-    verified: false
+    verified: true               # tile layout; RSS feed is empty, HTML search used
 
   - id: ottawa
     employer: City of Ottawa
@@ -65,7 +68,7 @@ sources:
     base: https://jobs-emplois.ottawa.ca
     path: /city-jobs
     enabled: true
-    verified: false
+    verified: true
 
   - id: mississauga
     employer: City of Mississauga
@@ -74,74 +77,50 @@ sources:
     base: https://jobs.mississauga.ca
     path: ""
     enabled: true
-    verified: false
+    verified: true
 
   - id: peel-region
     employer: Region of Peel
     level: region
     type: icims
     base: https://careers-peelregion.icims.com
-    enabled: true
+    enabled: false               # 2026-12-21: this host no longer exists; new Peel site TBD
     verified: false
 
-  # ---- Known job pages, platform not yet identified -----------------------
-  # Run the "Probe a careers page" workflow on these to find out what they use,
-  # then switch `type` and enable.
-  - id: durham-region
-    employer: Region of Durham
-    level: region
-    type: links
-    url: https://www.durham.ca/en/regional-government/job-postings.aspx
-    link_pattern: '(?i)(?:jobid=|/job/|posting\w*/[a-z0-9-]{6,}|\.pdf$)'
-    enabled: false
-    verified: false
-
+  # ---- Platforms found from live pages / bookmarks -----------------------
   - id: hamilton
     employer: City of Hamilton
     level: city
-    type: links
-    url: https://www.hamilton.ca/city-council/jobs-city
-    link_pattern: '(?i)(?:jobid=|/job/\d|/jobs/\d)'
-    enabled: false
-    verified: false
+    type: bamboohr
+    base: https://cityofhamilton.bamboohr.com
+    enabled: true
+    verified: false              # platform confirmed from hamilton.ca link
 
   - id: york-region
     employer: York Region
     level: region
     type: links
-    url: https://www.york.ca/york-region/careers
-    link_pattern: '(?i)(?:jobid=|/job/\d|/jobs/\d)'
-    enabled: false
+    url: https://york.hua.hrsmart.com/hr/ats/JobSearch/viewAll
+    link_pattern: '(?i)hrsmart\.com/.*(?:viewDetail|JobDetail|jobId=|/Posting/view/)'
+    enabled: true
+    verified: false              # platform confirmed from york.ca link; listing markup unseen
+
+  - id: durham-region
+    employer: Region of Durham
+    level: region
+    type: links
+    url: https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U
+    link_pattern: '(?i)JobOpeningId=\d+'
+    enabled: false               # PeopleSoft portal, needs a dedicated adapter
     verified: false
 
-# Large employers still to add. scripts/probe.py checks each page and guesses
-# which hiring platform it uses, so the right adapter can be configured.
+# Employers still to add. Run scripts/probe.py on these to see what they use.
+# (The first set of guessed URLs was mostly wrong; real careers links go here.)
 candidates:
-  - {name: City of Brampton,          url: https://www.brampton.ca/EN/City-Hall/Careers/Pages/Welcome.aspx}
-  - {name: City of Markham,           url: https://www.markham.ca/about-city-markham/careers}
-  - {name: City of Vaughan,           url: https://www.vaughan.ca/about-city-vaughan/careers}
-  - {name: City of Richmond Hill,     url: https://www.richmondhill.ca/en/find-or-learn-about/Careers.aspx}
-  - {name: Halton Region,             url: https://www.halton.ca/The-Region/Careers}
-  - {name: Town of Oakville,          url: https://www.oakville.ca/town-hall/careers/}
-  - {name: City of Burlington,        url: https://www.burlington.ca/en/your-city/careers.aspx}
-  - {name: Town of Milton,            url: https://www.milton.ca/en/town-hall/careers.aspx}
-  - {name: Region of Waterloo,        url: https://www.regionofwaterloo.ca/en/regional-government/careers.aspx}
-  - {name: City of Kitchener,         url: https://www.kitchener.ca/en/city-services/careers.aspx}
-  - {name: City of Waterloo,          url: https://www.waterloo.ca/en/government/careers.aspx}
+  - {name: Town of Oakville,          url: https://www.oakville.ca/town-hall/careers/}   # Taleo
+  - {name: City of Peterborough,      url: https://www.peterborough.ca/en/city-hall/careers.aspx}  # SuccessFactors
+  - {name: County of Simcoe,          url: https://www.simcoe.ca/careers}   # PDF postings + RSS
   - {name: City of Cambridge,         url: https://www.cambridge.ca/en/your-city/careers.aspx}
-  - {name: City of London,            url: https://london.ca/government/careers}
   - {name: City of Windsor,           url: https://www.citywindsor.ca/cityhall/Careers}
-  - {name: Niagara Region,            url: https://www.niagararegion.ca/business/careers/}
-  - {name: City of St. Catharines,    url: https://www.stcatharines.ca/en/city-hall/careers.aspx}
-  - {name: City of Oshawa,            url: https://www.oshawa.ca/en/city-hall/careers.aspx}
-  - {name: Town of Whitby,            url: https://www.whitby.ca/en/town-hall/careers.aspx}
-  - {name: City of Pickering,         url: https://www.pickering.ca/en/city-hall/careers.aspx}
-  - {name: City of Barrie,            url: https://www.barrie.ca/government-news/careers}
-  - {name: County of Simcoe,          url: https://www.simcoe.ca/careers}
-  - {name: City of Guelph,            url: https://guelph.ca/city-hall/jobs-and-careers/}
   - {name: City of Kingston,          url: https://www.cityofkingston.ca/city-hall/careers}
-  - {name: City of Greater Sudbury,   url: https://www.greatersudbury.ca/city-hall/careers/}
-  - {name: City of Thunder Bay,       url: https://www.thunderbay.ca/en/city-hall/careers.aspx}
-  - {name: City of Peterborough,      url: https://www.peterborough.ca/en/city-hall/careers.aspx}
-  - {name: County of Wellington,      url: https://www.wellington.ca/careers}
   - {name: City of Brantford,         url: https://www.brantford.ca/en/your-government/careers.aspx}

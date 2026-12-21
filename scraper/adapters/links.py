@@ -10,6 +10,7 @@ Config:
   exclude_pattern: '...'                            (optional)
   columns: {department: 1, location: 2, closes: 4}  (optional, 0-based <td> indices)
   employer_from_text: true                          (aggregators: guess employer from text)
+  selectors: {employer: ".org", closes: ".date"}    (optional CSS selectors inside each listing)
 """
 from __future__ import annotations
 
@@ -91,11 +92,19 @@ def parse_page(src: dict, html: str, page_url: str):
         if not closes:
             m = CLOSE_RE.search(ctx_text)
             closes = parse_date(m.group(1)) if m else ""
+        for name, css in src.get("selectors", {}).items():  # e.g. {employer: ".org"}
+            el = ctx.select_one(css)
+            if el is not None:
+                fields[name] = clean(el.get_text(" "))
+        if "closes" in src.get("selectors", {}) and fields.get("closes"):
+            closes = parse_date(fields["closes"]) or closes
+        fields.pop("closes", None)
         posted = parse_date(fields.pop("posted", ""))
         employer = None
         if src.get("employer_from_text"):
             m = EMPLOYER_RE.search(ctx_text.replace(title, " ", 1)) or EMPLOYER_RE.search(title)
             employer = clean(m.group(1)) if m else None
+        employer = fields.pop("employer", None) or employer
         jobs.append(make_job(src, title=title, url=url, closes=closes, posted=posted,
                              employer=employer, **fields))
     return dedupe(jobs)
