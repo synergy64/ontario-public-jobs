@@ -27,6 +27,11 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
         ],
         "exclude": [r"road|transportation infrastructure", r"water systems?", r"(?:recreation|aquatics?|camp|fitness|arts|community|seniors?|youth|activity) programmer"],
     },
+    "Student": {
+        "include": [r"\bstudents?\b", r"\bco-?op\b", r"\binterns?(?:hips?)?\b", r"\bsummer\b",
+                    r"\bcamp (?:counsell?or|leader|assistant|staff|instructor)s?\b"],
+        "exclude": [r"student (?:transportation|services|success)", r"\bco-?op housing"],
+    },
     "HR": {
         "include": [
             r"human resources?", r"(?-i:\bHR\b)", r"(?-i:\bHRIS\b)", r"people (?:and|&) culture",

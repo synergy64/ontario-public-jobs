@@ -8,6 +8,7 @@ Usage:
 
 Outputs (all under docs/data/, served by GitHub Pages):
   jobs.json    every job ever seen in the last RETAIN_DAYS, with first_seen/last_seen/active
+  text.json    descriptions of active postings, for the page's search
   status.json  per-source health from the latest run, plus known coverage gaps
 And new_jobs.md in the repo root: today's new postings in the watched fields
 (used by the workflow to open a GitHub issue, which emails you).
@@ -29,6 +30,7 @@ import yaml
 from .adapters import ADAPTERS
 from .classify import categorize
 from .dedupe import mark_duplicates
+from .details import read_postings
 from .http import make_session
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -131,6 +133,9 @@ def merge(existing: dict[str, dict], results: dict[str, list], today: str) -> tu
                 for k in ("posted", "closes", "location", "department"):
                     if not d.get(k) and old.get(k):
                         d[k] = old[k]
+                for k in ("pay", "read", "read_tries"):  # see details.py
+                    if k in old:
+                        d[k] = old[k]
             else:
                 d["first_seen"] = today
                 new.append(d)
@@ -162,7 +167,8 @@ def new_jobs_markdown(new: list[dict], today: str) -> str:
         return ""
     lines = [f"New {' / '.join(WATCHED)} postings found {today}:", ""]
     for j in sorted(watched, key=lambda j: (j["categories"], j["employer"], j["title"])):
-        extra = f" — closes {j['closes']}" if j.get("closes") else ""
+        extra = f" — {j['pay']}" if j.get("pay") else ""
+        extra += f" — closes {j['closes']}" if j.get("closes") else ""
         lines.append(f"- **[{', '.join(j['categories'])}]** [{j['title']}]({j['url']}) "
                      f"— {j['employer']}{extra}")
     return "\n".join(lines) + "\n"
@@ -201,6 +207,14 @@ def main(argv=None):
     merged, new = merge(existing, results, today)
     mark_duplicates(merged.values(), {s["id"] for s in sources if s.get("level") == "aggregator"})
 
+    for d in merged.values():  # so rule changes also reach postings that weren't scraped today
+        d["categories"] = categorize(d["title"], d.get("department", ""))
+    text_path = DATA / "text.json"
+    texts = json.loads(text_path.read_text()) if text_path.exists() else {}
+    read = read_postings(list(merged.values()), texts, sources, set(results), today)
+    text_path.write_text(json.dumps({k: texts[k] for k in sorted(texts) if k in merged and merged[k]["active"]},
+                                    indent=0, ensure_ascii=False))
+
     old_status = merge_status(old_status, status, enabled, datetime.now(timezone.utc), args.blocked)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -217,7 +231,8 @@ def main(argv=None):
     count = lambda state: sum(1 for s in status.values() if s["state"] == state)
     print(f"\n{len(status)} sources: {count('ok')} with postings, {count('empty')} empty, "
           f"{count('error')} failed; {len(new)} new jobs, "
-          f"{sum(1 for j in merged.values() if j['active'])} active total")
+          f"{sum(1 for j in merged.values() if j['active'])} active total; "
+          f"{read} postings read, pay known for {sum(1 for j in merged.values() if j['active'] and j.get('pay'))}")
     return 0
 
 

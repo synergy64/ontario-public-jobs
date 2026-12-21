@@ -13,12 +13,12 @@ main() {
     [ "$i" = 20 ] && { echo "No network"; exit 1; }
     sleep 15
   done
-  "$home/venv/bin/python" -c "import requests, bs4, yaml" 2>/dev/null || {
-    python3 -m venv --clear "$home/venv" && "$home/venv/bin/pip" install -q -r requirements.txt; } || exit 1
 
   for attempt in 1 2 3; do  # start over if the GitHub run pushed in the meantime
     git fetch -q origin main && git reset -q --hard origin/main || exit 1
     rm -f new_jobs.md
+    "$home/venv/bin/python" -c "import requests, bs4, yaml, pypdf" 2>/dev/null || {
+      python3 -m venv --clear "$home/venv" && "$home/venv/bin/pip" install -q -r requirements.txt; } || exit 1
     "$home/venv/bin/python" -m scraper.run --blocked || exit 1
     git add docs/data
     git diff --cached --quiet && { echo "No changes"; exit 0; }

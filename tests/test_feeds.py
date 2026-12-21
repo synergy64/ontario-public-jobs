@@ -167,9 +167,9 @@ def test_astro():
 @pytest.mark.parametrize("title,tags", [
     ("Lifeguard (Talent Pool)", []), ("Talent Acquisition Advisor", ["HR"]), ("Assistant Programmer - Youth", []),
     ("Programmer Analyst", ["IT"]), ("School Crossing Guard (database)", []), ("Database Administrator", ["IT"]),
-    ("Summer Student Recruitment", []), ("Recruitment Specialist", ["HR"]), ("I.T. Security Coordinator", ["IT"]),
-    ("Student Assistant, Information Systems", ["IT"]), ("Web & Digital Experience Specialist", ["IT"]),
-    ("Deputy Chief Technology Officer, Project Delivery", ["IT"]), ("Health & Safety Intern", ["HR"]), ("Water Systems Engineer", [])])
+    ("Summer Student Recruitment", ["Student"]), ("Recruitment Specialist", ["HR"]), ("I.T. Security Coordinator", ["IT"]),
+    ("Student Assistant, Information Systems", ["IT", "Student"]), ("Web & Digital Experience Specialist", ["IT"]),
+    ("Deputy Chief Technology Officer, Project Delivery", ["IT"]), ("Health & Safety Intern", ["Student", "HR"]), ("Water Systems Engineer", [])])
 def test_watched_field_tags(title, tags):
     assert categorize(title) == tags
 

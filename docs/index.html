@@ -31,6 +31,8 @@ h1{font-weight:300;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 
 .chips button[data-c=HR][aria-pressed=true]{background:#ffd28f;color:#2a1d00}
 .chips button[data-c=IT]{border-color:var(--sky);color:var(--sky)}
 .chips button[data-c=IT][aria-pressed=true]{color:#06213a}
+.chips button[data-c=Student]{border-color:#a8e6b0;color:#a8e6b0}
+.chips button[data-c=Student][aria-pressed=true]{background:#a8e6b0;color:#0b2a12}
 input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
 input[type=search]{flex:1 1 220px}
 select{flex:0 1 220px}
@@ -52,6 +54,12 @@ label.tog input{width:20px;height:20px;accent-color:var(--pink)}
 .tag{font-size:13px;border-radius:6px;padding:1px 8px;background:#173d63;color:var(--sky)}
 .tag.c-IT{background:#8fd3ff;color:#06213a;font-weight:700}
 .tag.c-HR{background:#ffd28f;color:#2a1d00;font-weight:700}
+.tag.c-Student{background:#a8e6b0;color:#0b2a12;font-weight:700}
+.pay{font-size:16px;font-weight:600;color:#a8e6b0;margin-top:2px}
+.pay.none{font-weight:400;font-size:14px;color:var(--soft)}
+.hit{color:var(--soft);font-size:15px;margin:6px 0 0;overflow-wrap:anywhere}
+.hit mark{background:#ffd28f;color:#2a1d00;border-radius:3px;padding:0 2px}
+.link{font:inherit;color:var(--sky);background:none;border:0;padding:0;min-height:44px;text-decoration:underline;cursor:pointer}
 .tag.new{background:var(--pink);color:#2a0612;font-weight:700}
 .tag.soon{background:transparent;border:1px solid var(--pink);color:var(--pink)}
 .side{text-align:right;font-size:14px;color:var(--soft);display:flex;flex-direction:column;align-items:flex-end;gap:4px}
@@ -91,7 +99,7 @@ footer{color:var(--soft);font-size:14px}
   <div class="wrap">
     <div class="row">
       <div class="row chips" id="cats" role="group" aria-label="Fields"></div>
-      <input type="search" id="q" placeholder="Search title, employer, location" aria-label="Search">
+      <input type="search" id="q" placeholder="Search titles and descriptions, e.g. intune" aria-label="Search">
       <select id="emp" aria-label="Employer"><option value="">All employers</option></select>
     </div>
     <div class="row">
@@ -110,7 +118,7 @@ footer{color:var(--soft);font-size:14px}
 
 <main class="band" style="padding-top:8px">
   <div class="wrap">
-    <div class="meta"><span id="count"></span><span>New = first seen after your last visit (remembered in this browser)</span></div>
+    <div class="meta"><span><span id="count"></span> <button class="link" id="widen" type="button" hidden></button></span><span>New = first seen after your last visit (remembered in this browser)</span></div>
     <ul id="list"></ul>
     <p class="empty" id="empty" hidden>No postings match these filters.</p>
 
@@ -125,7 +133,7 @@ footer{color:var(--soft);font-size:14px}
   </div>
 </main>
 
-<footer class="band"><div class="wrap">Postings are collected twice a day from each employer's own careers site. Always check the original posting before applying.</div></footer>
+<footer class="band"><div class="wrap">Postings are collected twice a day from each employer's own careers site. Pay is read automatically from the posting. Always check the original before applying.</div></footer>
 
 <script>
 {
@@ -149,26 +157,44 @@ else if (visit.cur === today) { lastSeen = visit.prev; }
 else { lastSeen = visit.cur; store.set("visit", {prev: visit.cur, cur: today}); }
 
 const CATS = ["IT", "HR", "All"];
-let state = Object.assign({cats: ["IT", "HR"], q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
+let state = Object.assign({cats: ["IT", "HR"], student: false, q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
 let stars = new Set(store.get("stars", []));
+let texts = {}, textState = "idle";
 let jobs = [], status = {}, gaps = [];
 
 function renderCats() {
   $("cats").innerHTML = CATS.map(c => {
     const on = c === "All" ? state.cats.length === 0 : state.cats.includes(c);
     return `<button type="button" data-c="${c}" aria-pressed="${on}">${c}</button>`;
-  }).join("");
+  }).join("") + `<button type="button" data-c="Student" aria-pressed="${state.student}" title="Only student, summer, co-op and intern jobs in the chosen fields">Student</button>`;
+}
+const inFields = j => (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
+  (!state.student || j.categories.includes("Student"));
+
+// Every word (or "quoted phrase") must appear: anywhere in the job's own details, or at
+// the start of a word in its description, so "sap" doesn't find "disappointed".
+const terms = () => (state.q.match(/"[^"]+"|[^\s"]+/g) || []).map(t => t.replace(/"/g, "").trim().toLowerCase()).filter(Boolean)
+  .map(t => ({t, re: new RegExp("(?<![\\p{L}\\p{N}])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "iu")}));
+const inTitle = (j, x) => `${j.title} ${j.employer} ${j.location} ${j.department}`.toLowerCase().includes(x.t);
+function snippet(j, find) {
+  const text = texts[j.id] || "", x = find.find(x => !inTitle(j, x)), m = x && x.re.exec(text);
+  if (!m) return "";
+  let a = Math.max(0, m.index - 80), b = Math.min(text.length, m.index + m[0].length + 100);
+  if (a) a = text.indexOf(" ", a) + 1;
+  if (b < text.length) b = Math.max(text.lastIndexOf(" ", b), m.index + m[0].length);
+  a = Math.min(a, m.index);
+  return `<p class="hit">${a ? "…" : ""}${esc(text.slice(a, m.index))}<mark>${esc(m[0])}</mark>${esc(text.slice(m.index + m[0].length, b))}${b < text.length ? "…" : ""}</p>`;
 }
 
-function filtered() {
-  const q = state.q.trim().toLowerCase();
+function filtered(anyField = false) {
+  const find = terms();
   let out = jobs.filter(j =>
     (state.showClosed || j.active !== false) && !j.duplicate_of &&
-    (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
+    (anyField || inFields(j)) &&
     (!state.emp || j.employer === state.emp) &&
     (!state.onlyNew || j.first_seen > lastSeen) &&
     (!state.onlyStar || stars.has(j.id)) &&
-    (!q || `${j.title} ${j.employer} ${j.location} ${j.department}`.toLowerCase().includes(q)));
+    find.every(x => inTitle(j, x) || x.re.test(texts[j.id] || "")));
   const by = {
     new: (a, b) => (b.first_seen + b.posted).localeCompare(a.first_seen + a.posted),
     closing: (a, b) => (a.closes || "9999").localeCompare(b.closes || "9999"),
@@ -180,7 +206,7 @@ function filtered() {
 function render() {
   store.set("filters", state);
   renderCats();
-  const rows = filtered();
+  const rows = filtered(), find = terms();
   const soon = plusDays(7);
   $("list").innerHTML = rows.map(j => {
     const isNew = j.first_seen > lastSeen;
@@ -198,7 +224,9 @@ function render() {
       <div>
         <div class="t"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
         <div class="e">${esc(j.employer)}${where ? " · " + where : ""}</div>
+        ${j.pay ? `<div class="pay">${esc(j.pay)}</div>` : j.read ? `<div class="pay none">Pay not found in posting</div>` : ""}
         <div class="tags">${tags}</div>
+        ${find.length ? snippet(j, find) : ""}
       </div>
       <div class="side">
         <button class="star" type="button" data-star="${esc(j.id)}" aria-pressed="${stars.has(j.id)}" aria-label="Star this posting">★</button>
@@ -208,11 +236,15 @@ function render() {
   }).join("");
   $("empty").hidden = rows.length > 0;
   const active = jobs.filter(j => j.active !== false && !j.duplicate_of);
-  const inCats = active.filter(j => !state.cats.length || j.categories.some(c => state.cats.includes(c)));
+  const inCats = active.filter(inFields);
   $("fNew").textContent = inCats.filter(j => j.first_seen > lastSeen).length;
   $("fShown").textContent = rows.length;
   $("fSoon").textContent = inCats.filter(j => j.closes && j.closes >= today && j.closes <= soon).length;
-  $("count").textContent = `${rows.length} of ${active.length} active postings`;
+  $("count").textContent = `${rows.length} of ${active.length} active postings` +
+    (!find.length || textState === "ready" ? "" : textState !== "failed" ? " (loading descriptions…)" : " (descriptions couldn't be loaded, so only titles were searched)");
+  const more = find.length ? filtered(true).length - rows.length : 0;
+  $("widen").hidden = !more;
+  $("widen").textContent = `Show ${more} more match${more === 1 ? "" : "es"} in all fields`;
   for (const id of ["q", "emp", "onlyNew", "onlyStar", "showClosed", "sort"]) {
     const el = $(id); if (el.type === "checkbox") el.checked = state[id]; else el.value = state[id];
   }
@@ -238,7 +270,8 @@ async function load(path) {
 
 $("cats").addEventListener("click", e => {
   const c = e.target.closest("button")?.dataset.c; if (!c) return;
-  if (c === "All") state.cats = [];
+  if (c === "Student") state.student = !state.student;
+  else if (c === "All") state.cats = [];
   else state.cats = state.cats.includes(c) ? state.cats.filter(x => x !== c) : [...state.cats, c];
   render();
 });
@@ -247,13 +280,21 @@ $("list").addEventListener("click", e => {
   stars.has(id) ? stars.delete(id) : stars.add(id);
   store.set("stars", [...stars]); render();
 });
-$("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+async function loadTexts() {  // descriptions are a big file, so fetch it only for a search
+  if (textState === "loading" || textState === "ready") return;
+  textState = "loading"; render();
+  try { texts = await load("data/text.json"); textState = "ready"; } catch { textState = "failed"; }
+  render();
+}
+$("q").addEventListener("focus", loadTexts);
+$("q").addEventListener("input", e => { state.q = e.target.value; loadTexts(); render(); });
 for (const id of ["emp", "sort"]) $(id).addEventListener("change", e => { state[id] = e.target.value; render(); });
 for (const id of ["onlyNew", "onlyStar", "showClosed"]) $(id).addEventListener("change", e => { state[id] = e.target.checked; render(); });
+$("widen").addEventListener("click", () => { state.cats = []; state.student = false; render(); });
 $("markSeen").addEventListener("click", () => { lastSeen = today; store.set("visit", {prev: today, cur: today}); render(); });
 
 addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(j => ({
-  Title: j.title, Employer: j.employer, Location: j.location, Fields: j.categories.join(", "),
+  Title: j.title, Employer: j.employer, Location: j.location, Pay: j.pay || "", Fields: j.categories.join(", "),
   Posted: j.posted, Closes: j.closes, "First seen": j.first_seen, Link: j.url, Starred: stars.has(j.id) ? "yes" : ""}))));
 
 (async () => {
@@ -269,6 +310,7 @@ addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(
     $("updated").textContent = "Couldn't load postings yet. The first daily run may not have happened.";
   }
   renderStatus(); render();
+  if (state.q.trim()) loadTexts();
 })();
 }
 </script>
