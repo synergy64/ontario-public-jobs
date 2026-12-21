@@ -23,12 +23,33 @@ from .common import absolute, clean, dedupe, make_job
 
 NAV_WORDS = re.compile(r"^(home|next|previous|prev|more|apply|apply now|read more|view|details|"
                        r"back|login|sign in|search|jobs|careers|\d+|»|«|>|<)$", re.I)
+GENERIC_LINK = re.compile(r"^(view|see|read|more|details|view job|view posting|job details|"
+                          r"read more|learn more|more info|view details|apply|apply now)\W*$", re.I)
 CLOSE_RE = re.compile(r"(?:clos\w*|deadline|apply by|until)[^0-9A-Za-z]{0,20}(.{0,40})", re.I)
 EMPLOYER_RE = re.compile(
     r"((?:City|Town|Township|Municipality|County|Region|Village|United Counties|District|"
     r"Regional Municipality|Corporation of the [A-Za-z ]+?) of [A-Z][A-Za-z.'\- ]+?"
-    r"|[A-Z][A-Za-z.'\- ]+? (?:Region|County|Township))(?=\s*[-–|,:(]|\s*$|\s{2})"
+    r"|[A-Z][A-Za-z.'\- ]+? (?:Region|County|Township))"
+    r"(?=\s*[-–|,:(]|\s*$|\s{2}|\s+(?:Closing|Deadline|Posted|Apply|Job|Position)\b)"
 )
+
+
+def _title_from_context(ctx, a) -> str:
+    """Best guess at a job title for a listing whose link just says "View Job"."""
+    for el in ctx.find_all(["h1", "h2", "h3", "h4", "h5", "strong", "b"]):
+        t = clean(el.get_text(" "))
+        if 4 <= len(t) <= 150 and not GENERIC_LINK.match(t):
+            return t
+    for el in ctx.find_all(class_=re.compile(r"title|name|position|heading", re.I)):
+        t = clean(el.get_text(" "))
+        if 4 <= len(t) <= 150 and not GENERIC_LINK.match(t):
+            return t
+    # Fall back to the first chunk of text before the link
+    text = clean(ctx.get_text(" | ")).replace(clean(a.get_text()), "")
+    for part in (p.strip() for p in text.split("|")):
+        if 4 <= len(part) <= 150 and not CLOSE_RE.search(part):
+            return part
+    return ""
 
 
 def _context(a):
@@ -56,10 +77,12 @@ def parse_page(src: dict, html: str, page_url: str):
         if not pat.search(url) or (excl and excl.search(url)):
             continue
         title = clean(a.get_text()) or clean(a.get("title"))
-        if len(title) < 4 or NAV_WORDS.match(title):
-            continue
         ctx, cells = _context(a)
         ctx_text = clean(ctx.get_text(" "))
+        if GENERIC_LINK.match(title):  # "View Job" etc: take the title from the listing itself
+            title = _title_from_context(ctx, a)
+        if len(title) < 4 or NAV_WORDS.match(title):
+            continue
         fields = {}
         for name, idx in cols.items():
             if idx < len(cells):

@@ -13,7 +13,7 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
         "include": [
             r"information technology", r"(?-i:\bIT\b)", r"(?-i:\bICT\b)", r"(?-i:\bIS&T\b)",
             r"technology services", r"digital (?:services|transformation|government)",
-            r"software", r"developer", r"programmer", r"\bdevops\b", r"\bcloud\b",
+            r"software", r"developer", r"programmer", r"systems? dev", r"integrator", r"appsec", r"application security", r"radio system", r"\bdevops\b", r"\bcloud\b",
             r"systems? (?:analyst|administrator|admin|engineer|architect|integrator|specialist|support)",
             r"network (?:analyst|administrator|engineer|technician|specialist)",
             r"cyber", r"information security", r"security (?:analyst|architect|engineer)",
@@ -36,7 +36,7 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
             r"learning (?:and|&) development", r"training (?:and|&) development",
             r"workforce (?:planning|development)", r"disability management", r"return to work",
             r"attendance management", r"health (?:and|&) safety (?:advisor|specialist|coordinator|consultant|officer|lead|manager)",
-            r"equity,? diversity", r"(?-i:\bDEI\b)", r"(?-i:\bEDI\b)", r"wellness (?:coordinator|specialist)",
+            r"equity,? diversity", r"human rights", r"(?:coordinator|advisor|specialist|consultant|officer|manager),? (?:occupational )?health (?:and|&) safety", r"(?-i:\bDEI\b)", r"(?-i:\bEDI\b)", r"wellness (?:coordinator|specialist)",
         ],
         "exclude": [r"recreation (?:staffing|programmer)"],
     },

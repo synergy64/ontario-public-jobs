@@ -99,3 +99,23 @@ def test_classify():
     assert categorize("HRIS Analyst") == ["IT", "HR"]
     assert categorize("Recreation Programmer") == []
     assert categorize("Arborist") == []
+
+
+def test_links_generic_view_job_titles():
+    src = {"id": "amcto", "employer": "Various", "employer_from_text": True,
+           "link_pattern": r"(?i)amcto\.com/node/\d+$"}
+    jobs = links.parse_page(src, read("amcto_board.html"), "https://www.amcto.com/job-board")
+    assert [j.title for j in jobs] == ["Manager of Information Technology", "Human Resources Generalist"]
+    assert jobs[0].employer == "City of Windsor"
+    assert jobs[0].closes == "2027-01-04"
+    assert jobs[1].employer == "Township of Mulmur"
+
+
+def test_classify_real_titles():
+    assert categorize("Intermediate Systems Dev/Integrator - AppSec") == ["IT"]
+    assert categorize("Administrator, Corporate Radio System") == ["IT"]
+    assert categorize("Coordinator, Health & Safety") == ["HR"]
+    assert categorize("SR CONSULTANT HUMAN RIGHTS EDHR") == ["HR"]
+    assert categorize("PEOPLE SERVICES CONSULTANT") == ["HR"]
+    assert categorize("Senior Engineer, Infrastructure Projects") == []
+    assert categorize("Public Health Inspector") == []
