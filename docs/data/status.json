@@ -1,32 +1,14 @@
 {
- "updated": "2026-12-21T20:56:33+00:00",
+ "updated": "2026-12-21T21:26:06+00:00",
  "sources": {
-  "ontario-public-service": {
-   "state": "empty",
-   "count": 0,
-   "error": "",
-   "employer": "Ontario Public Service",
-   "type": "links",
-   "home": "https://www.gojobs.gov.on.ca/Search.aspx",
-   "seconds": 1.8
-  },
-  "amo-job-bank": {
+  "amcto-job-board": {
    "state": "error",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.amo.on.ca/jobs",
-   "employer": "Various (AMO job bank)",
-   "type": "links",
-   "home": "https://www.amo.on.ca/jobs",
-   "seconds": 1.2
-  },
-  "amcto-job-board": {
-   "state": "ok",
-   "count": 18,
-   "error": "",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board",
    "employer": "Various (AMCTO job board)",
    "type": "links",
-   "home": "",
-   "seconds": 5.0
+   "home": "https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board",
+   "seconds": 1.3
   },
   "toronto": {
    "state": "ok",
@@ -35,7 +17,7 @@
    "employer": "City of Toronto",
    "type": "successfactors",
    "home": "https://jobs.toronto.ca",
-   "seconds": 4.9
+   "seconds": 6.0
   },
   "ottawa": {
    "state": "ok",
@@ -44,25 +26,16 @@
    "employer": "City of Ottawa",
    "type": "successfactors",
    "home": "https://jobs-emplois.ottawa.ca",
-   "seconds": 7.1
+   "seconds": 8.6
   },
   "mississauga": {
    "state": "ok",
-   "count": 12,
+   "count": 15,
    "error": "",
    "employer": "City of Mississauga",
    "type": "successfactors",
    "home": "https://jobs.mississauga.ca",
-   "seconds": 2.4
-  },
-  "peel-region": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='careers-peelregion.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&in_iframe=1&o=a (Caused by NameResolutionError(\"HTTPSConnection(host='careers-peelregion.icims.com', port=443): Failed to resolve 'careers-peelregion.icims.com' ([Err",
-   "employer": "Region of Peel",
-   "type": "icims",
-   "home": "https://careers-peelregion.icims.com",
-   "seconds": 13.2
+   "seconds": 3.2
   },
   "hamilton": {
    "state": "ok",
@@ -71,7 +44,7 @@
    "employer": "City of Hamilton",
    "type": "bamboohr",
    "home": "https://cityofhamilton.bamboohr.com",
-   "seconds": 1.4
+   "seconds": 1.2
   },
   "york-region": {
    "state": "ok",
@@ -80,7 +53,7 @@
    "employer": "York Region",
    "type": "links",
    "home": "https://york.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
-   "seconds": 1.5
+   "seconds": 1.6
   },
   "municipal-world": {
    "state": "ok",
@@ -89,7 +62,7 @@
    "employer": "Various (Municipal World)",
    "type": "municipalworld",
    "home": "https://www.municipalworld.com/jobs/?location=Ontario",
-   "seconds": 1.4
+   "seconds": 1.5
   },
   "brantford": {
    "state": "ok",
@@ -98,7 +71,7 @@
    "employer": "City of Brantford",
    "type": "brantford",
    "home": "https://www.brantford.ca/your-government/careers/current-opportunities/",
-   "seconds": 1.2
+   "seconds": 1.4
   },
   "elgin-county": {
    "state": "ok",
@@ -107,16 +80,16 @@
    "employer": "Elgin County",
    "type": "dayforce",
    "home": "https://jobs.dayforcehcm.com/en-CA/elgincounty/CANDIDATEPORTAL",
-   "seconds": 3.6
+   "seconds": 3.8
   },
   "st-thomas": {
    "state": "ok",
-   "count": 19,
+   "count": 20,
    "error": "",
    "employer": "City of St. Thomas",
    "type": "dayforce",
    "home": "https://jobs.dayforcehcm.com/en-CA/stthomas/CANDIDATEPORTAL",
-   "seconds": 3.5
+   "seconds": 3.8
   },
   "ingersoll": {
    "state": "ok",
@@ -125,7 +98,7 @@
    "employer": "Town of Ingersoll",
    "type": "links",
    "home": "https://jobs.glowinthecloud.com/httpswwwingersollcatown-hallemployment-opportunities?l=en",
-   "seconds": 1.3
+   "seconds": 1.5
   },
   "kitchener": {
    "state": "ok",
@@ -134,7 +107,7 @@
    "employer": "City of Kitchener",
    "type": "successfactors_api",
    "home": "https://jobs.kitchener.ca",
-   "seconds": 8.2
+   "seconds": 13.5
   },
   "london": {
    "state": "ok",
@@ -143,7 +116,7 @@
    "employer": "City of London",
    "type": "successfactors",
    "home": "https://careers.london.ca",
-   "seconds": 2.4
+   "seconds": 3.3
   },
   "waterloo-region": {
    "state": "ok",
@@ -152,7 +125,7 @@
    "employer": "Region of Waterloo",
    "type": "successfactors",
    "home": "https://careers.regionofwaterloo.ca",
-   "seconds": 3.6
+   "seconds": 4.9
   },
   "waterloo": {
    "state": "ok",
@@ -161,7 +134,7 @@
    "employer": "City of Waterloo",
    "type": "talentpool",
    "home": "https://cityofwaterloo.talentpoolbuilder.com",
-   "seconds": 2.7
+   "seconds": 2.9
   },
   "lambton-county": {
    "state": "ok",
@@ -170,7 +143,7 @@
    "employer": "Lambton County",
    "type": "ukg",
    "home": "https://recruiting.ultipro.ca/COR5004CLMB/JobBoard/6b014206-1003-40c3-98a0-b2340f1971da",
-   "seconds": 1.2
+   "seconds": 1.4
   },
   "strathroy-caradoc": {
    "state": "ok",
@@ -179,7 +152,7 @@
    "employer": "Municipality of Strathroy-Caradoc",
    "type": "ukg",
    "home": "https://recruiting.ultipro.ca/MID5003MIRO/JobBoard/f7856d33-0f8f-4e61-813d-475b72891935",
-   "seconds": 1.1
+   "seconds": 1.2
   },
   "middlesex-county": {
    "state": "ok",
@@ -188,7 +161,7 @@
    "employer": "Middlesex County",
    "type": "ukg",
    "home": "https://recruiting.ultipro.ca/MID5000MICO/JobBoard/b5b40613-19d1-4941-a944-d44937d2561e",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   "oxford-county": {
    "state": "ok",
@@ -197,7 +170,7 @@
    "employer": "Oxford County",
    "type": "links",
    "home": "https://www.oxfordcounty.ca/your-government/career-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.5
   },
   "sarnia": {
    "state": "ok",
@@ -215,7 +188,7 @@
    "employer": "Town of St. Marys",
    "type": "avanti",
    "home": "https://townofstmarys.myavanti.ca/careers",
-   "seconds": 1.3
+   "seconds": 1.4
   },
   "stratford": {
    "state": "ok",
@@ -224,16 +197,16 @@
    "employer": "City of Stratford",
    "type": "links",
    "home": "https://stratford.hiringplatform.ca/list/careers",
-   "seconds": 1.8
+   "seconds": 2.5
   },
   "tillsonburg": {
    "state": "ok",
-   "count": 15,
+   "count": 17,
    "error": "",
    "employer": "Town of Tillsonburg",
    "type": "links",
    "home": "https://townoftillsonburg.applytojob.com/apply",
-   "seconds": 1.1
+   "seconds": 1.5
   },
   "woodstock": {
    "state": "ok",
@@ -242,7 +215,7 @@
    "employer": "City of Woodstock",
    "type": "links",
    "home": "https://cityofwoodstock.applytojob.com/apply",
-   "seconds": 1.2
+   "seconds": 1.6
   },
   "perth-county": {
    "state": "empty",
@@ -251,7 +224,3701 @@
    "employer": "Perth County",
    "type": "links",
    "home": "https://perthcounty.applytojob.com/apply",
+   "seconds": 1.6
+  },
+  "toronto-featured": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Toronto",
+   "type": "careers_page",
+   "home": "https://jobs.toronto.ca/jobsatcity/",
+   "seconds": 5.0
+  },
+  "ottawa-featured": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Ottawa",
+   "type": "careers_page",
+   "home": "https://jobs-emplois.ottawa.ca/city-jobs?locale=en_GB",
+   "seconds": 2.6
+  },
+  "addington-highlands": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://addingtonhighlands.ca/notices/",
+   "employer": "Township of Addington Highlands",
+   "type": "careers_page",
+   "home": "https://addingtonhighlands.ca/notices/",
+   "seconds": 1.4
+  },
+  "adelaide-metcalfe": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Adelaide-Metcalfe",
+   "type": "careers_page",
+   "home": "https://www.adelaidemetcalfe.on.ca/contact-us/employment",
+   "seconds": 1.2
+  },
+  "adjala-tosorontio": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://adjtos.ca/municipal-government/employment-opportunities/",
+   "employer": "Township of Adjala-Tosorontio",
+   "type": "careers_page",
+   "home": "https://adjtos.ca/municipal-government/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "admaston-bromley": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://admastonbromley.com/employment-opportunities-tenders/",
+   "employer": "Township of Admaston/Bromley",
+   "type": "careers_page",
+   "home": "https://admastonbromley.com/employment-opportunities-tenders/",
+   "seconds": 1.4
+  },
+  "ajax": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "Town of Ajax",
+   "type": "workday",
+   "home": "https://ajax.wd10.myworkdayjobs.com/Ajax",
+   "seconds": 1.6
+  },
+  "alberton": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Alberton",
+   "type": "careers_page",
+   "home": "https://alberton.ca/employment/",
+   "seconds": 1.7
+  },
+  "alfred-and-plantagenet": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.alfred-plantagenet.com/en/government-administration/job-postings-volunteering",
+   "employer": "Township of Alfred and Plantagenet",
+   "type": "careers_page",
+   "home": "https://www.alfred-plantagenet.com/en/government-administration/job-postings-volunteering",
+   "seconds": 1.3
+  },
+  "algonquin-highlands": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Algonquin Highlands",
+   "type": "careers_page",
+   "home": "https://www.algonquinhighlands.ca/municipal-services/employment-and-volunteer-opportunities/",
+   "seconds": 1.4
+  },
+  "alnwick-haldimand": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of Alnwick/Haldimand",
+   "type": "careers_page",
+   "home": "https://www.ahtwp.ca/careers",
+   "seconds": 1.4
+  },
+  "amaranth": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Amaranth",
+   "type": "careers_page",
+   "home": "https://www.amaranth.ca/municipal-government/jobs/",
+   "seconds": 1.6
+  },
+  "amherstburg": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Amherstburg",
+   "type": "careers_page",
+   "home": "https://www.amherstburg.ca/town-hall/careers/",
+   "seconds": 1.3
+  },
+  "armour": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Armour",
+   "type": "careers_page",
+   "home": "https://www.armourtownship.ca/employment-notices",
+   "seconds": 1.4
+  },
+  "armstrong": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Armstrong",
+   "type": "careers_page",
+   "home": "https://www.armstrongtownship.com/en/municipal-services/opportunities",
+   "seconds": 1.5
+  },
+  "arnprior": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Arnprior",
+   "type": "careers_page",
+   "home": "https://www.arnprior.ca/business-and-development/employment/",
+   "seconds": 1.6
+  },
+  "arran-elderslie": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Arran-Elderslie",
+   "type": "careers_page",
+   "home": "https://www.arran-elderslie.ca/government/council-and-administration/careers-and-volunteering/",
+   "seconds": 1.5
+  },
+  "ashfield-colborne-wawanosh": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Ashfield-Colborne-Wawanosh",
+   "type": "careers_page",
+   "home": "https://acwtownship.ca/government/careers",
+   "seconds": 1.5
+  },
+  "asphodel-norwood": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Asphodel-Norwood",
+   "type": "careers_page",
+   "home": "https://www.antownship.ca/township-services/employment/",
+   "seconds": 1.4
+  },
+  "assiginack": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.assiginack.ca/administration/employment-opportunities",
+   "employer": "Township of Assiginack",
+   "type": "careers_page",
+   "home": "https://www.assiginack.ca/administration/employment-opportunities",
+   "seconds": 1.2
+  },
+  "athens": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Athens",
+   "type": "careers_page",
+   "home": "https://athenstownship.ca/",
+   "seconds": 1.5
+  },
+  "atikokan": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Atikokan",
+   "type": "careers_page",
+   "home": "https://atikokan.ca/town-administration/job-opportunities/",
+   "seconds": 1.5
+  },
+  "augusta": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://augusta.ca/employment/",
+   "employer": "Township of Augusta",
+   "type": "careers_page",
+   "home": "https://augusta.ca/employment/",
+   "seconds": 1.3
+  },
+  "aurora": {
+   "state": "ok",
+   "count": 11,
+   "error": "",
+   "employer": "Town of Aurora",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "aylmer": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://aylmer.ca/town-hall/employment-opportunities/",
+   "employer": "Town of Aylmer",
+   "type": "careers_page",
+   "home": "https://aylmer.ca/town-hall/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "baldwin": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Baldwin",
+   "type": "careers_page",
+   "home": "https://baldwin.ca/",
+   "seconds": 1.7
+  },
+  "bancroft": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Bancroft",
+   "type": "careers_page",
+   "home": "https://www.bancroft.ca/town_hall/employment_opportunities",
+   "seconds": 1.9
+  },
+  "barrie": {
+   "state": "ok",
+   "count": 31,
+   "error": "",
+   "employer": "City of Barrie",
+   "type": "astro",
+   "home": "https://careers.barrie.ca/search/?q=",
+   "seconds": 1.4
+  },
+  "bayham": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Bayham",
+   "type": "careers_page",
+   "home": "https://www.bayham.on.ca/municipal-office/career-opportunities/",
+   "seconds": 1.4
+  },
+  "belleville": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "City of Belleville",
+   "type": "links",
+   "home": "https://cityofbelleville.applytojob.com/apply",
+   "seconds": 1.6
+  },
+  "billings": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Billings",
+   "type": "careers_page",
+   "home": "https://www.billingstwp.ca/townhall/careers/",
+   "seconds": 1.4
+  },
+  "black-river-matheson": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of Black River-Matheson",
+   "type": "careers_page",
+   "home": "https://www.twpbrm.ca/your-township-government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "blandford-blenheim": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Blandford-Blenheim",
+   "type": "careers_page",
+   "home": "https://www.blandfordblenheim.ca/business-and-employment/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "blind-river": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Town of Blind River",
+   "type": "careers_page",
+   "home": "https://www.blindriver.ca/town-hall/careers/",
+   "seconds": 1.3
+  },
+  "bluewater": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Bluewater",
+   "type": "careers_page",
+   "home": "https://www.municipalityofbluewater.ca/municipal-office/careers/",
+   "seconds": 1.6
+  },
+  "bonfield": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Bonfield",
+   "type": "careers_page",
+   "home": "https://www.bonfieldtownship.com/your-government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "bonnechere-valley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Bonnechere Valley",
+   "type": "careers_page",
+   "home": "https://www.bonnecherevalleytwp.com/residents/employment-opportunity/",
+   "seconds": 1.8
+  },
+  "bracebridge": {
+   "state": "ok",
+   "count": 18,
+   "error": "",
+   "employer": "Town of Bracebridge",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5105CTBR/JobBoard/9be34d48-def7-4177-aacd-fd989ea7f8f5",
+   "seconds": 1.6
+  },
+  "bradford-west-gwillimbury": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Bradford West Gwillimbury",
+   "type": "njoyn",
+   "home": "https://bwg.njoyn.com/CL",
+   "seconds": 2.9
+  },
+  "brampton": {
+   "state": "ok",
+   "count": 13,
+   "error": "",
+   "employer": "City of Brampton",
+   "type": "successfactors_api",
+   "home": "https://careers.brampton.ca",
+   "seconds": 4.5
+  },
+  "brant-county": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Brant County",
+   "type": "links",
+   "home": "https://countyofbrant.applytojob.com/apply",
+   "seconds": 1.7
+  },
+  "brighton": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Municipality of Brighton",
+   "type": "careers_page",
+   "home": "https://www.brighton.ca/council-government/careers-and-volunteering/current-job-opportunities/",
+   "seconds": 1.5
+  },
+  "brock": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Brock",
+   "type": "careers_page",
+   "home": "https://www.townshipofbrock.ca/municipal-office/careers/",
+   "seconds": 1.3
+  },
+  "brockton": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Brockton",
+   "type": "careers_page",
+   "home": "https://www.brockton.ca/news/careeremployment-news/",
+   "seconds": 1.6
+  },
+  "brockville": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "City of Brockville",
+   "type": "careers_page",
+   "home": "https://brockville.com/city-services/careers/",
+   "seconds": 1.2
+  },
+  "bruce-county": {
+   "state": "ok",
+   "count": 17,
+   "error": "",
+   "employer": "Bruce County",
+   "type": "avanti",
+   "home": "https://brucecounty.myavanti.ca/careers",
+   "seconds": 1.5
+  },
+  "bruce-mines": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Bruce Mines",
+   "type": "careers_page",
+   "home": "https://brucemines.ca/government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "brudenell": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://blrtownship.ca/article/employment/",
+   "employer": "Township of Brudenell, Lyndoch and Raglan",
+   "type": "careers_page",
+   "home": "https://blrtownship.ca/article/employment/",
+   "seconds": 1.3
+  },
+  "burks-falls": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Village of Burk’s Falls",
+   "type": "careers_page",
+   "home": "https://www.burksfalls.net/townhall/employment-opportunities",
+   "seconds": 1.3
+  },
+  "burlington": {
+   "state": "ok",
+   "count": 19,
+   "error": "",
+   "employer": "City of Burlington",
+   "type": "workday",
+   "home": "https://cityofburlington.wd10.myworkdayjobs.com/cob",
+   "seconds": 1.6
+  },
+  "burpee-and-mills": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Burpee and Mills",
+   "type": "careers_page",
+   "home": "https://www.burpeemills.com/municipality/employment-opportunity/",
+   "seconds": 1.7
+  },
+  "caledon": {
+   "state": "ok",
+   "count": 19,
+   "error": "",
+   "employer": "Town of Caledon",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5003CALED/JobBoard/55e2803a-385b-47b1-b911-51dd7ed81d1e",
+   "seconds": 1.2
+  },
+  "callander": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Callander",
+   "type": "careers_page",
+   "home": "http://mycallander.ca/en/local-government/careers",
+   "seconds": 4.1
+  },
+  "calvin": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Calvin",
+   "type": "careers_page",
+   "home": "https://www.calvintownship.ca/en/municipal-services/employment-opportunities",
+   "seconds": 1.4
+  },
+  "cambridge": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Cambridge",
+   "type": "careers_page",
+   "home": "https://www.cambridge.ca/mayor-city-council-government/careers/",
+   "seconds": 2.7
+  },
+  "carleton-place": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Town of Carleton Place",
+   "type": "careers_page",
+   "home": "https://carletonplace.ca/town/municipal-services-info/employment-opportunities",
+   "seconds": 1.2
+  },
+  "casey": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Casey",
+   "type": "careers_page",
+   "home": "https://casey.ca/",
+   "seconds": 1.9
+  },
+  "casselman": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Casselman",
+   "type": "careers_page",
+   "home": "https://www.casselman.ca/en/my-municipality/administration/careers-2",
+   "seconds": 1.4
+  },
+  "cavan-monaghan": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Cavan Monaghan",
+   "type": "careers_page",
+   "home": "https://www.cavanmonaghan.net/things-to-do/employment-opportunities/",
+   "seconds": 1.5
+  },
+  "central-elgin": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Municipality of Central Elgin",
+   "type": "links",
+   "home": "https://municipalityofcentralelgin.applytojob.com/apply",
+   "seconds": 1.6
+  },
+  "central-frontenac": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Central Frontenac",
+   "type": "careers_page",
+   "home": "https://www.centralfrontenac.com/township-office/jobs/",
+   "seconds": 2.1
+  },
+  "central-huron": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Central Huron",
+   "type": "careers_page",
+   "home": "https://www.centralhuron.ca/careers",
+   "seconds": 1.8
+  },
+  "central-manitoulin": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Central Manitoulin",
+   "type": "careers_page",
+   "home": "https://www.centralmanitoulin.ca/our-government/careers/",
+   "seconds": 1.4
+  },
+  "centre-hastings": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Centre Hastings",
+   "type": "careers_page",
+   "home": "https://www.centrehastings.com/our-municipality/careers/",
+   "seconds": 1.8
+  },
+  "centre-wellington": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Township of Centre Wellington",
+   "type": "careers_page",
+   "home": "https://www.centrewellington.ca/township-services/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "chamberlain": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Chamberlain",
+   "type": "careers_page",
+   "home": "https://www.chamberlaintownship.com/",
+   "seconds": 1.4
+  },
+  "champlain": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.champlain.ca/job",
+   "employer": "Township of Champlain",
+   "type": "careers_page",
+   "home": "https://www.champlain.ca/job",
+   "seconds": 1.3
+  },
+  "chapleau": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Chapleau",
+   "type": "careers_page",
+   "home": "https://chapleau.ca/business/resources/employment-volunteer-opportunities/",
+   "seconds": 1.6
+  },
+  "chapple": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Chapple",
+   "type": "careers_page",
+   "home": "https://chapple.on.ca/employment/",
+   "seconds": 1.5
+  },
+  "charlton-and-dack": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Charlton and Dack",
+   "type": "careers_page",
+   "home": "http://www.charltonanddack.com/news-1",
+   "seconds": 1.3
+  },
+  "chatham-kent": {
+   "state": "ok",
+   "count": 22,
+   "error": "",
+   "employer": "Municipality of Chatham-Kent",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5101COMCH/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2",
+   "seconds": 1.2
+  },
+  "chatsworth": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Chatsworth",
+   "type": "careers_page",
+   "home": "https://chatsworth.ca/government/employment-opportunities/",
+   "seconds": 1.5
+  },
+  "chisholm": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Chisholm",
+   "type": "careers_page",
+   "home": "http://www.chisholm.ca/en/your-government/employment-opportunity-1",
+   "seconds": 1.3
+  },
+  "clarence-rockland": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "City of Clarence-Rockland",
+   "type": "links",
+   "home": "https://jobs.glowinthecloud.com/httpswwwingersollcatown-hallemployment-opportunities?l=en",
+   "seconds": 1.3
+  },
+  "clarington": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Municipality of Clarington",
+   "type": "adp",
+   "home": "",
    "seconds": 1.1
+  },
+  "clearview": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.clearview.ca/news-events-meetings/employment-opportunities",
+   "employer": "Township of Clearview",
+   "type": "careers_page",
+   "home": "https://www.clearview.ca/news-events-meetings/employment-opportunities",
+   "seconds": 1.3
+  },
+  "cobalt": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Cobalt",
+   "type": "careers_page",
+   "home": "https://cobalt.ca/residents/municipal-services/employment-opportunities/",
+   "seconds": 2.1
+  },
+  "cobourg": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Town of Cobourg",
+   "type": "careers_page",
+   "home": "https://www.cobourg.ca/our-government/jobs/",
+   "seconds": 1.8
+  },
+  "cochrane": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Town of Cochrane",
+   "type": "careers_page",
+   "home": "https://cochraneontario.com/living/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "cockburn-island": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cockburnisland.ca/",
+   "employer": "Township of Cockburn Island",
+   "type": "careers_page",
+   "home": "https://www.cockburnisland.ca/",
+   "seconds": 1.3
+  },
+  "coleman": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Coleman",
+   "type": "careers_page",
+   "home": "https://www.colemantownship.ca/township_hall/employment_opportunities",
+   "seconds": 13.1
+  },
+  "collingwood": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.collingwood.ca/governance-engagement/careers-employment",
+   "employer": "Town of Collingwood",
+   "type": "careers_page",
+   "home": "https://www.collingwood.ca/governance-engagement/careers-employment",
+   "seconds": 1.3
+  },
+  "conmee": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Conmee",
+   "type": "careers_page",
+   "home": "https://www.conmee.com/p/employment",
+   "seconds": 2.1
+  },
+  "cornwall": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "City of Cornwall",
+   "type": "careers_page",
+   "home": "https://www.cornwall.ca/en/government-council/careers/",
+   "seconds": 1.4
+  },
+  "cramahe": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Cramahe",
+   "type": "careers_page",
+   "home": "https://www.cramahe.ca/municipal-government/careers/",
+   "seconds": 1.3
+  },
+  "dawn-euphemia": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Dawn-Euphemia",
+   "type": "careers_page",
+   "home": "https://dawneuphemia.ca/",
+   "seconds": 4.1
+  },
+  "dawson": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Dawson",
+   "type": "careers_page",
+   "home": "https://dawsontownship.weebly.com/",
+   "seconds": 1.2
+  },
+  "deep-river": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Deep River",
+   "type": "careers_page",
+   "home": "https://www.deepriver.ca/residents/employment-opportunities/",
+   "seconds": 4.2
+  },
+  "deseronto": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Deseronto",
+   "type": "careers_page",
+   "home": "http://www.deseronto.ca/residents/employment-opportunities",
+   "seconds": 1.3
+  },
+  "dorion": {
+   "state": "error",
+   "count": 0,
+   "error": "ConnectionError: HTTPSConnectionPool(host='doriontownship.ca', port=443): Max retries exceeded with url: /township/employment (Caused by NewConnectionError(\"HTTPSConnection(host='doriontownship.ca', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "employer": "Township of Dorion",
+   "type": "careers_page",
+   "home": "https://doriontownship.ca/township/employment",
+   "seconds": 53.2
+  },
+  "douro-dummer": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Douro-Dummer",
+   "type": "careers_page",
+   "home": "https://www.dourodummer.ca/",
+   "seconds": 1.4
+  },
+  "drummond-north-elmsley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Drummond/North Elmsley",
+   "type": "careers_page",
+   "home": "https://www.dnetownship.ca/township-services/employment",
+   "seconds": 2.0
+  },
+  "dryden": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "City of Dryden",
+   "type": "links",
+   "home": "https://cityofdryden.applytojob.com/apply",
+   "seconds": 1.5
+  },
+  "dubreuilville": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Dubreuilville",
+   "type": "careers_page",
+   "home": "https://dubreuilville.ca/township/employment-opportunities/",
+   "seconds": 2.0
+  },
+  "dufferin-county": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Dufferin County",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5111CCOD/JobBoard/9cb23a5e-5b79-42a8-9922-562d830c2091",
+   "seconds": 1.2
+  },
+  "dysart-et-al": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Dysart et al",
+   "type": "careers_page",
+   "home": "https://www.dysartetal.ca/municipal-government/careers/",
+   "seconds": 1.5
+  },
+  "ear-falls": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Ear Falls",
+   "type": "careers_page",
+   "home": "https://www.ear-falls.com/municipal-government/job-opportunities/",
+   "seconds": 1.5
+  },
+  "east-ferris": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of East Ferris",
+   "type": "careers_page",
+   "home": "https://eastferris.ca/en/your-government/employment-opportunities",
+   "seconds": 1.4
+  },
+  "east-garafraxa": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of East Garafraxa",
+   "type": "careers_page",
+   "home": "https://www.eastgarafraxa.ca/municipal-government/careers/",
+   "seconds": 1.3
+  },
+  "east-gwillimbury": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Town of East Gwillimbury",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "east-hawkesbury": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of East Hawkesbury",
+   "type": "careers_page",
+   "home": "https://www.easthawkesbury.ca/en/township-hall/job-postings-and-volunteering/",
+   "seconds": 1.5
+  },
+  "east-zorra-tavistock": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of East Zorra-Tavistock",
+   "type": "careers_page",
+   "home": "https://www.ezt.ca/township-office/careers/",
+   "seconds": 1.4
+  },
+  "edwardsburgh-cardinal": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Edwardsburgh/Cardinal",
+   "type": "careers_page",
+   "home": "https://www.twpec.ca/township-hall/job-postings/",
+   "seconds": 1.5
+  },
+  "elizabethtown-kitley": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of Elizabethtown-Kitley",
+   "type": "careers_page",
+   "home": "https://www.ektwp.ca/town-hall/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "elliot-lake": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "City of Elliot Lake",
+   "type": "careers_page",
+   "home": "https://www.elliotlake.ca/city-hall/jobs/",
+   "seconds": 1.4
+  },
+  "emo": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Emo",
+   "type": "careers_page",
+   "home": "https://emo.ca/tenders-careers/",
+   "seconds": 1.6
+  },
+  "englehart": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Englehart",
+   "type": "careers_page",
+   "home": "https://englehart.ca/employment-opportunities",
+   "seconds": 1.7
+  },
+  "enniskillen": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Enniskillen",
+   "type": "careers_page",
+   "home": "https://www.enniskillen.ca/category/notices/",
+   "seconds": 2.1
+  },
+  "erin": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Town of Erin",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "espanola": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Espanola",
+   "type": "careers_page",
+   "home": "https://www.espanola.ca/town-government/career-opportunities",
+   "seconds": 2.1
+  },
+  "essa": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Essa",
+   "type": "careers_page",
+   "home": "https://www.essatownship.on.ca/business-employment/employment-and-volunteering/",
+   "seconds": 1.5
+  },
+  "essex-county": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Essex County",
+   "type": "careers_page",
+   "home": "https://www.countyofessex.ca/county-government/careers-and-volunteering/",
+   "seconds": 1.4
+  },
+  "essex-town": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Essex",
+   "type": "careers_page",
+   "home": "https://www.essex.ca/town-hall/employment/",
+   "seconds": 1.2
+  },
+  "evanturel": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Evanturel",
+   "type": "careers_page",
+   "home": "https://evanturel.com/index.asp?SEC=CB56CC67-1A8C-459D-887A-1C5E83DB6A58",
+   "seconds": 1.5
+  },
+  "fort-erie": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Fort Erie",
+   "type": "links",
+   "home": "https://forterie.hiringplatform.com/list/careers",
+   "seconds": 1.7
+  },
+  "fort-frances": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fortfrances.ca/jobs",
+   "employer": "Town of Fort Frances",
+   "type": "careers_page",
+   "home": "https://www.fortfrances.ca/jobs",
+   "seconds": 1.3
+  },
+  "french-river": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of French River",
+   "type": "careers_page",
+   "home": "https://www.frenchriver.ca/employment-opportunities",
+   "seconds": 1.6
+  },
+  "front-of-yonge": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Front of Yonge",
+   "type": "careers_page",
+   "home": "https://mallorytown.ca/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "frontenac-county": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Frontenac County",
+   "type": "careers_page",
+   "home": "https://www.frontenaccounty.ca/government/careers/",
+   "seconds": 1.8
+  },
+  "frontenac-islands": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Frontenac Islands",
+   "type": "careers_page",
+   "home": "https://www.frontenacislands.ca/township-services/careers/",
+   "seconds": 1.6
+  },
+  "gananoque": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Town of Gananoque",
+   "type": "careers_page",
+   "home": "https://www.gananoque.ca/town-hall/human-resources/employment-opportunities",
+   "seconds": 1.3
+  },
+  "georgian-bay": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Township of Georgian Bay",
+   "type": "careers_page",
+   "home": "https://www.gbtownship.ca/township-hall/employment/",
+   "seconds": 1.6
+  },
+  "georgian-bluffs": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Georgian Bluffs",
+   "type": "careers_page",
+   "home": "https://www.georgianbluffs.ca/our-government/careers/",
+   "seconds": 1.4
+  },
+  "gillies": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Gillies",
+   "type": "careers_page",
+   "home": "https://www.gilliestownship.com/our-government/careers/",
+   "seconds": 1.4
+  },
+  "goderich": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Goderich",
+   "type": "careers_page",
+   "home": "https://www.goderich.ca/news/career-opportunities/",
+   "seconds": 1.4
+  },
+  "gordon-barrie-island": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Gordon/Barrie Island",
+   "type": "careers_page",
+   "home": "https://www.gordonbarrieisland.ca/jobs/",
+   "seconds": 1.5
+  },
+  "gore-bay": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Gore Bay",
+   "type": "careers_page",
+   "home": "https://www.gorebay.ca/our-government/career-opportunities/",
+   "seconds": 1.3
+  },
+  "grand-valley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Grand Valley",
+   "type": "careers_page",
+   "home": "https://www.townofgrandvalley.ca/municipal-government/employment/",
+   "seconds": 1.3
+  },
+  "gravenhurst": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Town of Gravenhurst",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5107TCOG/JobBoard/256b8483-67a3-4ffb-8e82-4d76e6a94e05",
+   "seconds": 1.1
+  },
+  "greater-madawaska": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Greater Madawaska",
+   "type": "careers_page",
+   "home": "https://www.greatermadawaska.com/township/careers/",
+   "seconds": 1.4
+  },
+  "greater-napanee": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Greater Napanee",
+   "type": "careers_page",
+   "home": "https://www.greaternapanee.com/town-hall/careers-and-volunteering/",
+   "seconds": 1.4
+  },
+  "greater-sudbury": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Greater Sudbury",
+   "type": "careers_page",
+   "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
+   "seconds": 3.3
+  },
+  "greenstone": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Municipality of Greenstone",
+   "type": "careers_page",
+   "home": "https://www.greenstone.ca/our-government/careers",
+   "seconds": 1.4
+  },
+  "grey-county": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Grey County",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.6
+  },
+  "grey-highlands": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Grey Highlands",
+   "type": "careers_page",
+   "home": "https://www.greyhighlands.ca/your-government/career-opportunities/",
+   "seconds": 1.4
+  },
+  "grimsby": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Town of Grimsby",
+   "type": "careers_page",
+   "home": "https://www.grimsby.ca/town-hall/careers/",
+   "seconds": 2.6
+  },
+  "guelph": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "City of Guelph",
+   "type": "careers_page",
+   "home": "https://guelph.ca/employment-careers/careers-jobs/part-time-and-seasonal/",
+   "seconds": 1.1
+  },
+  "guelph-eramosa": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Guelph/Eramosa",
+   "type": "careers_page",
+   "home": "https://www.get.on.ca/township-services/employment",
+   "seconds": 2.4
+  },
+  "haldimand-county": {
+   "state": "ok",
+   "count": 28,
+   "error": "",
+   "employer": "Haldimand County",
+   "type": "careers_page",
+   "home": "https://www.haldimandcounty.ca/news/job-postings/",
+   "seconds": 3.3
+  },
+  "haliburton-county": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Haliburton County",
+   "type": "careers_page",
+   "home": "https://www.haliburtoncounty.ca/county-office/careers/",
+   "seconds": 1.3
+  },
+  "halton-hills": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "Town of Halton Hills",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.8
+  },
+  "halton-region": {
+   "state": "ok",
+   "count": 35,
+   "error": "",
+   "employer": "Halton Region",
+   "type": "successfactors",
+   "home": "https://careers.halton.ca",
+   "seconds": 4.7
+  },
+  "halton-featured": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Halton Region",
+   "type": "careers_page",
+   "home": "https://careers.halton.ca/",
+   "seconds": 7.4
+  },
+  "hanover": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hanover.ca/council-government/careers",
+   "employer": "Town of Hanover",
+   "type": "careers_page",
+   "home": "https://www.hanover.ca/council-government/careers",
+   "seconds": 1.3
+  },
+  "harley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Harley",
+   "type": "careers_page",
+   "home": "https://harley.ca/",
+   "seconds": 2.1
+  },
+  "harris": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Harris",
+   "type": "careers_page",
+   "home": "https://harristownship.weebly.com/",
+   "seconds": 1.2
+  },
+  "hastings-county": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "Hastings County",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5104CCOH/JobBoard/3bc4a2fd-51ca-4ae2-a6c0-8aabfc0f6788",
+   "seconds": 1.1
+  },
+  "hastings-highlands": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Hastings Highlands",
+   "type": "careers_page",
+   "home": "https://www.hastingshighlands.ca/living-here/careers-and-volunteering/careers-with-hastings-highlands/",
+   "seconds": 2.2
+  },
+  "havelock-belmont-methuen": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Havelock-Belmont-Methuen",
+   "type": "careers_page",
+   "home": "https://www.hbmtwp.ca/township-services/careers-and-volunteering/",
+   "seconds": 1.5
+  },
+  "hawkesbury": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Town of Hawkesbury",
+   "type": "careers_page",
+   "home": "https://www.hawkesbury.ca/en/careers",
+   "seconds": 1.4
+  },
+  "head": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Head, Clara and Maria",
+   "type": "careers_page",
+   "home": "http://townshipsofheadclaramaria.ca/careers",
+   "seconds": 1.2
+  },
+  "hearst": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hearst.ca/en/town-hall/administration/employment-offers/",
+   "employer": "Town of Hearst",
+   "type": "careers_page",
+   "home": "https://www.hearst.ca/en/town-hall/administration/employment-offers/",
+   "seconds": 1.4
+  },
+  "highlands-east": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Highlands East",
+   "type": "careers_page",
+   "home": "https://www.highlandseast.ca/news-and-notices/?CategoryNames=Career+Opportunities&TagWhiteList=",
+   "seconds": 1.5
+  },
+  "hilliard": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofhilliard.ca/municipal-government/rfqs-and-rfps/",
+   "employer": "Township of Hilliard",
+   "type": "careers_page",
+   "home": "https://townshipofhilliard.ca/municipal-government/rfqs-and-rfps/",
+   "seconds": 1.2
+  },
+  "hilton": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hiltontownship.ca/news/job-postings/",
+   "employer": "Township of Hilton",
+   "type": "careers_page",
+   "home": "https://www.hiltontownship.ca/news/job-postings/",
+   "seconds": 1.6
+  },
+  "hilton-beach": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Village of Hilton Beach",
+   "type": "careers_page",
+   "home": "https://hiltonbeach.com/notice-category/job-postings/",
+   "seconds": 1.5
+  },
+  "hornepayne": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Hornepayne",
+   "type": "careers_page",
+   "home": "https://www.townshipofhornepayne.ca/our-government/job-opportunities/",
+   "seconds": 1.5
+  },
+  "horton": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Horton",
+   "type": "careers_page",
+   "home": "https://www.hortontownship.ca/careers",
+   "seconds": 1.5
+  },
+  "howick": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Howick",
+   "type": "careers_page",
+   "home": "https://www.howick.ca/township-services/employment-opportunities-in-howick",
+   "seconds": 2.4
+  },
+  "hudson": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: http://hudson.ca/",
+   "employer": "Township of Hudson",
+   "type": "careers_page",
+   "home": "http://hudson.ca/",
+   "seconds": 1.2
+  },
+  "huntsville": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Town of Huntsville",
+   "type": "careers_page",
+   "home": "https://www.huntsville.ca/news/careers/",
+   "seconds": 1.5
+  },
+  "huron-county": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Huron County",
+   "type": "careers_page",
+   "home": "https://www.huroncounty.ca/jobs/",
+   "seconds": 1.6
+  },
+  "huron-east": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Huron East",
+   "type": "careers_page",
+   "home": "https://www.huroneast.com/your-government/job-opportunities/",
+   "seconds": 1.6
+  },
+  "huron-kinloss": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Huron-Kinloss",
+   "type": "careers_page",
+   "home": "https://www.huronkinloss.com/town-hall/careers/",
+   "seconds": 1.5
+  },
+  "huron-shores": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Huron Shores",
+   "type": "careers_page",
+   "home": "https://huronshores.ca/business/employment/",
+   "seconds": 3.5
+  },
+  "ignace": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Ignace",
+   "type": "careers_page",
+   "home": "https://www.ignace.ca/town-hall/jobs-opportunities/jobs",
+   "seconds": 2.2
+  },
+  "innisfil": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Town of Innisfil",
+   "type": "links",
+   "home": "https://innisfil.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+   "seconds": 1.8
+  },
+  "iroquois-falls": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Iroquois Falls",
+   "type": "careers_page",
+   "home": "https://www.iroquoisfalls.com/council-administration/careers/",
+   "seconds": 1.4
+  },
+  "james": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of James",
+   "type": "careers_page",
+   "home": "https://elklake.ca/employment",
+   "seconds": 1.5
+  },
+  "jocelyn": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jocelyn.ca/township-office/employment-opportunities/",
+   "employer": "Township of Jocelyn",
+   "type": "careers_page",
+   "home": "https://jocelyn.ca/township-office/employment-opportunities/",
+   "seconds": 1.5
+  },
+  "johnson": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://johnsontownship.ca/",
+   "employer": "Township of Johnson",
+   "type": "careers_page",
+   "home": "https://johnsontownship.ca/",
+   "seconds": 1.4
+  },
+  "joly": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofjoly.com/government-joly-township/employment-opportunities/",
+   "employer": "Township of Joly",
+   "type": "careers_page",
+   "home": "https://townshipofjoly.com/government-joly-township/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "kapuskasing": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "Town of Kapuskasing",
+   "type": "careers_page",
+   "home": "https://www.kapuskasing.ca/council-administration/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "kawartha-lakes": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "City of Kawartha Lakes",
+   "type": "taleo",
+   "home": "",
+   "seconds": 1.5
+  },
+  "kearney": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofkearney.ca/employment-opportunities",
+   "employer": "Town of Kearney",
+   "type": "careers_page",
+   "home": "https://www.townofkearney.ca/employment-opportunities",
+   "seconds": 1.3
+  },
+  "kenora": {
+   "state": "ok",
+   "count": 11,
+   "error": "",
+   "employer": "City of Kenora",
+   "type": "bamboohr",
+   "home": "https://kenora.bamboohr.com",
+   "seconds": 1.3
+  },
+  "kerns": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: http://kerns.ca/",
+   "employer": "Township of Kerns",
+   "type": "careers_page",
+   "home": "http://kerns.ca/",
+   "seconds": 1.2
+  },
+  "killaloe": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.killaloe-hagarty-richards.ca/municipal-office/job-posting",
+   "employer": "Township of Killaloe, Hagarty and Richards",
+   "type": "careers_page",
+   "home": "https://www.killaloe-hagarty-richards.ca/municipal-office/job-posting",
+   "seconds": 1.3
+  },
+  "killarney": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Killarney",
+   "type": "careers_page",
+   "home": "https://www.municipalityofkillarney.ca/municipal-services/job-opportunities",
+   "seconds": 11.0
+  },
+  "kincardine": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Kincardine",
+   "type": "careers_page",
+   "home": "https://www.kincardine.ca/our-services/careers/",
+   "seconds": 1.5
+  },
+  "king": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.king.ca/employment",
+   "employer": "Township of King",
+   "type": "careers_page",
+   "home": "https://www.king.ca/employment",
+   "seconds": 1.2
+  },
+  "kingsville": {
+   "state": "ok",
+   "count": 11,
+   "error": "",
+   "employer": "Town of Kingsville",
+   "type": "links",
+   "home": "https://townofkingsville.applytojob.com/apply",
+   "seconds": 1.5
+  },
+  "kirkland-lake": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Kirkland Lake",
+   "type": "careers_page",
+   "home": "https://www.kirklandlake.ca/town_hall/career_opportunities",
+   "seconds": 2.2
+  },
+  "la-vallee": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of La Vallee",
+   "type": "careers_page",
+   "home": "https://lavallee.ca/category/public-notices/",
+   "seconds": 1.5
+  },
+  "laird": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://lairdtownship.ca/employment-opportunities/",
+   "employer": "Township of Laird",
+   "type": "careers_page",
+   "home": "https://lairdtownship.ca/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "lake-of-bays": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Lake of Bays",
+   "type": "careers_page",
+   "home": "https://www.lakeofbays.on.ca/municipal-services/employment/",
+   "seconds": 1.4
+  },
+  "lake-of-the-woods": {
+   "state": "error",
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lakeofthewoods.ca', port=443): Max retries exceeded with url: /category/public-notice/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lakeofthewoods.ca', port=443) at 0x7f49004bfc20>, 'Connection to www.lakeofthewoods.ca timed out. (connect ti",
+   "employer": "Township of Lake of the Woods",
+   "type": "careers_page",
+   "home": "https://www.lakeofthewoods.ca/category/public-notice/",
+   "seconds": 53.1
+  },
+  "lakeshore": {
+   "state": "ok",
+   "count": 16,
+   "error": "",
+   "employer": "Municipality of Lakeshore",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.8
+  },
+  "lambton-shores": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Municipality of Lambton Shores",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5100COMLB/JobBoard/6de500a3-d10c-48fb-9d33-b96b97d7d17b",
+   "seconds": 1.2
+  },
+  "lanark-county": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "Lanark County",
+   "type": "careers_page",
+   "home": "https://www.lanarkcounty.ca/working/careers/",
+   "seconds": 1.2
+  },
+  "lanark-highlands": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Lanark Highlands",
+   "type": "careers_page",
+   "home": "https://www.lanarkhighlands.ca/town-hall/employment-opportunities",
+   "seconds": 4.0
+  },
+  "larder-lake": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Larder Lake",
+   "type": "careers_page",
+   "home": "https://www.larderlake.ca/municipal-services/careers/",
+   "seconds": 1.9
+  },
+  "lasalle": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of LaSalle",
+   "type": "careers_page",
+   "home": "https://www.lasalle.ca/town-hall/careers/",
+   "seconds": 1.4
+  },
+  "latchford": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Latchford",
+   "type": "careers_page",
+   "home": "https://www.latchford.ca/our-government/employment-opportunities/",
+   "seconds": 1.6
+  },
+  "laurentian-hills": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Laurentian Hills",
+   "type": "careers_page",
+   "home": "https://www.laurentianhills.ca/resources/job-opportunities/",
+   "seconds": 1.8
+  },
+  "laurentian-valley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Laurentian Valley",
+   "type": "careers_page",
+   "home": "https://www.lvtownship.ca/lv-government-services/careers/",
+   "seconds": 1.2
+  },
+  "leamington": {
+   "state": "ok",
+   "count": 19,
+   "error": "",
+   "employer": "Municipality of Leamington",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "leeds-and-grenville": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "United Counties of Leeds and Grenville",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5002CULG/JobBoard/32c48e4b-90d1-4199-8e13-7849c2e3437c",
+   "seconds": 1.1
+  },
+  "leeds-and-the-thousand-islands": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Leeds and the Thousand Islands",
+   "type": "careers_page",
+   "home": "https://www.leeds1000islands.ca/township-government/careers/",
+   "seconds": 1.3
+  },
+  "lincoln": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.lincoln.ca/careers-volunteering",
+   "employer": "Town of Lincoln",
+   "type": "careers_page",
+   "home": "https://www.lincoln.ca/careers-volunteering",
+   "seconds": 1.3
+  },
+  "loyalist": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Loyalist",
+   "type": "careers_page",
+   "home": "https://www.loyalist.ca/council-and-administration/careers/",
+   "seconds": 1.5
+  },
+  "lucan-biddulph": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Lucan Biddulph",
+   "type": "careers_page",
+   "home": "https://www.lucanbiddulph.on.ca/town-hall/employment-careers",
+   "seconds": 1.3
+  },
+  "machin": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Machin",
+   "type": "careers_page",
+   "home": "https://www.visitmachin.com/p/local-notices",
+   "seconds": 2.9
+  },
+  "madawaska-valley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Madawaska Valley",
+   "type": "careers_page",
+   "home": "https://www.madawaskavalley.ca/your-local-government/employment-opportunities/",
+   "seconds": 1.5
+  },
+  "magnetawan": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Magnetawan",
+   "type": "careers_page",
+   "home": "https://magnetawan.com/government/employment-opportunities",
+   "seconds": 1.7
+  },
+  "manitouwadge": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Manitouwadge",
+   "type": "careers_page",
+   "home": "https://www.manitouwadge.ca/news/job-opportunities/",
+   "seconds": 1.9
+  },
+  "mapleton": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Mapleton",
+   "type": "careers_page",
+   "home": "https://www.mapleton.ca/administration-and-town-hall/employment/",
+   "seconds": 1.3
+  },
+  "marathon": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Marathon",
+   "type": "careers_page",
+   "home": "https://www.marathon.ca/town-hall/careers/",
+   "seconds": 1.4
+  },
+  "markham": {
+   "state": "ok",
+   "count": 34,
+   "error": "",
+   "employer": "City of Markham",
+   "type": "adp",
+   "home": "",
+   "seconds": 2.6
+  },
+  "markstay-warren": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Markstay-Warren",
+   "type": "careers_page",
+   "home": "https://markstay-warren.ca/municipal-services/career-opportunities/",
+   "seconds": 1.2
+  },
+  "marmora-and-lake": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Marmora and Lake",
+   "type": "careers_page",
+   "home": "https://marmoraandlake.ca/careersandvolunteeropportunities",
+   "seconds": 1.3
+  },
+  "matachewan": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Matachewan",
+   "type": "careers_page",
+   "home": "https://www.matachewan.com/jobs/",
+   "seconds": 1.4
+  },
+  "mattawa": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Mattawa",
+   "type": "careers_page",
+   "home": "https://www.mattawa.ca/en/your-government/employment-opportunities",
+   "seconds": 2.1
+  },
+  "mattawan": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Mattawan",
+   "type": "careers_page",
+   "home": "https://mattawan.ca/",
+   "seconds": 1.8
+  },
+  "mattice-val-cote": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Mattice-Val Côté",
+   "type": "careers_page",
+   "home": "https://www.matticevalcote.ca/",
+   "seconds": 2.0
+  },
+  "mcdougall": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of McDougall",
+   "type": "careers_page",
+   "home": "https://www.mcdougall.ca/p/employment-opportunities",
+   "seconds": 1.8
+  },
+  "mcgarry": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of McGarry",
+   "type": "careers_page",
+   "home": "https://mcgarry.ca/employment-opportunities",
+   "seconds": 1.4
+  },
+  "mckellar": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mckellar.ca/your-township/employment-opportunities",
+   "employer": "Township of McKellar",
+   "type": "careers_page",
+   "home": "https://www.mckellar.ca/your-township/employment-opportunities",
+   "seconds": 1.4
+  },
+  "mcmurrich-monteith": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of McMurrich/Monteith",
+   "type": "careers_page",
+   "home": "https://www.mcmurrichmonteith.com/opportunities",
+   "seconds": 1.4
+  },
+  "mcnab-braeside": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of McNab/Braeside",
+   "type": "careers_page",
+   "home": "https://www.mcnabbraeside.com/municipal-services/opportunities/",
+   "seconds": 4.9
+  },
+  "meaford": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Meaford",
+   "type": "careers_page",
+   "home": "https://www.meaford.ca/careers/",
+   "seconds": 1.3
+  },
+  "melancthon": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://melancthontownship.ca/municipal-services/employment-opportunity/",
+   "employer": "Township of Melancthon",
+   "type": "careers_page",
+   "home": "https://melancthontownship.ca/municipal-services/employment-opportunity/",
+   "seconds": 1.3
+  },
+  "merrickville-wolford": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Village of Merrickville-Wolford",
+   "type": "careers_page",
+   "home": "https://www.merrickville-wolford.ca/governance/career-opportunities",
+   "seconds": 2.2
+  },
+  "middlesex-centre": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Middlesex Centre",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.8
+  },
+  "midland": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Midland",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.1
+  },
+  "milton": {
+   "state": "ok",
+   "count": 34,
+   "error": "",
+   "employer": "Town of Milton",
+   "type": "workday",
+   "home": "https://milton.wd10.myworkdayjobs.com/TownOfMilton",
+   "seconds": 3.0
+  },
+  "minden-hills": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Minden Hills",
+   "type": "careers_page",
+   "home": "https://www.mindenhills.ca/news/career-opportunities/",
+   "seconds": 2.6
+  },
+  "minto": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Minto",
+   "type": "careers_page",
+   "home": "https://www.town.minto.on.ca/government/careers",
+   "seconds": 2.1
+  },
+  "mississippi-mills": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Mississippi Mills",
+   "type": "careers_page",
+   "home": "https://www.mississippimills.ca/municipal-hall/jobs/",
+   "seconds": 1.5
+  },
+  "mono": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Mono",
+   "type": "careers_page",
+   "home": "https://townofmono.com/jobs",
+   "seconds": 1.1
+  },
+  "montague": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Montague",
+   "type": "careers_page",
+   "home": "https://www.montaguetownship.ca/government/media-centre/employment-opportunities",
+   "seconds": 1.8
+  },
+  "moosonee": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: http://www.moosonee.ca/careers/",
+   "employer": "Town of Moosonee",
+   "type": "careers_page",
+   "home": "http://www.moosonee.ca/careers/",
+   "seconds": 1.2
+  },
+  "morley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Morley",
+   "type": "careers_page",
+   "home": "https://townshipofmorley.ca/public-notices/",
+   "seconds": 1.7
+  },
+  "morris-turnberry": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Morris-Turnberry",
+   "type": "careers_page",
+   "home": "https://morristurnberry.ca/government/employment",
+   "seconds": 1.6
+  },
+  "mulmur": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Mulmur",
+   "type": "careers_page",
+   "home": "https://mulmur.ca/work/employment",
+   "seconds": 1.5
+  },
+  "muskoka": {
+   "state": "ok",
+   "count": 14,
+   "error": "",
+   "employer": "District of Muskoka",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d",
+   "seconds": 1.1
+  },
+  "muskoka-lakes": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Muskoka Lakes",
+   "type": "careers_page",
+   "home": "https://www.muskokalakes.ca/township-hall/careers/",
+   "seconds": 1.5
+  },
+  "nairn-and-hyman": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://nairncentre.ca/municipal-services/job-opportunities/",
+   "employer": "Township of Nairn and Hyman",
+   "type": "careers_page",
+   "home": "https://nairncentre.ca/municipal-services/job-opportunities/",
+   "seconds": 1.2
+  },
+  "neebing": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Neebing",
+   "type": "careers_page",
+   "home": "https://www.neebing.org/your-local-government/careers/",
+   "seconds": 1.5
+  },
+  "new-tecumseth": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Town of New Tecumseth",
+   "type": "njoyn",
+   "home": "https://tecumseth.njoyn.com/CL3",
+   "seconds": 2.8
+  },
+  "newbury": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Village of Newbury",
+   "type": "careers_page",
+   "home": "https://www.newbury.ca/",
+   "seconds": 1.3
+  },
+  "newmarket": {
+   "state": "ok",
+   "count": 26,
+   "error": "",
+   "employer": "Town of Newmarket",
+   "type": "links",
+   "home": "https://newmarket.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+   "seconds": 2.0
+  },
+  "niagara-falls": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "City of Niagara Falls",
+   "type": "workday",
+   "home": "https://niagarafalls.wd10.myworkdayjobs.com/CNF",
+   "seconds": 1.6
+  },
+  "niagara-on-the-lake": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.notl.com/apply-job",
+   "employer": "Town of Niagara-on-the-Lake",
+   "type": "careers_page",
+   "home": "https://www.notl.com/apply-job",
+   "seconds": 1.3
+  },
+  "nipigon": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Nipigon",
+   "type": "careers_page",
+   "home": "https://www.nipigon.net/invest-grow/business-development/employment-opportunities",
+   "seconds": 2.3
+  },
+  "nipissing": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Nipissing",
+   "type": "careers_page",
+   "home": "https://nipissingtownship.com/",
+   "seconds": 1.9
+  },
+  "norfolk-county": {
+   "state": "ok",
+   "count": 42,
+   "error": "",
+   "employer": "Norfolk County",
+   "type": "workable",
+   "home": "",
+   "seconds": 1.2
+  },
+  "north-algona-wilberforce": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of North Algona Wilberforce",
+   "type": "careers_page",
+   "home": "https://nalgonawil.com/opportunities-tenders/",
+   "seconds": 3.6
+  },
+  "north-bay": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "City of North Bay",
+   "type": "careers_page",
+   "home": "https://northbay.ca/city-government/careers/",
+   "seconds": 1.5
+  },
+  "north-dumfries": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of North Dumfries",
+   "type": "careers_page",
+   "home": "https://www.northdumfries.ca/township-services/employment-opportunities-and-volunteering/",
+   "seconds": 1.2
+  },
+  "north-dundas": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of North Dundas",
+   "type": "careers_page",
+   "home": "https://www.northdundas.com/community-recreation/career-opportunities",
+   "seconds": 1.5
+  },
+  "north-frontenac": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of North Frontenac",
+   "type": "careers_page",
+   "home": "https://www.northfrontenac.com/township-services/careers-and-volunteering/",
+   "seconds": 1.8
+  },
+  "north-glengarry": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of North Glengarry",
+   "type": "careers_page",
+   "home": "https://www.northglengarry.ca/working-here/careers/",
+   "seconds": 1.5
+  },
+  "north-grenville": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of North Grenville",
+   "type": "careers_page",
+   "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
+   "seconds": 1.6
+  },
+  "north-huron": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of North Huron",
+   "type": "careers_page",
+   "home": "https://www.northhuron.ca/municipal-government/careers/",
+   "seconds": 1.5
+  },
+  "north-kawartha": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of North Kawartha",
+   "type": "careers_page",
+   "home": "https://www.northkawartha.ca/living-here/employment-and-volunteer-opportunities/",
+   "seconds": 1.7
+  },
+  "north-middlesex": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of North Middlesex",
+   "type": "careers_page",
+   "home": "https://www.northmiddlesex.on.ca/careers",
+   "seconds": 1.3
+  },
+  "north-perth": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of North Perth",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "north-stormont": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of North Stormont",
+   "type": "careers_page",
+   "home": "https://www.northstormont.ca/work-with-us",
+   "seconds": 2.6
+  },
+  "northeastern-manitoulin-and-the-islands": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Northeastern Manitoulin and The Islands",
+   "type": "careers_page",
+   "home": "https://www.townofnemi.on.ca/p/employment",
+   "seconds": 2.0
+  },
+  "northern-bruce-peninsula": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Northern Bruce Peninsula",
+   "type": "careers_page",
+   "home": "https://www.northbrucepeninsula.ca/government/employment-opportunities/",
+   "seconds": 1.6
+  },
+  "northumberland-county": {
+   "state": "ok",
+   "count": 13,
+   "error": "",
+   "employer": "Northumberland County",
+   "type": "careers_page",
+   "home": "https://northumberland.ca/county-government/careers/",
+   "seconds": 1.7
+  },
+  "norwich": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Norwich",
+   "type": "careers_page",
+   "home": "https://www.norwich.ca/our-township/employment/",
+   "seconds": 1.4
+  },
+  "oakville": {
+   "state": "ok",
+   "count": 50,
+   "error": "",
+   "employer": "Town of Oakville",
+   "type": "taleo",
+   "home": "",
+   "seconds": 6.8
+  },
+  "oconnor": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of O’Connor",
+   "type": "careers_page",
+   "home": "https://www.oconnortownship.ca/careers",
+   "seconds": 1.8
+  },
+  "oil-springs": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Village of Oil Springs",
+   "type": "careers_page",
+   "home": "https://www.oilsprings.ca/municipal-office/employment-opportunities/",
+   "seconds": 1.5
+  },
+  "oliver-paipoonge": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Oliver Paipoonge",
+   "type": "careers_page",
+   "home": "https://oliverpaipoonge.ca/municipal-office/employment/",
+   "seconds": 1.5
+  },
+  "opasatika": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Opasatika",
+   "type": "careers_page",
+   "home": "https://www.opasatika.net/",
+   "seconds": 1.2
+  },
+  "orangeville": {
+   "state": "ok",
+   "count": 22,
+   "error": "",
+   "employer": "Town of Orangeville",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.9
+  },
+  "orillia": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "City of Orillia",
+   "type": "links",
+   "home": "https://orillia.hiringplatform.ca/list/careers",
+   "seconds": 1.7
+  },
+  "oro-medonte": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Oro-Medonte",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.1
+  },
+  "oro-medonte-2": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Oro-Medonte",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "oro-medonte-3": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Oro-Medonte",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.1
+  },
+  "oshawa": {
+   "state": "ok",
+   "count": 15,
+   "error": "",
+   "employer": "City of Oshawa",
+   "type": "njoyn",
+   "home": "https://cityofoshawa.njoyn.com/CL",
+   "seconds": 2.7
+  },
+  "otonabee-south-monaghan": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Otonabee-South Monaghan",
+   "type": "careers_page",
+   "home": "https://www.osmtownship.ca/municipal-services/career-volunteer-opportunities/",
+   "seconds": 1.6
+  },
+  "owen-sound": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "City of Owen Sound",
+   "type": "careers_page",
+   "home": "https://www.owensound.ca/city-government/careers/",
+   "seconds": 1.5
+  },
+  "papineau-cameron": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: http://papineaucameron.ca/employment-opportunities/",
+   "employer": "Township of Papineau-Cameron",
+   "type": "careers_page",
+   "home": "http://papineaucameron.ca/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "parry-sound": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Town of Parry Sound",
+   "type": "careers_page",
+   "home": "https://www.parrysound.ca/government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "pelee": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.pelee.org/municipality/employment/",
+   "employer": "Township of Pelee",
+   "type": "careers_page",
+   "home": "https://www.pelee.org/municipality/employment/",
+   "seconds": 1.4
+  },
+  "pelham": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Town of Pelham",
+   "type": "careers_page",
+   "home": "https://www.pelham.ca/pelham-government/careers/",
+   "seconds": 1.7
+  },
+  "pembroke": {
+   "state": "ok",
+   "count": 17,
+   "error": "",
+   "employer": "City of Pembroke",
+   "type": "careers_page",
+   "home": "https://www.pembroke.ca/city-government/careers/",
+   "seconds": 1.6
+  },
+  "penetanguishene": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Penetanguishene",
+   "type": "adp",
+   "home": "",
+   "seconds": 1.2
+  },
+  "perry": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofperry.ca/employment-opportunities/",
+   "employer": "Township of Perry",
+   "type": "careers_page",
+   "home": "https://townshipofperry.ca/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "perth-east": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "Township of Perth East",
+   "type": "links",
+   "home": "https://townshipofpertheast.applytojob.com/apply",
+   "seconds": 1.5
+  },
+  "perth-south": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Perth South",
+   "type": "careers_page",
+   "home": "https://www.perthsouth.ca/township-office/careers-and-employment/",
+   "seconds": 1.4
+  },
+  "perth-town": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of Perth",
+   "type": "careers_page",
+   "home": "https://www.perth.ca/our-government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "petawawa": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://petawawa.ca/category/careers/",
+   "employer": "Town of Petawawa",
+   "type": "careers_page",
+   "home": "https://petawawa.ca/category/careers/",
+   "seconds": 1.3
+  },
+  "peterborough-city": {
+   "state": "ok",
+   "count": 11,
+   "error": "",
+   "employer": "City of Peterborough",
+   "type": "careers_page",
+   "home": "https://www.peterborough.ca/council-city-hall/careers/",
+   "seconds": 1.5
+  },
+  "peterborough-county": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Peterborough County",
+   "type": "links",
+   "home": "https://peterboroughcounty.applytojob.com/apply",
+   "seconds": 1.6
+  },
+  "petrolia": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Petrolia",
+   "type": "careers_page",
+   "home": "https://town.petrolia.on.ca/town-hall/employment/",
+   "seconds": 1.8
+  },
+  "pickering": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "City of Pickering",
+   "type": "careers_page",
+   "home": "https://www.pickering.ca/council-city-administration/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "pickle-lake": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://picklelake.ca/employment-opportunities/",
+   "employer": "Township of Pickle Lake",
+   "type": "careers_page",
+   "home": "https://picklelake.ca/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "plummer-additional": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Plummer Additional",
+   "type": "careers_page",
+   "home": "https://plummertownship.ca/township-office/employment-opportunities/",
+   "seconds": 1.6
+  },
+  "plympton-wyoming": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "Town of Plympton-Wyoming",
+   "type": "careers_page",
+   "home": "https://www.plympton-wyoming.com/municipal-office/careers-and-volunteering/",
+   "seconds": 1.3
+  },
+  "point-edward": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.villageofpointedward.com/municipal-office/tenders-job-postings",
+   "employer": "Village of Point Edward",
+   "type": "careers_page",
+   "home": "https://www.villageofpointedward.com/municipal-office/tenders-job-postings",
+   "seconds": 1.3
+  },
+  "port-colborne": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Port Colborne",
+   "type": "workday",
+   "home": "https://portcolborne.wd10.myworkdayjobs.com/CPC",
+   "seconds": 1.4
+  },
+  "port-hope": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.porthope.ca/your-municipal-government/careers",
+   "employer": "Municipality of Port Hope",
+   "type": "careers_page",
+   "home": "https://www.porthope.ca/your-municipal-government/careers",
+   "seconds": 1.3
+  },
+  "powassan": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Municipality of Powassan",
+   "type": "careers_page",
+   "home": "https://www.powassan.net/your-municipal-government/employment/",
+   "seconds": 1.4
+  },
+  "prescott": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Prescott",
+   "type": "careers_page",
+   "home": "https://www.prescott.ca/town-hall/career-opportunities/",
+   "seconds": 1.6
+  },
+  "prescott-and-russell": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "United Counties of Prescott and Russell",
+   "type": "careers_page",
+   "home": "https://www.prescott-russell.on.ca/travailler/offres_demploi",
+   "seconds": 1.9
+  },
+  "prince": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Prince",
+   "type": "careers_page",
+   "home": "https://www.princetownship.ca/join-our-team.html",
+   "seconds": 1.5
+  },
+  "prince-edward-county": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thecounty.ca/residents/employment/",
+   "employer": "Prince Edward County",
+   "type": "careers_page",
+   "home": "https://www.thecounty.ca/residents/employment/",
+   "seconds": 1.4
+  },
+  "puslinch": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Puslinch",
+   "type": "careers_page",
+   "home": "https://puslinch.ca/doing-business/careers/",
+   "seconds": 1.3
+  },
+  "rainy-river": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Rainy River",
+   "type": "careers_page",
+   "home": "https://www.rainyriver.ca/en/your-government/employment-tenders-rfps",
+   "seconds": 1.8
+  },
+  "ramara": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Ramara",
+   "type": "careers_page",
+   "home": "https://www.ramara.ca/municipal-office/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "red-lake": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "Municipality of Red Lake",
+   "type": "careers_page",
+   "home": "http://www.red-lake.com/our-government/jobs/",
+   "seconds": 1.4
+  },
+  "red-rock": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Red Rock",
+   "type": "careers_page",
+   "home": "https://redrocktownship.com/community/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "renfrew-county": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Renfrew County",
+   "type": "careers_page",
+   "home": "https://www.countyofrenfrew.on.ca/county-government/careers/",
+   "seconds": 1.4
+  },
+  "renfrew-town": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Renfrew",
+   "type": "careers_page",
+   "home": "https://www.renfrew.ca/en/town-hall/careers",
+   "seconds": 1.6
+  },
+  "richmond-hill": {
+   "state": "ok",
+   "count": 25,
+   "error": "",
+   "employer": "City of Richmond Hill",
+   "type": "successfactors",
+   "home": "https://jobs.richmondhill.ca",
+   "seconds": 4.3
+  },
+  "rideau-lakes": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Rideau Lakes",
+   "type": "careers_page",
+   "home": "https://www.rideaulakes.ca/municipal-government/careers",
+   "seconds": 2.1
+  },
+  "russell": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "Township of Russell",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/TOW5103TORL/JobBoard/bdfdfd4d-71a2-4d16-b666-de17f169c72b",
+   "seconds": 1.2
+  },
+  "ryerson": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Ryerson",
+   "type": "careers_page",
+   "home": "https://www.ryersontownship.ca/town-hall/employment-opportunities",
+   "seconds": 1.6
+  },
+  "sables-spanish-rivers": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Sables-Spanish Rivers",
+   "type": "careers_page",
+   "home": "https://www.sables-spanish.ca/employment-opportunities/",
+   "seconds": 1.8
+  },
+  "saugeen-shores": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Town of Saugeen Shores",
+   "type": "links",
+   "home": "https://saugeenshores.hiringplatform.ca/list/careers",
+   "seconds": 1.5
+  },
+  "sault-ste-marie": {
+   "state": "ok",
+   "count": 4,
+   "error": "",
+   "employer": "City of Sault Ste. Marie",
+   "type": "careers_page",
+   "home": "https://saultstemarie.ca/work/employment/",
+   "seconds": 1.4
+  },
+  "schreiber": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Schreiber",
+   "type": "careers_page",
+   "home": "https://schreiber.ca/municipal-job-postings/",
+   "seconds": 1.6
+  },
+  "scugog": {
+   "state": "ok",
+   "count": 13,
+   "error": "",
+   "employer": "Township of Scugog",
+   "type": "careers_page",
+   "home": "https://www.scugog.ca/council-and-administration/careers-and-volunteering/current-opportunities/",
+   "seconds": 1.4
+  },
+  "seguin": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Township of Seguin",
+   "type": "careers_page",
+   "home": "https://www.seguin.ca/employment",
+   "seconds": 1.4
+  },
+  "selwyn": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Selwyn",
+   "type": "careers_page",
+   "home": "https://www.selwyntownship.ca/employment/",
+   "seconds": 1.4
+  },
+  "severn": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "Township of Severn",
+   "type": "careers_page",
+   "home": "https://www.severn.ca/our-government/job-postings/",
+   "seconds": 1.4
+  },
+  "shelburne": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Shelburne",
+   "type": "careers_page",
+   "home": "https://www.shelburne.ca/town-hall/career-opportunities-employment-information/",
+   "seconds": 1.4
+  },
+  "shuniah": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.shuniah.org/documents/employment/",
+   "employer": "Municipality of Shuniah",
+   "type": "careers_page",
+   "home": "https://www.shuniah.org/documents/employment/",
+   "seconds": 1.4
+  },
+  "simcoe-county": {
+   "state": "ok",
+   "count": 17,
+   "error": "",
+   "employer": "Simcoe County",
+   "type": "links",
+   "home": "https://simcoe.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+   "seconds": 1.7
+  },
+  "sioux-lookout": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.siouxlookout.ca/join-our-team",
+   "employer": "Municipality of Sioux Lookout",
+   "type": "careers_page",
+   "home": "https://www.siouxlookout.ca/join-our-team",
+   "seconds": 1.3
+  },
+  "sioux-narrows-nestor-falls": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Sioux Narrows-Nestor Falls",
+   "type": "careers_page",
+   "home": "https://www.snnf.ca/",
+   "seconds": 1.7
+  },
+  "smiths-falls": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Smiths Falls",
+   "type": "careers_page",
+   "home": "https://www.smithsfalls.ca/council-administration/careers/",
+   "seconds": 1.3
+  },
+  "smooth-rock-falls": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Smooth Rock Falls",
+   "type": "careers_page",
+   "home": "https://smoothrockfalls.ca/municipal/careers/",
+   "seconds": 1.3
+  },
+  "south-algonquin": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.southalgonquin.ca/article/employment/",
+   "employer": "Township of South Algonquin",
+   "type": "careers_page",
+   "home": "https://www.southalgonquin.ca/article/employment/",
+   "seconds": 1.2
+  },
+  "south-bruce": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of South Bruce",
+   "type": "careers_page",
+   "home": "https://www.southbruce.ca/careers/",
+   "seconds": 1.3
+  },
+  "south-bruce-peninsula": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of South Bruce Peninsula",
+   "type": "careers_page",
+   "home": "https://southbrucepeninsula.com/about-south-bruce-peninsula/town-information/careers/",
+   "seconds": 3.5
+  },
+  "south-dundas": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of South Dundas",
+   "type": "careers_page",
+   "home": "https://www.southdundas.com/municipal-centre/job-opportunities",
+   "seconds": 1.5
+  },
+  "south-frontenac": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of South Frontenac",
+   "type": "careers_page",
+   "home": "https://www.southfrontenac.net/our-government/careers-with-south-frontenac/",
+   "seconds": 3.1
+  },
+  "south-glengarry": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "Township of South Glengarry",
+   "type": "careers_page",
+   "home": "https://www.southglengarry.com/municipal-services/careers/",
+   "seconds": 1.4
+  },
+  "south-huron": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of South Huron",
+   "type": "careers_page",
+   "home": "https://www.southhuron.ca/government/careers-and-volunteer-opportunities/",
+   "seconds": 1.4
+  },
+  "south-river": {
+   "state": "ok",
+   "count": 3,
+   "error": "",
+   "employer": "Village of South River",
+   "type": "careers_page",
+   "home": "https://southriver.ca/en/municipal-information/job-opportunities",
+   "seconds": 1.5
+  },
+  "south-stormont": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Township of South Stormont",
+   "type": "careers_page",
+   "home": "https://www.southstormont.ca/your-local-government/careers/",
+   "seconds": 1.4
+  },
+  "south-west-oxford": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of South-West Oxford",
+   "type": "careers_page",
+   "home": "https://www.swox.org/township-services/careers/",
+   "seconds": 1.6
+  },
+  "southgate": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of Southgate",
+   "type": "careers_page",
+   "home": "https://www.southgate.ca/current-opportunities/",
+   "seconds": 2.7
+  },
+  "southwest-middlesex": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Southwest Middlesex",
+   "type": "careers_page",
+   "home": "https://www.southwestmiddlesex.ca/administration/structure/menus/main-navigation/join-our-team",
+   "seconds": 1.4
+  },
+  "spanish": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofspanish.com/town-hall/employment-and-volunteer-opportunites/",
+   "employer": "Town of Spanish",
+   "type": "careers_page",
+   "home": "https://www.townofspanish.com/town-hall/employment-and-volunteer-opportunites/",
+   "seconds": 1.5
+  },
+  "springwater": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "Township of Springwater",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3",
+   "seconds": 1.2
+  },
+  "st-catharines": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "City of St. Catharines",
+   "type": "taleo",
+   "home": "",
+   "seconds": 2.3
+  },
+  "st-charles": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://stcharlesontario.ca/municipality/employment/",
+   "employer": "Municipality of St.-Charles",
+   "type": "careers_page",
+   "home": "https://stcharlesontario.ca/municipality/employment/",
+   "seconds": 1.5
+  },
+  "st-joseph": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of St. Joseph",
+   "type": "careers_page",
+   "home": "https://stjosephtownship.com/jobs/",
+   "seconds": 1.6
+  },
+  "stirling-rawdon": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Stirling-Rawdon",
+   "type": "careers_page",
+   "home": "https://www.stirling-rawdon.com/township-government/careers/",
+   "seconds": 1.5
+  },
+  "stone-mills": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Stone Mills",
+   "type": "careers_page",
+   "home": "https://www.stonemills.com/our-government/careers/",
+   "seconds": 1.5
+  },
+  "stormont": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "United Counties of Stormont, Dundas and Glengarry",
+   "type": "careers_page",
+   "home": "https://www.sdgcounties.ca/work-with-us",
+   "seconds": 1.4
+  },
+  "strong": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Strong",
+   "type": "careers_page",
+   "home": "https://www.strongtownship.com/local-government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "sundridge": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Village of Sundridge",
+   "type": "careers_page",
+   "home": "https://www.sundridge.ca/jobs",
+   "seconds": 1.3
+  },
+  "tarbutt": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://tarbutt.ca/notices/",
+   "employer": "Township of Tarbutt",
+   "type": "careers_page",
+   "home": "https://tarbutt.ca/notices/",
+   "seconds": 1.5
+  },
+  "tay": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of Tay",
+   "type": "careers_page",
+   "home": "https://www.tay.ca/municipal-government/employment/",
+   "seconds": 1.4
+  },
+  "tay-valley": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Tay Valley",
+   "type": "careers_page",
+   "home": "https://www.tayvalleytwp.ca/municipal-government/career-opportunities/",
+   "seconds": 1.4
+  },
+  "tecumseh": {
+   "state": "ok",
+   "count": 16,
+   "error": "",
+   "employer": "Town of Tecumseh",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.7
+  },
+  "tehkummah": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Tehkummah",
+   "type": "careers_page",
+   "home": "https://tehkummah.ca/notices/",
+   "seconds": 1.8
+  },
+  "temiskaming-shores": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "City of Temiskaming Shores",
+   "type": "careers_page",
+   "home": "https://www.temiskamingshores.ca/news/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "terrace-bay": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.terracebay.ca/living-here/community/employment-opportunities/",
+   "employer": "Township of Terrace Bay",
+   "type": "careers_page",
+   "home": "https://www.terracebay.ca/living-here/community/employment-opportunities/",
+   "seconds": 1.3
+  },
+  "thames-centre": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Municipality of Thames Centre",
+   "type": "careers_page",
+   "home": "https://www.thamescentre.on.ca/council-and-administration/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "the-archipelago": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of The Archipelago",
+   "type": "careers_page",
+   "home": "https://www.thearchipelago.on.ca/employment-opportunities",
+   "seconds": 1.8
+  },
+  "the-blue-mountains": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Town of The Blue Mountains",
+   "type": "dayforce",
+   "home": "",
+   "seconds": 3.7
+  },
+  "the-nation-municipality": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nationmun.ca/town-hall/careers",
+   "employer": "The Nation Municipality",
+   "type": "careers_page",
+   "home": "https://www.nationmun.ca/town-hall/careers",
+   "seconds": 1.2
+  },
+  "the-north-shore": {
+   "state": "ok",
+   "count": 5,
+   "error": "",
+   "employer": "Township of The North Shore",
+   "type": "careers_page",
+   "home": "https://townshipofthenorthshore.ca/governing/employment/",
+   "seconds": 1.4
+  },
+  "thessalon": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Town of Thessalon",
+   "type": "careers_page",
+   "home": "https://thessalon.ca/council-and-government/employment-opportunities/",
+   "seconds": 2.4
+  },
+  "thorold": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "City of Thorold",
+   "type": "careers_page",
+   "home": "https://www.thorold.ca/council-administration/jobs/",
+   "seconds": 1.4
+  },
+  "thunder-bay": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "City of Thunder Bay",
+   "type": "careers_page",
+   "home": "https://www.thunderbay.ca/city-hall/jobs/recreation-and-culture-jobs/",
+   "seconds": 1.6
+  },
+  "timmins": {
+   "state": "ok",
+   "count": 12,
+   "error": "",
+   "employer": "City of Timmins",
+   "type": "links",
+   "home": "https://www.timmins.ca/our_services/news_and_alerts/current_career_opportunities",
+   "seconds": 2.2
+  },
+  "tiny": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tiny.ca/township-hall/employment-opportunities",
+   "employer": "Township of Tiny",
+   "type": "careers_page",
+   "home": "https://www.tiny.ca/township-hall/employment-opportunities",
+   "seconds": 1.3
+  },
+  "trent-hills": {
+   "state": "ok",
+   "count": 9,
+   "error": "",
+   "employer": "Municipality of Trent Hills",
+   "type": "careers_page",
+   "home": "https://www.trenthills.ca/council-administration/jobs-and-volunteering/",
+   "seconds": 1.5
+  },
+  "trent-lakes": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Trent Lakes",
+   "type": "careers_page",
+   "home": "https://www.trentlakes.ca/government/careers-and-volunteering/",
+   "seconds": 1.5
+  },
+  "tweed": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tweed.ca/bidopportunitiesc12",
+   "employer": "Municipality of Tweed",
+   "type": "careers_page",
+   "home": "https://www.tweed.ca/bidopportunitiesc12",
+   "seconds": 1.4
+  },
+  "val-rita-harty": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://valharty.ca/municipality/careers/",
+   "employer": "Township of Val Rita-Harty",
+   "type": "careers_page",
+   "home": "https://valharty.ca/municipality/careers/",
+   "seconds": 1.4
+  },
+  "wainfleet": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wainfleet.ca/careers",
+   "employer": "Township of Wainfleet",
+   "type": "careers_page",
+   "home": "https://www.wainfleet.ca/careers",
+   "seconds": 1.2
+  },
+  "wasaga-beach": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Town of Wasaga Beach",
+   "type": "careers_page",
+   "home": "https://www.wasagabeach.com/our-organization/careers/",
+   "seconds": 1.5
+  },
+  "wawa": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Municipality of Wawa",
+   "type": "careers_page",
+   "home": "https://www.wawa.cc/your-government/employment-opportunities/",
+   "seconds": 1.4
+  },
+  "welland": {
+   "state": "ok",
+   "count": 8,
+   "error": "",
+   "employer": "City of Welland",
+   "type": "avanti",
+   "home": "https://welland.myavanti.ca/careers",
+   "seconds": 1.4
+  },
+  "wellesley": {
+   "state": "empty",
+   "count": 0,
+   "error": "",
+   "employer": "Township of Wellesley",
+   "type": "careers_page",
+   "home": "https://www.wellesley.ca/council-and-administration/careers/",
+   "seconds": 1.4
+  },
+  "wellington-county": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "Wellington County",
+   "type": "successfactors",
+   "home": "https://careers.wellington.ca",
+   "seconds": 2.8
+  },
+  "wellington-north": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wellington-north.com/government/employment-opportunities",
+   "employer": "Township of Wellington North",
+   "type": "careers_page",
+   "home": "https://www.wellington-north.com/government/employment-opportunities",
+   "seconds": 1.3
+  },
+  "west-grey": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of West Grey",
+   "type": "careers_page",
+   "home": "https://www.westgrey.com/municipal-government/careers/",
+   "seconds": 1.4
+  },
+  "west-lincoln": {
+   "state": "ok",
+   "count": 2,
+   "error": "",
+   "employer": "Township of West Lincoln",
+   "type": "careers_page",
+   "home": "https://www.westlincoln.ca/township-office/jobs/",
+   "seconds": 1.4
+  },
+  "west-nipissing": {
+   "state": "ok",
+   "count": 6,
+   "error": "",
+   "employer": "Municipality of West Nipissing",
+   "type": "careers_page",
+   "home": "https://www.westnipissing.ca/town-hall/employment/",
+   "seconds": 1.6
+  },
+  "west-perth": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "Municipality of West Perth",
+   "type": "careers_page",
+   "home": "https://www.westperth.com/government-administration/careers-and-volunteering/",
+   "seconds": 1.4
+  },
+  "westport": {
+   "state": "error",
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://villageofwestport.ca/employment-opportunities/",
+   "employer": "Village of Westport",
+   "type": "careers_page",
+   "home": "https://villageofwestport.ca/employment-opportunities/",
+   "seconds": 1.2
+  },
+  "whitby": {
+   "state": "ok",
+   "count": 10,
+   "error": "",
+   "employer": "Town of Whitby",
+   "type": "workday",
+   "home": "https://whitby.wd10.myworkdayjobs.com/EXT",
+   "seconds": 1.6
+  },
+  "white-river": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of White River",
+   "type": "careers_page",
+   "home": "https://www.whiteriver.ca/employment-opportunities",
+   "seconds": 5.7
+  },
+  "whitestone": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Municipality of Whitestone",
+   "type": "careers_page",
+   "home": "https://www.whitestone.ca/p/employment-opportunities",
+   "seconds": 1.8
+  },
+  "whitewater-region-township": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Whitewater Region",
+   "type": "careers_page",
+   "home": "https://www.whitewaterregion.ca/services/employment-opportunities/",
+   "seconds": 2.3
+  },
+  "wilmot": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Wilmot",
+   "type": "careers_page",
+   "home": "https://www.wilmot.ca/township-office/jobs-and-volunteering/job-opportunities/",
+   "seconds": 1.4
+  },
+  "windsor": {
+   "state": "ok",
+   "count": 15,
+   "error": "",
+   "employer": "City of Windsor",
+   "type": "links",
+   "home": "https://cityofwindsor.applytojob.com/apply",
+   "seconds": 1.6
+  },
+  "woolwich": {
+   "state": "ok",
+   "count": 1,
+   "error": "",
+   "employer": "Township of Woolwich",
+   "type": "ukg",
+   "home": "https://recruiting.ultipro.ca/COR5109CTWO/JobBoard/b189ae55-adcb-417a-b7ce-318b7d198f81",
+   "seconds": 1.2
+  },
+  "zorra": {
+   "state": "ok",
+   "count": 7,
+   "error": "",
+   "employer": "Township of Zorra",
+   "type": "careers_page",
+   "home": "https://www.zorra.ca/our-township/employment/",
+   "seconds": 1.4
   }
- }
+ },
+ "gaps": [
+  {
+   "employer": "AMO job bank",
+   "url": "https://www.amo.on.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Beckwith",
+   "reason": "website looks compromised (serves spam folders)"
+  },
+  {
+   "employer": "Municipality of Brooke-Alvinston",
+   "url": "http://brookealvinston.com/home/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Carling",
+   "url": "https://www.carling.ca",
+   "reason": "website could not be reached"
+  },
+  {
+   "employer": "Township of Carlow/Mayo",
+   "url": "http://www.carlowmayo.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Region of Durham",
+   "url": "https://www.durham.ca/regional-government/careers-and-volunteering/job-postings/",
+   "reason": "PeopleSoft job board needs a live browser session"
+  },
+  {
+   "employer": "Municipality of Dutton/Dunwich",
+   "url": "http://www.duttondunwich.on.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Faraday",
+   "url": "http://www.faraday.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Fauquier-Strickland",
+   "url": "https://www.fauquierstrickland.com/",
+   "reason": "careers page only loads in a browser"
+  },
+  {
+   "employer": "Town of Georgina",
+   "url": "https://georgina-careers.vipcloud.ca/",
+   "reason": "vipcloud app needs a live browser session"
+  },
+  {
+   "employer": "City of Guelph (main board)",
+   "url": "https://guelph.ca/employment-careers/careers-jobs/",
+   "reason": "job board is out of order; only part-time and seasonal page covered"
+  },
+  {
+   "employer": "City of Kingston",
+   "url": "https://www.cityofkingston.ca/careers-and-volunteering/career-opportunities/",
+   "reason": "job board is behind a bot check"
+  },
+  {
+   "employer": "Lennox and Addington County",
+   "url": "http://www.lennox-addington.on.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Limerick",
+   "url": "https://www.limericktownship.ca",
+   "reason": "website could not be reached"
+  },
+  {
+   "employer": "Township of Macdonald, Meredith and Aberdeen Additional",
+   "url": "https://www.mmatownship.ca",
+   "reason": "website could not be reached"
+  },
+  {
+   "employer": "Township of Machar",
+   "reason": "its listed web address now belongs to an unrelated gambling site"
+  },
+  {
+   "employer": "Township of Madoc",
+   "url": "http://www.madoc.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Malahide",
+   "url": "http://www.malahide.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Moonbeam",
+   "url": "https://www.moonbeam.ca/",
+   "reason": "careers page only loads in a browser"
+  },
+  {
+   "employer": "Niagara Region",
+   "url": "https://www.niagararegion.ca/government-and-council/careers-and-volunteering/",
+   "reason": "PeopleSoft job board needs a live browser session"
+  },
+  {
+   "employer": "Ontario Public Service",
+   "url": "https://www.gojobs.gov.on.ca/Search.aspx",
+   "reason": "search is protected by a CAPTCHA"
+  },
+  {
+   "employer": "Region of Peel",
+   "url": "https://peelregion.ca/about/careers-peel",
+   "reason": "old job board is gone and the new one has not been found"
+  },
+  {
+   "employer": "City of Quinte West",
+   "url": "https://www.quintewest.ca",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Southwold",
+   "url": "https://www.southwold.ca",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of St. Clair",
+   "url": "https://www.stclairtownship.ca",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Municipality of Temagami",
+   "url": "http://www.temagami.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "City of Thunder Bay (main board)",
+   "url": "https://careers.thunderbay.ca/careers-home",
+   "reason": "job board could not be reached; only recreation jobs covered"
+  },
+  {
+   "employer": "Township of Tudor and Cashel",
+   "url": "https://www.tudorandcashel.com",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Tyendinaga",
+   "url": "http://www.tyendinagatownship.com/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Uxbridge",
+   "url": "https://www.uxbridge.ca",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "City of Vaughan",
+   "url": "https://www.vaughan.ca",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Township of Warwick",
+   "url": "http://www.warwicktownship.ca/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Municipality of West Elgin",
+   "url": "http://www.westelgin.net/",
+   "reason": "website blocks automated visits"
+  },
+  {
+   "employer": "Town of Whitchurch-Stouffville",
+   "url": "https://www.stouffville.ca/town-hall/careers/",
+   "reason": "vipcloud app needs a live browser session"
+  },
+  {
+   "employer": "Township of Wollaston",
+   "url": "https://wollaston.ca/",
+   "reason": "website blocks automated visits"
+  }
+ ]
 }
