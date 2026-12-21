@@ -184,7 +184,7 @@ WHOLE_SOURCE = {"workable": _workable_all, "brantford": _brantford_all}
 
 
 def _wanted(j: dict, texts: dict) -> bool:
-    return bool(j.get("active") and not j.get("duplicate_of") and not (j.get("read") and j["id"] in texts)
+    return bool(j.get("active") and not j.get("duplicate_of") and not j.get("student") and not (j.get("read") and j["id"] in texts)
                 and j.get("read_tries", 0) < MAX_TRIES)
 
 

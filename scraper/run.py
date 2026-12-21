@@ -28,7 +28,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from .adapters import ADAPTERS
-from .classify import categorize
+from .classify import categorize, is_student
 from .dedupe import mark_duplicates
 from .details import read_postings
 from .http import make_session
@@ -162,7 +162,7 @@ def merge(existing: dict[str, dict], results: dict[str, list], today: str) -> tu
 
 
 def new_jobs_markdown(new: list[dict], today: str) -> str:
-    watched = [j for j in new if set(j["categories"]) & set(WATCHED) and not j.get("duplicate_of")]
+    watched = [j for j in new if set(j["categories"]) & set(WATCHED) and not j.get("duplicate_of") and not j.get("student")]
     if not watched:
         return ""
     lines = [f"New {' / '.join(WATCHED)} postings found {today}:", ""]
@@ -207,14 +207,19 @@ def main(argv=None):
     merged, new = merge(existing, results, today)
     mark_duplicates(merged.values(), {s["id"] for s in sources if s.get("level") == "aggregator"})
 
+    # `student` jobs stay in the data, so they aren't "new" every time, but are never shown or reported
+    for d in merged.values():
+        d["categories"] = categorize(d["title"], d.get("department", ""))
+        if d["active"]:
+            d["student"] = is_student(d["title"], d.get("department", ""))
     text_path = DATA / "text.json"
     texts = json.loads(text_path.read_text()) if text_path.exists() else {}
     read = read_postings(list(merged.values()), texts, sources, set(results), today)
-    for d in merged.values():  # so descriptions count, and rule changes reach older postings
+    texts = {k: v for k, v in texts.items() if k in merged and merged[k]["active"] and not merged[k]["student"]}
+    for d in merged.values():
         if d["active"]:
-            d["categories"] = categorize(d["title"], d.get("department", ""), texts.get(d["id"], ""))
-    text_path.write_text(json.dumps({k: texts[k] for k in sorted(texts) if k in merged and merged[k]["active"]},
-                                    indent=0, ensure_ascii=False))
+            d["student"] = is_student(d["title"], d.get("department", ""), texts.get(d["id"], ""))
+    text_path.write_text(json.dumps(dict(sorted(texts.items())), indent=0, ensure_ascii=False))
 
     old_status = merge_status(old_status, status, enabled, datetime.now(timezone.utc), args.blocked)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")

@@ -31,8 +31,6 @@ h1{font-weight:300;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 
 .chips button[data-c=HR][aria-pressed=true]{background:#ffd28f;color:#2a1d00}
 .chips button[data-c=IT]{border-color:var(--sky);color:var(--sky)}
 .chips button[data-c=IT][aria-pressed=true]{color:#06213a}
-.chips button[data-c=Student],.chips button[data-c=NoStudent]{border-color:#a8e6b0;color:#a8e6b0}
-.chips button[data-c=Student][aria-pressed=true],.chips button[data-c=NoStudent][aria-pressed=true]{background:#a8e6b0;color:#0b2a12}
 input[type=search],select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
 input[type=search]{flex:1 1 220px}
 select{flex:0 1 220px}
@@ -54,7 +52,6 @@ label.tog input{width:20px;height:20px;accent-color:var(--pink)}
 .tag{font-size:13px;border-radius:6px;padding:1px 8px;background:#173d63;color:var(--sky)}
 .tag.c-IT{background:#8fd3ff;color:#06213a;font-weight:700}
 .tag.c-HR{background:#ffd28f;color:#2a1d00;font-weight:700}
-.tag.c-Student{background:#a8e6b0;color:#0b2a12;font-weight:700}
 .pay{font-size:16px;font-weight:600;color:#a8e6b0;margin-top:2px}
 .pay.none{font-weight:400;font-size:14px;color:var(--soft)}
 .hit{color:var(--soft);font-size:15px;margin:6px 0 0;overflow-wrap:anywhere}
@@ -99,7 +96,7 @@ footer{color:var(--soft);font-size:14px}
   <div class="wrap">
     <div class="row">
       <div class="row chips" id="cats" role="group" aria-label="Fields"></div>
-      <input type="search" id="q" placeholder="Search jobs and descriptions" title="Try: intune, &quot;active directory&quot;, or -student to leave out any posting that mentions a word" aria-label="Search">
+      <input type="search" id="q" placeholder="Search jobs and descriptions" title="Try: intune, &quot;active directory&quot;, or -senior to leave out any posting that mentions a word" aria-label="Search">
       <select id="emp" aria-label="Employer"><option value="">All employers</option></select>
     </div>
     <div class="row">
@@ -157,7 +154,7 @@ else if (visit.cur === today) { lastSeen = visit.prev; }
 else { lastSeen = visit.cur; store.set("visit", {prev: visit.cur, cur: today}); }
 
 const CATS = ["IT", "HR", "All"];
-let state = Object.assign({cats: ["IT", "HR"], student: false, q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
+let state = Object.assign({cats: ["IT", "HR"], q: "", emp: "", onlyNew: false, onlyStar: false, showClosed: false, sort: "new"}, store.get("filters", {}));
 let stars = new Set(store.get("stars", []));
 let texts = {}, textState = "idle";
 let jobs = [], status = {}, gaps = [];
@@ -166,17 +163,13 @@ function renderCats() {
   $("cats").innerHTML = CATS.map(c => {
     const on = c === "All" ? state.cats.length === 0 : state.cats.includes(c);
     return `<button type="button" data-c="${c}" aria-pressed="${on}">${c}</button>`;
-  }).join("") + `<button type="button" data-c="Student" aria-pressed="${showStudent()}" title="Only student, summer, co-op and intern jobs in the chosen fields">Student only</button>` +
-    `<button type="button" data-c="NoStudent" aria-pressed="${state.student === "hide"}" title="Hide student, summer, co-op and intern jobs">No student</button>`;
+  }).join("");
 }
-const showStudent = () => !!state.student && state.student !== "hide";
-const hidden = j => state.student === "hide" && j.categories.includes("Student");
-const inFields = j => !hidden(j) && (!state.cats.length || j.categories.some(c => state.cats.includes(c))) &&
-  (!showStudent() || j.categories.includes("Student"));
+const inFields = j => !state.cats.length || j.categories.some(c => state.cats.includes(c));
 
 // Every word (or "quoted phrase") must appear: anywhere in the job's own details, or at
 // the start of a word in its description, so "sap" doesn't find "disappointed".
-// A minus sign in front ("-student") means it must not appear.
+// A minus sign in front ("-senior") means it must not appear.
 const terms = () => (state.q.match(/-?"[^"]+"|[^\s"]+/g) || []).map(t => ({not: /^-./.test(t), t: t.replace(/^-|"/g, "").trim().toLowerCase()})).filter(x => x.t)
   .map(({t, not}) => ({t, not, re: new RegExp("(?<![\\p{L}\\p{N}])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "iu")}));
 const inTitle = (j, x) => `${j.title} ${j.employer} ${j.location} ${j.department}`.toLowerCase().includes(x.t);
@@ -194,7 +187,7 @@ function filtered(anyField = false) {
   const find = terms();
   let out = jobs.filter(j =>
     (state.showClosed || j.active !== false) && !j.duplicate_of &&
-    (anyField ? !hidden(j) : inFields(j)) &&
+    (anyField || inFields(j)) &&
     (!state.emp || j.employer === state.emp) &&
     (!state.onlyNew || j.first_seen > lastSeen) &&
     (!state.onlyStar || stars.has(j.id)) &&
@@ -274,9 +267,7 @@ async function load(path) {
 
 $("cats").addEventListener("click", e => {
   const c = e.target.closest("button")?.dataset.c; if (!c) return;
-  if (c === "Student") state.student = showStudent() ? false : "only";
-  else if (c === "NoStudent") state.student = state.student === "hide" ? false : "hide";
-  else if (c === "All") state.cats = [];
+  if (c === "All") state.cats = [];
   else state.cats = state.cats.includes(c) ? state.cats.filter(x => x !== c) : [...state.cats, c];
   render();
 });
@@ -295,7 +286,7 @@ $("q").addEventListener("focus", loadTexts);
 $("q").addEventListener("input", e => { state.q = e.target.value; loadTexts(); render(); });
 for (const id of ["emp", "sort"]) $(id).addEventListener("change", e => { state[id] = e.target.value; render(); });
 for (const id of ["onlyNew", "onlyStar", "showClosed"]) $(id).addEventListener("change", e => { state[id] = e.target.checked; render(); });
-$("widen").addEventListener("click", () => { state.cats = []; if (showStudent()) state.student = false; render(); });
+$("widen").addEventListener("click", () => { state.cats = []; render(); });
 $("markSeen").addEventListener("click", () => { lastSeen = today; store.set("visit", {prev: today, cur: today}); render(); });
 
 addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(j => ({
@@ -305,7 +296,7 @@ addEventListener("claude:export", e => e.detail.setRows("#list", filtered().map(
 (async () => {
   try {
     const [jd, sd] = await Promise.all([load("data/jobs.json"), load("data/status.json").catch(() => ({sources: {}}))]);
-    jobs = jd.jobs || []; status = sd.sources || {}; gaps = sd.gaps || [];
+    jobs = (jd.jobs || []).filter(j => !j.student); status = sd.sources || {}; gaps = sd.gaps || [];
     $("sampleNote").hidden = !jd.sample;
     const when = jd.updated ? new Date(jd.updated).toLocaleString("en-CA", {dateStyle: "medium", timeStyle: "short"}) : "never";
     $("updated").textContent = `Municipal, regional and provincial postings in one list. Updated ${when.replace(/\.$/, "")}.`;

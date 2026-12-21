@@ -27,11 +27,6 @@ CATEGORIES: dict[str, dict[str, list[str]]] = {
         ],
         "exclude": [r"road|transportation infrastructure", r"water systems?", r"(?:recreation|aquatics?|camp|fitness|arts|community|seniors?|youth|activity) programmer"],
     },
-    "Student": {
-        "include": [r"\bstudents?\b", r"\bco-?op\b", r"\binterns?(?:hips?)?\b", r"\bsummer\b",
-                    r"\bcamp (?:counsell?or|leader|assistant|staff|instructor)s?\b"],
-        "exclude": [r"student (?:transportation|services|success)", r"\bco-?op housing"],
-    },
     "HR": {
         "include": [
             r"human resources?", r"(?-i:\bHR\b)", r"(?-i:\bHRIS\b)", r"people (?:and|&) culture",
@@ -54,7 +49,12 @@ _COMPILED = {
 }
 
 
-# Descriptions of jobs meant for students, as opposed to ones that just mention them.
+# Student jobs are never shown or reported. They are known by their title...
+STUDENT_TITLE = re.compile(
+    r"\bstudents?\b|\bco-?op\b|\binterns?(?:hips?)?\b|\bsummer\b"
+    r"|\bcamp (?:counsell?or|leader|assistant|staff|instructor)s?\b", re.I)
+NOT_STUDENT_TITLE = re.compile(r"student (?:transportation|services|success)|\bco-?op housing", re.I)
+# ...or by a description that says the job is for students, as opposed to just mentioning them.
 FOR_STUDENTS = re.compile(
     r"\b(?:currently|must be|you are|applicants? (?:is|are)|be) (?:an? )?(?:currently )?(?:enrolled|registered full[- ]time)\b"
     r"(?! in or completion)[^.]{0,60}(?:school|secondary|college|universit|education)"
@@ -64,11 +64,15 @@ FOR_STUDENTS = re.compile(
     r"|\bstudent (?:employment opportunit|wage rate|rate of pay)", re.I)
 
 
-def categorize(title: str, department: str = "", description: str = "") -> list[str]:
+def is_student(title: str, department: str = "", description: str = "") -> bool:
+    text = f"{title} | {department}"
+    return bool((STUDENT_TITLE.search(text) and not NOT_STUDENT_TITLE.search(text)) or FOR_STUDENTS.search(description))
+
+
+def categorize(title: str, department: str = "") -> list[str]:
     text = f"{title} | {department}"
     out = []
     for name, (inc, exc) in _COMPILED.items():
-        if (inc.search(text) and not (exc and exc.search(text))) or (
-                name == "Student" and FOR_STUDENTS.search(description)):
+        if inc.search(text) and not (exc and exc.search(text)):
             out.append(name)
     return out

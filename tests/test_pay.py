@@ -1,8 +1,8 @@
 import pytest
 
 from scraper import details, pay
-from scraper.classify import categorize
-from scraper.run import merge
+from scraper.classify import is_student
+from scraper.run import merge, new_jobs_markdown
 from test_merge import J
 
 
@@ -81,11 +81,18 @@ def test_read_once_remembered_and_retried(monkeypatch):
 
 
 @pytest.mark.parametrize("title,want", [
-    ("GIS Summer Student", ["IT", "Student"]), ("Planning Co-op", ["Student"]), ("Camp Counsellor", ["Student"]),
-    ("Library Assistant - Internal", []), ("Manager, Student Transportation", []), ("Engineering Intern", ["Student"]),
+    ("GIS Summer Student", True), ("Planning Co-op", True), ("Camp Counsellor", True), ("Engineering Intern", True),
+    ("Library Assistant - Internal", False), ("Manager, Student Transportation", False), ("IT Analyst", False),
 ])
-def test_student_tag(title, want):
-    assert categorize(title) == want
+def test_student_jobs_known_by_title(title, want):
+    assert is_student(title) == want
+
+
+def test_student_jobs_are_not_read_or_reported():
+    jobs = [{**J("IT Student").to_dict(), "active": True, "student": True}]
+    assert details.read_postings(jobs, {}, [{"id": "a", "type": "links"}], {"a"}, "x") == 0
+    assert new_jobs_markdown(jobs, "x") == ""
+    assert "IT Student" in new_jobs_markdown([{**jobs[0], "student": False}], "x")
 
 
 def test_files_that_are_not_web_pages():
@@ -109,4 +116,4 @@ def test_files_that_are_not_web_pages():
     ("Currently enrolled in or completion of secondary school", False),
 ])
 def test_student_jobs_known_by_description(text, student):
-    assert ("Student" in categorize("Labourer", "", text)) == student
+    assert is_student("Labourer", "", text) == student
