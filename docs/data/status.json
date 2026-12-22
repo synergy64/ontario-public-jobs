@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:21:25+00:00",
+ "updated": "2026-12-22T08:41:26+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1412,9 +1412,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.5,
+   "seconds": 2.6,
    "via": "home",
-   "checked": "2026-12-21T22:21:25+00:00"
+   "checked": "2026-12-22T08:41:26+00:00"
   },
   "greenstone": {
    "state": "ok",
