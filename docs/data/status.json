@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:18:43+00:00",
+ "updated": "2026-12-23T08:42:38+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1406,13 +1406,15 @@
    "seconds": 1.6
   },
   "greater-sudbury": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Max retries exceeded with url: /city-hall/jobs-at-the-city/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Read timed out. (read timeout=10)\"))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 54.4
+   "seconds": 2.6,
+   "via": "home",
+   "checked": "2026-12-23T08:42:38+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1829,13 +1831,15 @@
    "seconds": 1.7
   },
   "killarney": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.municipalityofkillarney.ca', port=443): Max retries exceeded with url: /municipal-services/job-opportunities (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.municipalityofkillarney.ca', port=443) at 0x7f04a80ce9c0>, 'Connection to www.municipal",
+   "error": "",
    "employer": "Municipality of Killarney",
    "type": "careers_page",
    "home": "https://www.municipalityofkillarney.ca/municipal-services/job-opportunities",
-   "seconds": 54.2
+   "seconds": 3.1,
+   "via": "home",
+   "checked": "2026-12-23T08:42:38+00:00"
   },
   "kincardine": {
    "state": "empty",

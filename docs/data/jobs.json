@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:18:43+00:00",
+ "updated": "2026-12-23T08:42:38+00:00",
  "jobs": [
   {
    "source_id": "markham",
@@ -110,8 +110,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "44b1458485ba8e5c",
-   "student": false
+   "student": false,
+   "duplicate_of": "44b1458485ba8e5c"
   },
   {
    "source_id": "chatham-kent",
@@ -298,8 +298,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "f4a320de952bdcc7",
-   "student": false
+   "student": false,
+   "duplicate_of": "f4a320de952bdcc7"
   },
   {
    "source_id": "st-thomas",
@@ -726,8 +726,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "13ff6451fbf707e1",
-   "student": false
+   "student": false,
+   "duplicate_of": "13ff6451fbf707e1"
   },
   {
    "source_id": "amcto-job-board",
@@ -1460,8 +1460,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "9c7f42af26487499",
-   "student": false
+   "student": false,
+   "duplicate_of": "9c7f42af26487499"
   },
   {
    "source_id": "municipal-world",
@@ -1497,8 +1497,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "34bed7bee1ccf53a",
-   "student": false
+   "student": false,
+   "duplicate_of": "34bed7bee1ccf53a"
   },
   {
    "source_id": "municipal-world",
@@ -1533,8 +1533,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "57b924c096a15941",
-   "student": false
+   "student": false,
+   "duplicate_of": "57b924c096a15941"
   },
   {
    "source_id": "municipal-world",
@@ -1551,8 +1551,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "150d3369b85ae22a",
-   "student": false
+   "student": false,
+   "duplicate_of": "150d3369b85ae22a"
   },
   {
    "source_id": "municipal-world",
@@ -1569,8 +1569,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "d027218c6a96b359",
-   "student": false
+   "student": false,
+   "duplicate_of": "d027218c6a96b359"
   },
   {
    "source_id": "municipal-world",
@@ -1587,8 +1587,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "d05167e706cf0b09",
-   "student": false
+   "student": false,
+   "duplicate_of": "d05167e706cf0b09"
   },
   {
    "source_id": "st-thomas",
@@ -3707,8 +3707,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "fca6da4438539cca",
-   "student": false
+   "student": false,
+   "duplicate_of": "fca6da4438539cca"
   },
   {
    "source_id": "st-thomas",
@@ -4754,8 +4754,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "866cc95d137dd5d1",
-   "student": false
+   "student": false,
+   "duplicate_of": "866cc95d137dd5d1"
   },
   {
    "source_id": "st-thomas",
@@ -5367,8 +5367,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "8a31775cf1f268d9",
-   "student": false
+   "student": false,
+   "duplicate_of": "8a31775cf1f268d9"
   },
   {
    "source_id": "municipal-world",
@@ -5385,8 +5385,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "036f6284541f0e85",
-   "student": false
+   "student": false,
+   "duplicate_of": "036f6284541f0e85"
   },
   {
    "source_id": "kitchener",
@@ -8351,8 +8351,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "3f31657d11777066",
-   "student": false
+   "student": false,
+   "duplicate_of": "3f31657d11777066"
   },
   {
    "source_id": "burlington",
@@ -8525,8 +8525,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "a58e3db1b2dc395f",
-   "student": false
+   "student": false,
+   "duplicate_of": "a58e3db1b2dc395f"
   },
   {
    "source_id": "st-thomas",
@@ -9365,8 +9365,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "c4b2e879024cbc33",
-   "student": false
+   "student": false,
+   "duplicate_of": "c4b2e879024cbc33"
   },
   {
    "source_id": "municipal-world",
@@ -9383,8 +9383,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "538ec771c6a49b9f",
-   "student": false
+   "student": false,
+   "duplicate_of": "538ec771c6a49b9f"
   },
   {
    "source_id": "st-thomas",
@@ -10085,8 +10085,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "a2e046e58418a61e",
-   "student": false
+   "student": false,
+   "duplicate_of": "a2e046e58418a61e"
   },
   {
    "source_id": "municipal-world",
@@ -10105,8 +10105,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "65fd3c1c1db0460d",
-   "student": false
+   "student": false,
+   "duplicate_of": "65fd3c1c1db0460d"
   },
   {
    "source_id": "municipal-world",
@@ -10123,8 +10123,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "4d6db35cbbfe7974",
-   "student": false
+   "student": false,
+   "duplicate_of": "4d6db35cbbfe7974"
   },
   {
    "source_id": "london",
@@ -11393,8 +11393,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "0fccc589efb35101",
-   "student": false
+   "student": false,
+   "duplicate_of": "0fccc589efb35101"
   },
   {
    "source_id": "municipal-world",
@@ -11411,8 +11411,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "7a8647671017fdf3",
-   "student": false
+   "student": false,
+   "duplicate_of": "7a8647671017fdf3"
   },
   {
    "source_id": "municipal-world",
@@ -11448,8 +11448,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "77fa0e8ee4176f4a",
-   "student": false
+   "student": false,
+   "duplicate_of": "77fa0e8ee4176f4a"
   },
   {
    "source_id": "municipal-world",
@@ -13322,8 +13322,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "12faa6a729853337",
-   "student": false
+   "student": false,
+   "duplicate_of": "12faa6a729853337"
   },
   {
    "source_id": "elgin-county",
@@ -13664,8 +13664,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "f3d118b0654c1461",
-   "student": false
+   "student": false,
+   "duplicate_of": "f3d118b0654c1461"
   },
   {
    "source_id": "chatham-kent",
@@ -13871,8 +13871,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "6528d663a599cc43",
-   "student": false
+   "student": false,
+   "duplicate_of": "6528d663a599cc43"
   },
   {
    "source_id": "whitby",
@@ -15475,8 +15475,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "da9201b6070ad870",
-   "student": false
+   "student": false,
+   "duplicate_of": "da9201b6070ad870"
   },
   {
    "source_id": "amcto-job-board",
@@ -15493,8 +15493,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "7a8647671017fdf3",
-   "student": false
+   "student": false,
+   "duplicate_of": "7a8647671017fdf3"
   },
   {
    "source_id": "amcto-job-board",
@@ -15511,8 +15511,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "d027218c6a96b359",
-   "student": false
+   "student": false,
+   "duplicate_of": "d027218c6a96b359"
   },
   {
    "source_id": "amcto-job-board",
@@ -15529,8 +15529,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "2ac21847e8c2ca27",
-   "student": false
+   "student": false,
+   "duplicate_of": "2ac21847e8c2ca27"
   },
   {
    "source_id": "amcto-job-board",
@@ -15604,8 +15604,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "51c89f5388ba833b",
-   "student": false
+   "student": false,
+   "duplicate_of": "51c89f5388ba833b"
   },
   {
    "source_id": "amcto-job-board",
@@ -15622,8 +15622,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "3f31657d11777066",
-   "student": false
+   "student": false,
+   "duplicate_of": "3f31657d11777066"
   },
   {
    "source_id": "amcto-job-board",
@@ -15640,8 +15640,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "e8549d6ab7d96b6c",
-   "student": false
+   "student": false,
+   "duplicate_of": "e8549d6ab7d96b6c"
   },
   {
    "source_id": "amcto-job-board",
@@ -15658,8 +15658,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "53d8b0c861088d31",
-   "student": false
+   "student": false,
+   "duplicate_of": "53d8b0c861088d31"
   },
   {
    "source_id": "amcto-job-board",
@@ -15676,8 +15676,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "1a7891d2b1fd3555",
-   "student": false
+   "student": false,
+   "duplicate_of": "1a7891d2b1fd3555"
   },
   {
    "source_id": "amcto-job-board",
@@ -15696,8 +15696,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "65fd3c1c1db0460d",
-   "student": false
+   "student": false,
+   "duplicate_of": "65fd3c1c1db0460d"
   },
   {
    "source_id": "amcto-job-board",
@@ -15733,8 +15733,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "57b924c096a15941",
-   "student": false
+   "student": false,
+   "duplicate_of": "57b924c096a15941"
   },
   {
    "source_id": "amcto-job-board",
@@ -15751,8 +15751,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "a2e046e58418a61e",
-   "student": false
+   "student": false,
+   "duplicate_of": "a2e046e58418a61e"
   },
   {
    "source_id": "amcto-job-board",
@@ -15771,8 +15771,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22",
    "active": true,
-   "duplicate_of": "c4b2e879024cbc33",
-   "student": false
+   "student": false,
+   "duplicate_of": "c4b2e879024cbc33"
   },
   {
    "source_id": "amcto-job-board",
@@ -17033,8 +17033,9 @@
    "pay": "$93,348 to $116,680/yr",
    "read": "2026-12-21",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "waterloo-region",
@@ -17052,8 +17053,9 @@
    "pay": "$114,860 to $143,580/yr",
    "read": "2026-12-22",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "waterloo-region",
@@ -20921,7 +20923,7 @@
    "id": "4b7c65625cf0c0b3",
    "first_seen": "2026-12-21",
    "read": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "active": true,
    "student": false
   },
@@ -25255,8 +25257,9 @@
    "pay": "$56,833 to $69,282/yr",
    "read": "2026-12-21",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "oakville",
@@ -25903,8 +25906,9 @@
    "pay": "$32.60/hr",
    "read": "2026-12-21",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "oakville",
@@ -26073,8 +26077,9 @@
    "first_seen": "2026-12-21",
    "read": "2026-12-22",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "orillia",
@@ -31925,8 +31930,9 @@
    "pay": "$115,024 to $143,780/yr",
    "read": "2026-12-21",
    "last_seen": "2026-12-22",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2026-12-23"
   },
   {
    "source_id": "pelee",
