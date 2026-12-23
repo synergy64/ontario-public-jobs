@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:00:10+00:00",
+ "updated": "2026-12-23T23:41:15+00:00",
  "jobs": [
   {
    "source_id": "mississauga",
@@ -278,11 +278,11 @@
    "categories": [],
    "id": "5817d4037c95d081",
    "first_seen": "2026-12-23",
+   "pay": "$65,000 to $75,000/yr",
+   "read": "2026-12-23",
    "last_seen": "2026-12-23",
    "active": true,
-   "student": false,
-   "read": "2026-12-23",
-   "pay": "$65,000 to $75,000/yr"
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -297,11 +297,11 @@
    "categories": [],
    "id": "82eceb742bf14987",
    "first_seen": "2026-12-23",
+   "pay": "$40.00 to $49.99/hr",
+   "read": "2026-12-23",
    "last_seen": "2026-12-23",
    "active": true,
-   "student": false,
-   "read": "2026-12-23",
-   "pay": "$40.00 to $49.99/hr"
+   "student": false
   },
   {
    "source_id": "markham",
