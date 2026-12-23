@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-23T15:40:52+00:00",
+ "updated": "2026-12-23T21:00:10+00:00",
  "sources": {
   "amcto-job-board": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board",
+   "state": "ok",
+   "count": 22,
+   "error": "",
    "employer": "Various (AMCTO job board)",
    "type": "links",
    "home": "https://www.amcto.com/membership-municipal-careers/municipal-careers/job-board",
-   "seconds": 1.5
+   "seconds": 7.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "toronto": {
    "state": "ok",
@@ -245,13 +247,15 @@
    "seconds": 2.6
   },
   "addington-highlands": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://addingtonhighlands.ca/notices/",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Addington Highlands",
    "type": "careers_page",
    "home": "https://addingtonhighlands.ca/notices/",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "adelaide-metcalfe": {
    "state": "ok",
@@ -263,22 +267,26 @@
    "seconds": 1.3
   },
   "adjala-tosorontio": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://adjtos.ca/municipal-government/employment-opportunities/",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Adjala-Tosorontio",
    "type": "careers_page",
    "home": "https://adjtos.ca/municipal-government/employment-opportunities/",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "admaston-bromley": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://admastonbromley.com/employment-opportunities-tenders/",
+   "error": "",
    "employer": "Township of Admaston/Bromley",
    "type": "careers_page",
    "home": "https://admastonbromley.com/employment-opportunities-tenders/",
-   "seconds": 1.5
+   "seconds": 2.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "ajax": {
    "state": "ok",
@@ -290,22 +298,26 @@
    "seconds": 1.6
   },
   "alberton": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://alberton.ca/employment/",
+   "error": "",
    "employer": "Township of Alberton",
    "type": "careers_page",
    "home": "https://alberton.ca/employment/",
-   "seconds": 1.3
+   "seconds": 2.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "alfred-and-plantagenet": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.alfred-plantagenet.com/en/government-administration/job-postings-volunteering",
+   "error": "",
    "employer": "Township of Alfred and Plantagenet",
    "type": "careers_page",
    "home": "https://www.alfred-plantagenet.com/en/government-administration/job-postings-volunteering",
-   "seconds": 1.5
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "algonquin-highlands": {
    "state": "empty",
@@ -398,13 +410,15 @@
    "seconds": 1.5
   },
   "assiginack": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.assiginack.ca/administration/employment-opportunities",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Assiginack",
    "type": "careers_page",
    "home": "https://www.assiginack.ca/administration/employment-opportunities",
-   "seconds": 1.6
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "athens": {
    "state": "empty",
@@ -425,13 +439,15 @@
    "seconds": 1.5
   },
   "augusta": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://augusta.ca/employment/",
+   "error": "",
    "employer": "Township of Augusta",
    "type": "careers_page",
    "home": "https://augusta.ca/employment/",
-   "seconds": 1.3
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "aurora": {
    "state": "ok",
@@ -443,13 +459,15 @@
    "seconds": 1.1
   },
   "aylmer": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://aylmer.ca/town-hall/employment-opportunities/",
+   "error": "",
    "employer": "Town of Aylmer",
    "type": "careers_page",
    "home": "https://aylmer.ca/town-hall/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "baldwin": {
    "state": "empty",
@@ -650,13 +668,15 @@
    "seconds": 1.4
   },
   "brudenell": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://blrtownship.ca/article/employment/",
+   "error": "",
    "employer": "Township of Brudenell, Lyndoch and Raglan",
    "type": "careers_page",
    "home": "https://blrtownship.ca/article/employment/",
-   "seconds": 1.7
+   "seconds": 5.1,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "burks-falls": {
    "state": "empty",
@@ -821,13 +841,15 @@
    "seconds": 1.4
   },
   "champlain": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.champlain.ca/job",
+   "state": "ok",
+   "count": 3,
+   "error": "",
    "employer": "Township of Champlain",
    "type": "careers_page",
    "home": "https://www.champlain.ca/job",
-   "seconds": 1.4
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "chapleau": {
    "state": "ok",
@@ -839,13 +861,15 @@
    "seconds": 1.5
   },
   "chapple": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://chapple.on.ca/employment/",
+   "error": "",
    "employer": "Township of Chapple",
    "type": "careers_page",
    "home": "https://chapple.on.ca/employment/",
-   "seconds": 1.3
+   "seconds": 3.0,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "charlton-and-dack": {
    "state": "empty",
@@ -902,13 +926,15 @@
    "seconds": 1.2
   },
   "clearview": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.clearview.ca/news-events-meetings/employment-opportunities",
+   "error": "",
    "employer": "Township of Clearview",
    "type": "careers_page",
    "home": "https://www.clearview.ca/news-events-meetings/employment-opportunities",
-   "seconds": 1.5
+   "seconds": 1.9,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "cobalt": {
    "state": "empty",
@@ -938,13 +964,15 @@
    "seconds": 1.5
   },
   "cockburn-island": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cockburnisland.ca/",
+   "error": "",
    "employer": "Township of Cockburn Island",
    "type": "careers_page",
    "home": "https://www.cockburnisland.ca/",
-   "seconds": 1.4
+   "seconds": 1.9,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "coleman": {
    "state": "empty",
@@ -956,13 +984,15 @@
    "seconds": 2.3
   },
   "collingwood": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.collingwood.ca/governance-engagement/careers-employment",
+   "state": "ok",
+   "count": 2,
+   "error": "",
    "employer": "Town of Collingwood",
    "type": "careers_page",
    "home": "https://www.collingwood.ca/governance-engagement/careers-employment",
-   "seconds": 1.4
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "conmee": {
    "state": "empty",
@@ -1028,13 +1058,15 @@
    "seconds": 1.4
   },
   "dorion": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doriontownship.ca/township/employment",
+   "state": "ok",
+   "count": 3,
+   "error": "",
    "employer": "Township of Dorion",
    "type": "careers_page",
    "home": "https://doriontownship.ca/township/employment",
-   "seconds": 1.4
+   "seconds": 3.0,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "douro-dummer": {
    "state": "empty",
@@ -1262,13 +1294,15 @@
    "seconds": 1.8
   },
   "fort-frances": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fortfrances.ca/jobs",
+   "state": "ok",
+   "count": 5,
+   "error": "",
    "employer": "Town of Fort Frances",
    "type": "careers_page",
    "home": "https://www.fortfrances.ca/jobs",
-   "seconds": 1.3
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "french-river": {
    "state": "empty",
@@ -1280,13 +1314,15 @@
    "seconds": 1.7
   },
   "front-of-yonge": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://mallorytown.ca/employment-opportunities/",
+   "error": "",
    "employer": "Township of Front of Yonge",
    "type": "careers_page",
    "home": "https://mallorytown.ca/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "frontenac-county": {
    "state": "empty",
@@ -1414,7 +1450,7 @@
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
    "seconds": 2.6,
    "via": "home",
-   "checked": "2026-12-23T08:42:38+00:00"
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1516,13 +1552,15 @@
    "seconds": 7.1
   },
   "hanover": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hanover.ca/council-government/careers",
+   "error": "",
    "employer": "Town of Hanover",
    "type": "careers_page",
    "home": "https://www.hanover.ca/council-government/careers",
-   "seconds": 1.5
+   "seconds": 1.9,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "harley": {
    "state": "empty",
@@ -1588,13 +1626,15 @@
    "seconds": 1.5
   },
   "hearst": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hearst.ca/en/town-hall/administration/employment-offers/",
+   "error": "",
    "employer": "Town of Hearst",
    "type": "careers_page",
    "home": "https://www.hearst.ca/en/town-hall/administration/employment-offers/",
-   "seconds": 1.7
+   "seconds": 2.9,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "highlands-east": {
    "state": "empty",
@@ -1606,22 +1646,26 @@
    "seconds": 1.6
   },
   "hilliard": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofhilliard.ca/municipal-government/rfqs-and-rfps/",
+   "error": "",
    "employer": "Township of Hilliard",
    "type": "careers_page",
    "home": "https://townshipofhilliard.ca/municipal-government/rfqs-and-rfps/",
-   "seconds": 1.2
+   "seconds": 2.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "hilton": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hiltontownship.ca/news/job-postings/",
+   "error": "",
    "employer": "Township of Hilton",
    "type": "careers_page",
    "home": "https://www.hiltontownship.ca/news/job-postings/",
-   "seconds": 1.7
+   "seconds": 4.1,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "hilton-beach": {
    "state": "ok",
@@ -1660,13 +1704,15 @@
    "seconds": 2.3
   },
   "hudson": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: http://hudson.ca/",
+   "error": "",
    "employer": "Township of Hudson",
    "type": "careers_page",
    "home": "http://hudson.ca/",
-   "seconds": 1.3
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "huntsville": {
    "state": "ok",
@@ -1750,31 +1796,37 @@
    "seconds": 1.6
   },
   "jocelyn": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jocelyn.ca/township-office/employment-opportunities/",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Jocelyn",
    "type": "careers_page",
    "home": "https://jocelyn.ca/township-office/employment-opportunities/",
-   "seconds": 1.5
+   "seconds": 2.1,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "johnson": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://johnsontownship.ca/",
+   "error": "",
    "employer": "Township of Johnson",
    "type": "careers_page",
    "home": "https://johnsontownship.ca/",
-   "seconds": 1.3
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "joly": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofjoly.com/government-joly-township/employment-opportunities/",
+   "error": "",
    "employer": "Township of Joly",
    "type": "careers_page",
    "home": "https://townshipofjoly.com/government-joly-township/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 3.1,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "kapuskasing": {
    "state": "ok",
@@ -1795,13 +1847,15 @@
    "seconds": 1.4
   },
   "kearney": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofkearney.ca/employment-opportunities",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Town of Kearney",
    "type": "careers_page",
    "home": "https://www.townofkearney.ca/employment-opportunities",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "kenora": {
    "state": "ok",
@@ -1813,22 +1867,26 @@
    "seconds": 1.5
   },
   "kerns": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: http://kerns.ca/",
+   "error": "",
    "employer": "Township of Kerns",
    "type": "careers_page",
    "home": "http://kerns.ca/",
-   "seconds": 1.2
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "killaloe": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.killaloe-hagarty-richards.ca/municipal-office/job-posting",
+   "state": "ok",
+   "count": 2,
+   "error": "",
    "employer": "Township of Killaloe, Hagarty and Richards",
    "type": "careers_page",
    "home": "https://www.killaloe-hagarty-richards.ca/municipal-office/job-posting",
-   "seconds": 1.7
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "killarney": {
    "state": "empty",
@@ -1849,13 +1907,15 @@
    "seconds": 1.6
   },
   "king": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.king.ca/employment",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of King",
    "type": "careers_page",
    "home": "https://www.king.ca/employment",
-   "seconds": 1.1
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "kingsville": {
    "state": "ok",
@@ -1876,22 +1936,26 @@
    "seconds": 2.1
   },
   "la-vallee": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://lavallee.ca/category/public-notices/",
+   "error": "",
    "employer": "Township of La Vallee",
    "type": "careers_page",
    "home": "https://lavallee.ca/category/public-notices/",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "laird": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://lairdtownship.ca/employment-opportunities/",
+   "error": "",
    "employer": "Township of Laird",
    "type": "careers_page",
    "home": "https://lairdtownship.ca/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "lake-of-bays": {
    "state": "empty",
@@ -2020,13 +2084,15 @@
    "seconds": 1.4
   },
   "lincoln": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.lincoln.ca/careers-volunteering",
+   "state": "ok",
+   "count": 8,
+   "error": "",
    "employer": "Town of Lincoln",
    "type": "careers_page",
    "home": "https://www.lincoln.ca/careers-volunteering",
-   "seconds": 1.5
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "loyalist": {
    "state": "empty",
@@ -2182,13 +2248,15 @@
    "seconds": 1.6
   },
   "mckellar": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mckellar.ca/your-township/employment-opportunities",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of McKellar",
    "type": "careers_page",
    "home": "https://www.mckellar.ca/your-township/employment-opportunities",
-   "seconds": 1.4
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "mcmurrich-monteith": {
    "state": "empty",
@@ -2218,13 +2286,15 @@
    "seconds": 1.5
   },
   "melancthon": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://melancthontownship.ca/municipal-services/employment-opportunity/",
+   "error": "",
    "employer": "Township of Melancthon",
    "type": "careers_page",
    "home": "https://melancthontownship.ca/municipal-services/employment-opportunity/",
-   "seconds": 1.3
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "merrickville-wolford": {
    "state": "ok",
@@ -2308,22 +2378,26 @@
    "seconds": 2.0
   },
   "moosonee": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: http://www.moosonee.ca/careers/",
+   "state": "ok",
+   "count": 5,
+   "error": "",
    "employer": "Town of Moosonee",
    "type": "careers_page",
    "home": "http://www.moosonee.ca/careers/",
-   "seconds": 1.2
+   "seconds": 2.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "morley": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofmorley.ca/public-notices/",
+   "error": "",
    "employer": "Township of Morley",
    "type": "careers_page",
    "home": "https://townshipofmorley.ca/public-notices/",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "morris-turnberry": {
    "state": "empty",
@@ -2362,13 +2436,15 @@
    "seconds": 1.7
   },
   "nairn-and-hyman": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://nairncentre.ca/municipal-services/job-opportunities/",
+   "error": "",
    "employer": "Township of Nairn and Hyman",
    "type": "careers_page",
    "home": "https://nairncentre.ca/municipal-services/job-opportunities/",
-   "seconds": 1.2
+   "seconds": 3.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "neebing": {
    "state": "empty",
@@ -2416,13 +2492,15 @@
    "seconds": 1.6
   },
   "niagara-on-the-lake": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.notl.com/apply-job",
+   "state": "ok",
+   "count": 5,
+   "error": "",
    "employer": "Town of Niagara-on-the-Lake",
    "type": "careers_page",
    "home": "https://www.notl.com/apply-job",
-   "seconds": 1.5
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "nipigon": {
    "state": "ok",
@@ -2506,13 +2584,15 @@
    "seconds": 1.5
   },
   "north-grenville": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.northgrenville.ca', port=443): Max retries exceeded with url: /council-government/municipal-government/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.northgrenville.ca', port=443) at 0x7f0d83da6990>, 'Connection to www.northgrenville.c",
+   "error": "",
    "employer": "Municipality of North Grenville",
    "type": "careers_page",
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
-   "seconds": 53.3
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "north-huron": {
    "state": "ok",
@@ -2713,13 +2793,15 @@
    "seconds": 1.6
   },
   "papineau-cameron": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: http://papineaucameron.ca/employment-opportunities/",
+   "error": "",
    "employer": "Township of Papineau-Cameron",
    "type": "careers_page",
    "home": "http://papineaucameron.ca/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "parry-sound": {
    "state": "ok",
@@ -2731,13 +2813,15 @@
    "seconds": 1.5
   },
   "pelee": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.pelee.org/municipality/employment/",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Pelee",
    "type": "careers_page",
    "home": "https://www.pelee.org/municipality/employment/",
-   "seconds": 1.4
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "pelham": {
    "state": "ok",
@@ -2767,13 +2851,15 @@
    "seconds": 1.2
   },
   "perry": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://townshipofperry.ca/employment-opportunities/",
+   "error": "",
    "employer": "Township of Perry",
    "type": "careers_page",
    "home": "https://townshipofperry.ca/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 2.1,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "perth-east": {
    "state": "ok",
@@ -2803,13 +2889,15 @@
    "seconds": 1.4
   },
   "petawawa": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://petawawa.ca/category/careers/",
+   "state": "ok",
+   "count": 4,
+   "error": "",
    "employer": "Town of Petawawa",
    "type": "careers_page",
    "home": "https://petawawa.ca/category/careers/",
-   "seconds": 1.4
+   "seconds": 1.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "peterborough-city": {
    "state": "ok",
@@ -2848,13 +2936,15 @@
    "seconds": 1.6
   },
   "pickle-lake": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://picklelake.ca/employment-opportunities/",
+   "error": "",
    "employer": "Township of Pickle Lake",
    "type": "careers_page",
    "home": "https://picklelake.ca/employment-opportunities/",
-   "seconds": 1.2
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "plummer-additional": {
    "state": "empty",
@@ -2875,13 +2965,15 @@
    "seconds": 1.5
   },
   "point-edward": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.villageofpointedward.com/municipal-office/tenders-job-postings",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Village of Point Edward",
    "type": "careers_page",
    "home": "https://www.villageofpointedward.com/municipal-office/tenders-job-postings",
-   "seconds": 1.4
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "port-colborne": {
    "state": "ok",
@@ -2893,13 +2985,15 @@
    "seconds": 1.4
   },
   "port-hope": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.porthope.ca/your-municipal-government/careers",
+   "error": "",
    "employer": "Municipality of Port Hope",
    "type": "careers_page",
    "home": "https://www.porthope.ca/your-municipal-government/careers",
-   "seconds": 1.5
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "powassan": {
    "state": "ok",
@@ -2938,13 +3032,15 @@
    "seconds": 1.7
   },
   "prince-edward-county": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thecounty.ca/residents/employment/",
+   "state": "ok",
+   "count": 2,
+   "error": "",
    "employer": "Prince Edward County",
    "type": "careers_page",
    "home": "https://www.thecounty.ca/residents/employment/",
-   "seconds": 1.5
+   "seconds": 1.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "puslinch": {
    "state": "ok",
@@ -3127,13 +3223,15 @@
    "seconds": 1.6
   },
   "shuniah": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.shuniah.org/documents/employment/",
+   "error": "",
    "employer": "Municipality of Shuniah",
    "type": "careers_page",
    "home": "https://www.shuniah.org/documents/employment/",
-   "seconds": 1.4
+   "seconds": 1.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "simcoe-county": {
    "state": "ok",
@@ -3145,13 +3243,15 @@
    "seconds": 1.7
   },
   "sioux-lookout": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.siouxlookout.ca/join-our-team",
+   "state": "ok",
+   "count": 6,
+   "error": "",
    "employer": "Municipality of Sioux Lookout",
    "type": "careers_page",
    "home": "https://www.siouxlookout.ca/join-our-team",
-   "seconds": 1.4
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "sioux-narrows-nestor-falls": {
    "state": "empty",
@@ -3181,13 +3281,15 @@
    "seconds": 1.5
   },
   "south-algonquin": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.southalgonquin.ca/article/employment/",
+   "error": "",
    "employer": "Township of South Algonquin",
    "type": "careers_page",
    "home": "https://www.southalgonquin.ca/article/employment/",
-   "seconds": 1.4
+   "seconds": 1.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "south-bruce": {
    "state": "ok",
@@ -3289,13 +3391,15 @@
    "seconds": 1.3
   },
   "spanish": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.townofspanish.com/town-hall/employment-and-volunteer-opportunites/",
+   "error": "",
    "employer": "Town of Spanish",
    "type": "careers_page",
    "home": "https://www.townofspanish.com/town-hall/employment-and-volunteer-opportunites/",
-   "seconds": 1.6
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "springwater": {
    "state": "ok",
@@ -3316,13 +3420,15 @@
    "seconds": 2.2
   },
   "st-charles": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://stcharlesontario.ca/municipality/employment/",
+   "error": "",
    "employer": "Municipality of St.-Charles",
    "type": "careers_page",
    "home": "https://stcharlesontario.ca/municipality/employment/",
-   "seconds": 1.4
+   "seconds": 1.8,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "st-joseph": {
    "state": "empty",
@@ -3379,13 +3485,15 @@
    "seconds": 1.4
   },
   "tarbutt": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://tarbutt.ca/notices/",
+   "error": "",
    "employer": "Township of Tarbutt",
    "type": "careers_page",
    "home": "https://tarbutt.ca/notices/",
-   "seconds": 1.4
+   "seconds": 2.0,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "tay": {
    "state": "ok",
@@ -3433,13 +3541,15 @@
    "seconds": 1.6
   },
   "terrace-bay": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.terracebay.ca/living-here/community/employment-opportunities/",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Terrace Bay",
    "type": "careers_page",
    "home": "https://www.terracebay.ca/living-here/community/employment-opportunities/",
-   "seconds": 1.3
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "thames-centre": {
    "state": "empty",
@@ -3469,13 +3579,15 @@
    "seconds": 3.7
   },
   "the-nation-municipality": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nationmun.ca/town-hall/careers",
+   "error": "",
    "employer": "The Nation Municipality",
    "type": "careers_page",
    "home": "https://www.nationmun.ca/town-hall/careers",
-   "seconds": 1.4
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "the-north-shore": {
    "state": "ok",
@@ -3523,13 +3635,15 @@
    "seconds": 2.2
   },
   "tiny": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tiny.ca/township-hall/employment-opportunities",
+   "state": "ok",
+   "count": 12,
+   "error": "",
    "employer": "Township of Tiny",
    "type": "careers_page",
    "home": "https://www.tiny.ca/township-hall/employment-opportunities",
-   "seconds": 1.4
+   "seconds": 2.7,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "trent-hills": {
    "state": "ok",
@@ -3550,31 +3664,37 @@
    "seconds": 1.5
   },
   "tweed": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.tweed.ca/bidopportunitiesc12",
+   "state": "ok",
+   "count": 2,
+   "error": "",
    "employer": "Municipality of Tweed",
    "type": "careers_page",
    "home": "https://www.tweed.ca/bidopportunitiesc12",
-   "seconds": 1.3
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "val-rita-harty": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://valharty.ca/municipality/careers/",
+   "error": "",
    "employer": "Township of Val Rita-Harty",
    "type": "careers_page",
    "home": "https://valharty.ca/municipality/careers/",
-   "seconds": 1.5
+   "seconds": 4.6,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "wainfleet": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wainfleet.ca/careers",
+   "error": "",
    "employer": "Township of Wainfleet",
    "type": "careers_page",
    "home": "https://www.wainfleet.ca/careers",
-   "seconds": 1.4
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "wasaga-beach": {
    "state": "empty",
@@ -3622,13 +3742,15 @@
    "seconds": 2.7
   },
   "wellington-north": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.wellington-north.com/government/employment-opportunities",
+   "error": "",
    "employer": "Township of Wellington North",
    "type": "careers_page",
    "home": "https://www.wellington-north.com/government/employment-opportunities",
-   "seconds": 1.4
+   "seconds": 1.2,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "west-grey": {
    "state": "ok",
@@ -3667,13 +3789,15 @@
    "seconds": 1.5
   },
   "westport": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://villageofwestport.ca/employment-opportunities/",
+   "error": "",
    "employer": "Village of Westport",
    "type": "careers_page",
    "home": "https://villageofwestport.ca/employment-opportunities/",
-   "seconds": 1.4
+   "seconds": 2.7,
+   "via": "home",
+   "checked": "2026-12-23T21:00:10+00:00"
   },
   "whitby": {
    "state": "ok",
