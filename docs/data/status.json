@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:08:50+00:00",
+ "updated": "2026-12-24T08:31:39+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1412,9 +1412,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.7,
+   "seconds": 2.8,
    "via": "home",
-   "checked": "2026-12-23T23:41:15+00:00"
+   "checked": "2026-12-24T08:31:39+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1831,13 +1831,15 @@
    "seconds": 1.8
   },
   "killarney": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.municipalityofkillarney.ca', port=443): Max retries exceeded with url: /municipal-services/job-opportunities (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.municipalityofkillarney.ca', port=443) at 0x7fb2e8f35a00>, 'Connection to www.municipal",
+   "error": "",
    "employer": "Municipality of Killarney",
    "type": "careers_page",
    "home": "https://www.municipalityofkillarney.ca/municipal-services/job-opportunities",
-   "seconds": 54.3
+   "seconds": 2.7,
+   "via": "home",
+   "checked": "2026-12-24T08:31:39+00:00"
   },
   "kincardine": {
    "state": "empty",
