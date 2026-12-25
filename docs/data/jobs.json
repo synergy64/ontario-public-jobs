@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:38:10+00:00",
+ "updated": "2026-12-25T23:51:22+00:00",
  "jobs": [
   {
    "source_id": "ottawa",
@@ -2254,8 +2254,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "13ff6451fbf707e1",
-   "student": false
+   "student": false,
+   "duplicate_of": "13ff6451fbf707e1"
   },
   {
    "source_id": "amcto-job-board",
@@ -15260,11 +15260,11 @@
    "categories": [],
    "id": "9fa652f3b67ba598",
    "first_seen": "2026-12-21",
+   "pay": "$98,753 to $111,129/yr",
+   "read": "2026-12-25",
    "last_seen": "2026-12-25",
    "active": true,
-   "student": false,
-   "read": "2026-12-25",
-   "pay": "$98,753 to $111,129/yr"
+   "student": false
   },
   {
    "source_id": "chatham-kent",
@@ -17061,8 +17061,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "7a8647671017fdf3",
-   "student": false
+   "student": false,
+   "duplicate_of": "7a8647671017fdf3"
   },
   {
    "source_id": "amcto-job-board",
@@ -17079,8 +17079,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "d027218c6a96b359",
-   "student": false
+   "student": false,
+   "duplicate_of": "d027218c6a96b359"
   },
   {
    "source_id": "amcto-job-board",
@@ -17173,8 +17173,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "51c89f5388ba833b",
-   "student": false
+   "student": false,
+   "duplicate_of": "51c89f5388ba833b"
   },
   {
    "source_id": "amcto-job-board",
@@ -17191,8 +17191,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "3f31657d11777066",
-   "student": false
+   "student": false,
+   "duplicate_of": "3f31657d11777066"
   },
   {
    "source_id": "amcto-job-board",
@@ -17209,8 +17209,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "e8549d6ab7d96b6c",
-   "student": false
+   "student": false,
+   "duplicate_of": "e8549d6ab7d96b6c"
   },
   {
    "source_id": "amcto-job-board",
@@ -17227,8 +17227,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "53d8b0c861088d31",
-   "student": false
+   "student": false,
+   "duplicate_of": "53d8b0c861088d31"
   },
   {
    "source_id": "amcto-job-board",
@@ -17245,8 +17245,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "1a7891d2b1fd3555",
-   "student": false
+   "student": false,
+   "duplicate_of": "1a7891d2b1fd3555"
   },
   {
    "source_id": "amcto-job-board",
@@ -17265,8 +17265,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "65fd3c1c1db0460d",
-   "student": false
+   "student": false,
+   "duplicate_of": "65fd3c1c1db0460d"
   },
   {
    "source_id": "amcto-job-board",
@@ -17302,8 +17302,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "57b924c096a15941",
-   "student": false
+   "student": false,
+   "duplicate_of": "57b924c096a15941"
   },
   {
    "source_id": "amcto-job-board",
@@ -17320,8 +17320,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "a2e046e58418a61e",
-   "student": false
+   "student": false,
+   "duplicate_of": "a2e046e58418a61e"
   },
   {
    "source_id": "amcto-job-board",
@@ -17340,8 +17340,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "duplicate_of": "c4b2e879024cbc33",
-   "student": false
+   "student": false,
+   "duplicate_of": "c4b2e879024cbc33"
   },
   {
    "source_id": "amcto-job-board",
@@ -34046,7 +34046,8 @@
    "read": "2026-12-21",
    "last_seen": "2026-12-25",
    "active": true,
-   "student": false
+   "student": false,
+   "missing_since": "2026-12-25"
   },
   {
    "source_id": "montague",
