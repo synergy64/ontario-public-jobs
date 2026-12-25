@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:01:49+00:00",
+ "updated": "2026-12-25T08:41:05+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1406,13 +1406,15 @@
    "seconds": 1.4
   },
   "greater-sudbury": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Max retries exceeded with url: /city-hall/jobs-at-the-city/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Read timed out. (read timeout=10)\"))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 53.7
+   "seconds": 2.5,
+   "via": "home",
+   "checked": "2026-12-25T08:41:05+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -2504,13 +2506,15 @@
    "seconds": 1.4
   },
   "north-grenville": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.northgrenville.ca', port=443): Max retries exceeded with url: /council-government/municipal-government/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.northgrenville.ca', port=443) at 0x7f3b6830bd70>, 'Connection to www.northgrenville.c",
+   "error": "",
    "employer": "Municipality of North Grenville",
    "type": "careers_page",
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
-   "seconds": 53.2
+   "seconds": 1.7,
+   "via": "home",
+   "checked": "2026-12-25T08:41:05+00:00"
   },
   "north-huron": {
    "state": "ok",
