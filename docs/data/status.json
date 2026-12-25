@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:41:05+00:00",
+ "updated": "2026-12-25T09:03:20+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1412,9 +1412,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.5,
+   "seconds": 2.6,
    "via": "home",
-   "checked": "2026-12-25T08:41:05+00:00"
+   "checked": "2026-12-25T09:03:20+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -2512,9 +2512,9 @@
    "employer": "Municipality of North Grenville",
    "type": "careers_page",
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
-   "seconds": 1.7,
+   "seconds": 2.3,
    "via": "home",
-   "checked": "2026-12-25T08:41:05+00:00"
+   "checked": "2026-12-25T09:03:20+00:00"
   },
   "north-huron": {
    "state": "ok",
