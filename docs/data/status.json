@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:31:18+00:00",
+ "updated": "2026-12-27T13:28:32+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -461,13 +461,15 @@
    "seconds": 1.6
   },
   "bancroft": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bancroft.ca/town_hall/employment_opportunities",
+   "error": "",
    "employer": "Town of Bancroft",
    "type": "careers_page",
    "home": "https://www.bancroft.ca/town_hall/employment_opportunities",
-   "seconds": 1.2
+   "seconds": 1.7,
+   "via": "home",
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "barrie": {
    "state": "ok",
@@ -1412,9 +1414,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.7,
+   "seconds": 2.5,
    "via": "home",
-   "checked": "2026-12-26T21:59:58+00:00"
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1867,13 +1869,15 @@
    "seconds": 1.4
   },
   "kirkland-lake": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.kirklandlake.ca/town_hall/career_opportunities",
+   "error": "",
    "employer": "Town of Kirkland Lake",
    "type": "careers_page",
    "home": "https://www.kirklandlake.ca/town_hall/career_opportunities",
-   "seconds": 1.2
+   "seconds": 2.5,
+   "via": "home",
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "la-vallee": {
    "state": "empty",
@@ -2605,13 +2609,15 @@
    "seconds": 5.6
   },
   "oconnor": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.oconnortownship.ca', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.oconnortownship.ca', port=443) at 0x7fe12d26caa0>, 'Connection to www.oconnortownship.ca timed out. (connect timeout=10)'))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of O’Connor",
    "type": "careers_page",
    "home": "https://www.oconnortownship.ca/careers",
-   "seconds": 53.6
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "oil-springs": {
    "state": "empty",
@@ -3073,13 +3079,15 @@
    "seconds": 1.5
   },
   "schreiber": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='schreiber.ca', port=443): Max retries exceeded with url: /municipal-job-postings/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='schreiber.ca', port=443) at 0x7fe12c41a8d0>, 'Connection to schreiber.ca timed out. (connect timeout=10)'))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Schreiber",
    "type": "careers_page",
    "home": "https://schreiber.ca/municipal-job-postings/",
-   "seconds": 53.4
+   "seconds": 2.5,
+   "via": "home",
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "scugog": {
    "state": "ok",
@@ -3514,13 +3522,15 @@
    "seconds": 1.6
   },
   "timmins": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.timmins.ca/blog/one.aspx?portalId=14995344",
+   "state": "ok",
+   "count": 13,
+   "error": "",
    "employer": "City of Timmins",
    "type": "links",
    "home": "https://www.timmins.ca/our_services/news_and_alerts/current_career_opportunities",
-   "seconds": 1.4
+   "seconds": 2.2,
+   "via": "home",
+   "checked": "2026-12-27T13:28:32+00:00"
   },
   "tiny": {
    "state": "ok",
