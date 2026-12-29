@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:23:44+00:00",
+ "updated": "2026-12-29T02:53:39+00:00",
  "jobs": [
   {
    "source_id": "springwater",
@@ -50,11 +50,11 @@
    "categories": [],
    "id": "358c1380fa9a534a",
    "first_seen": "2026-12-28",
+   "pay": "$35.09 to $37.95/hr",
+   "read": "2026-12-28",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "read": "2026-12-28",
-   "pay": "$35.09 to $37.95/hr"
+   "student": false
   },
   {
    "source_id": "oakville",
@@ -69,11 +69,11 @@
    "categories": [],
    "id": "f8738c65ef8f0cb6",
    "first_seen": "2026-12-28",
+   "pay": "$165,920 to $199,184/yr",
+   "read": "2026-12-28",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "read": "2026-12-28",
-   "pay": "$165,920 to $199,184/yr"
+   "student": false
   },
   {
    "source_id": "oakville",
@@ -88,11 +88,11 @@
    "categories": [],
    "id": "7d0fbc235125e8ee",
    "first_seen": "2026-12-28",
+   "pay": "$63,034 to $76,893/yr",
+   "read": "2026-12-28",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "read": "2026-12-28",
-   "pay": "$63,034 to $76,893/yr"
+   "student": false
   },
   {
    "source_id": "orillia",
@@ -107,11 +107,11 @@
    "categories": [],
    "id": "11df7aeb3e75aa94",
    "first_seen": "2026-12-28",
+   "pay": "$20.24 to $20.85/hr",
+   "read": "2026-12-28",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "read": "2026-12-28",
-   "pay": "$20.24 to $20.85/hr"
+   "student": false
   },
   {
    "source_id": "ottawa",
@@ -551,7 +551,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Ajax-Community-Centre/PT-Custodian_JR100593",
    "location": "Ajax Community Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -570,7 +570,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/City-Hall/Mayor-s-Chief-of-Staff---Contract-Job-Rotation-up-to-November-2030_JR0000001121",
    "location": "City Hall",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -589,7 +589,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Iroquois-Park-Sports-Centre/Landscape-Architect_JR5533",
    "location": "Iroquois Park Sports Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -656,8 +656,8 @@
    "read": "2026-12-23",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "e9c44fe54bc7a9b8"
+   "duplicate_of": "e9c44fe54bc7a9b8",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -1724,7 +1724,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Maintenance-Operator--Parks----Winter-2027_JR26-1481",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -1743,7 +1743,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Operations-Centre/Mower-Operator-Equipment-Operator-Grade-I_JR5620",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -1808,8 +1808,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "44b1458485ba8e5c"
+   "duplicate_of": "44b1458485ba8e5c",
+   "student": false
   },
   {
    "source_id": "chatham-kent",
@@ -1975,8 +1975,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "f4a320de952bdcc7"
+   "duplicate_of": "f4a320de952bdcc7",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -2186,7 +2186,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Town-Hall-Whitby-Municipal-Building/Senior-Health---Safety-Specialist_JR5632",
    "location": "Town Hall (Whitby Municipal Building)",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [
@@ -2366,8 +2366,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "13ff6451fbf707e1"
+   "duplicate_of": "13ff6451fbf707e1",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -2645,6 +2645,25 @@
    "student": false
   },
   {
+   "source_id": "halton-region",
+   "employer": "Halton Region",
+   "title": "Public Health Nurse",
+   "url": "https://careers.halton.ca/job/1-Halton-Regional-Centre-1-Public-Health-Nurse-1/608535917/",
+   "location": "",
+   "department": "Health",
+   "posted": "2026-12-29",
+   "closes": "",
+   "level": "region",
+   "categories": [],
+   "id": "fd0ccae6b72b39ab",
+   "first_seen": "2026-12-21",
+   "pay": "$48.44 to $59.55/hr",
+   "read": "2026-12-21",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "student": false
+  },
+  {
    "source_id": "municipal-world",
    "employer": "Town of Greater Napanee",
    "title": "Fire Chief",
@@ -2784,7 +2803,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Operations-Summer-Student---Horticulture_JR26-1426-1",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -2803,7 +2822,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Maintenance-Operator---Roads--Grass---Sidewalk-Inspector_JR26-1417",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -2822,7 +2841,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Maintenance-Operator---Roads_JR26-1416",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -2841,7 +2860,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Park-Attendant_JR26-1415",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -2860,7 +2879,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Operations-Summer-Student---Parks_JR26-1414",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -2937,7 +2956,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Ajax-Community-Centre/Part-Time-Squash-Convenor_JR100364",
    "location": "3 Locations",
    "department": "",
-   "posted": "2026-12-22",
+   "posted": "2026-12-23",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3071,7 +3090,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Camp-Supervisor---Summer-Camps-2027_JR26-1444",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3090,7 +3109,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Arborist_JR26-1428-1",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3109,7 +3128,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Horticulturist_JR26-1427",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3128,7 +3147,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Civic-Operations-Centre/Seasonal-Maintenance-Operator---Parks_JR26-1413",
    "location": "Milton Civic Operations Centre",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3147,7 +3166,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Memorial-Arena/Facility-Operator_JR26-1460",
    "location": "Milton Memorial Arena",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -3166,7 +3185,7 @@
    "url": "https://portcolborne.wd10.myworkdayjobs.com/CPC/job/City-Hall/XMLNAME-2027-Summer-Students_",
    "location": "2 Locations",
    "department": "",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -3254,8 +3273,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "9c7f42af26487499"
+   "duplicate_of": "9c7f42af26487499",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -3291,8 +3310,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "34bed7bee1ccf53a"
+   "duplicate_of": "34bed7bee1ccf53a",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -3327,8 +3346,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "57b924c096a15941"
+   "duplicate_of": "57b924c096a15941",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -3345,8 +3364,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "150d3369b85ae22a"
+   "duplicate_of": "150d3369b85ae22a",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -3363,8 +3382,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "d027218c6a96b359"
+   "duplicate_of": "d027218c6a96b359",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -3381,8 +3400,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "d05167e706cf0b09"
+   "duplicate_of": "d05167e706cf0b09",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -4325,7 +4344,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Ajax-Community-Centre/XMLNAME-2027-Camp-Counsellor--Skateboarding-for-Summer-Camp_JR100587",
    "location": "3 Locations",
    "department": "",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -4344,7 +4363,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Ajax-Community-Centre/XMLNAME-2027-Inclusion-Support-for-Summer-Camps-Playgrounds_JR100580",
    "location": "3 Locations",
    "department": "",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -4363,7 +4382,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Ajax-Community-Centre/XMLNAME-2027-Camp-Counsellor-for-Summer-Camps-and-Playgrounds_JR100588",
    "location": "3 Locations",
    "department": "",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5282,7 +5301,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Operations-Centre/Summer-Students---Roads_JR100592",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5301,7 +5320,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Operations-Centre/Summer-Student---Engineering-Technician_JR100589",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5320,7 +5339,7 @@
    "url": "https://ajax.wd10.myworkdayjobs.com/Ajax/job/Operations-Centre/Summer-Student---Environmental-Services_JR100575-1",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5339,7 +5358,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Leisure-Centre/Coordinator--Recreation--Aquatics---Approx-10-Month-Contract-_JR26-1478",
    "location": "Milton Leisure Centre",
    "department": "",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5358,7 +5377,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Brooklin-Community-Centre-and-Library/Part-Time-Recreation-Program-Leader_JR5569",
    "location": "Brooklin Community Centre and Library",
    "department": "",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -5501,8 +5520,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "fca6da4438539cca"
+   "duplicate_of": "fca6da4438539cca",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -6548,8 +6567,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "866cc95d137dd5d1"
+   "duplicate_of": "866cc95d137dd5d1",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -6886,7 +6905,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Senior-Design-Technician---Multiple-Vacancies--Permanent-and-Contract-up-to-10-months-_JR0000001076",
    "location": "",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -6905,7 +6924,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/312-Colborne-Street-West-House/Summer-Student--Downtown---Culture_JR5573",
    "location": "312 Colborne Street West House",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -6924,7 +6943,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/55-Recreation-Centre/Summer-Student--55--Program-Coordinator_JR5591",
    "location": "55+ Recreation Centre",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -6943,7 +6962,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Brooklin-Community-Centre-and-Library/Summer-Camp-Employment_JR5630",
    "location": "5 Locations",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -6962,7 +6981,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Port-Whitby-Marina/Summer-Student--Marina_JR5592",
    "location": "Port Whitby Marina",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -6981,7 +7000,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Operations-Centre/Summer-Student--Roads_JR5593",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -7000,7 +7019,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Operations-Centre/Summer-Student--Parks_JR5629",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -7163,8 +7182,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "8a31775cf1f268d9"
+   "duplicate_of": "8a31775cf1f268d9",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -7181,8 +7200,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "036f6284541f0e85"
+   "duplicate_of": "036f6284541f0e85",
+   "student": false
   },
   {
    "source_id": "kitchener",
@@ -8225,7 +8244,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Equipment-Operator---Temporary_JR0000001124",
    "location": "Operations Centre-Main Building (RPF)",
    "department": "",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -8244,7 +8263,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Pools/Senior-Program-Instructor--RCC---Aquatics--Part-Time-_JR0000001105",
    "location": "All Pools",
    "department": "",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -8263,7 +8282,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Pools/Returning-Aquatic-Staff---Summer-2027--Part-Time-_JR0000001106",
    "location": "All Pools",
    "department": "",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -10154,8 +10173,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "3f31657d11777066"
+   "duplicate_of": "3f31657d11777066",
+   "student": false
   },
   {
    "source_id": "burlington",
@@ -10164,7 +10183,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/SIMS-Square/Coordinator--Learning-and-Talent--Contract-Job-Rotation-Up-to-14-Months-_JR0000001131",
    "location": "SIMS Square",
    "department": "",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "closes": "",
    "level": "city",
    "categories": [
@@ -10185,7 +10204,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Drop-In-Attendant--Skating---Sports-_JR26-1472-1",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -10328,8 +10347,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "a58e3db1b2dc395f"
+   "duplicate_of": "a58e3db1b2dc395f",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -11053,7 +11072,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/RPF-Summer-Student_JR0000001128",
    "location": "Operations Centre-Main Building (RPF)",
    "department": "",
-   "posted": "2026-12-09",
+   "posted": "2026-12-10",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -11071,7 +11090,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123",
    "location": "Operations Centre-Main Building (RPF)",
    "department": "",
-   "posted": "2026-12-09",
+   "posted": "2026-12-10",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -11177,8 +11196,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "c4b2e879024cbc33"
+   "duplicate_of": "c4b2e879024cbc33",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -11195,8 +11214,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "538ec771c6a49b9f"
+   "duplicate_of": "538ec771c6a49b9f",
+   "student": false
   },
   {
    "source_id": "st-thomas",
@@ -11901,8 +11920,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "a2e046e58418a61e"
+   "duplicate_of": "a2e046e58418a61e",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -11921,8 +11940,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "65fd3c1c1db0460d"
+   "duplicate_of": "65fd3c1c1db0460d",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -11939,8 +11958,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "4d6db35cbbfe7974"
+   "duplicate_of": "4d6db35cbbfe7974",
+   "student": false
   },
   {
    "source_id": "london",
@@ -12564,7 +12583,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Web---Digital-Experience-Specialist_JR26-1418",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "closes": "",
    "level": "town",
    "categories": [
@@ -12585,7 +12604,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/User-Experience-Content-Specialist--12-month-contract-_JR26-1419",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "closes": "",
    "level": "town",
    "categories": [
@@ -12822,7 +12841,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Gardener-Landscaper---Temporary_JR0000001125",
    "location": "Operations Centre-Main Building (RPF)",
    "department": "",
-   "posted": "2026-12-06",
+   "posted": "2026-12-07",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -12841,7 +12860,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Equipment-Operator---Water-Truck---Temporary_JR0000001126",
    "location": "Operations Centre-Main Building (RPF)",
    "department": "",
-   "posted": "2026-12-06",
+   "posted": "2026-12-07",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -13213,8 +13232,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "0fccc589efb35101"
+   "duplicate_of": "0fccc589efb35101",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -13231,8 +13250,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "7a8647671017fdf3"
+   "duplicate_of": "7a8647671017fdf3",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -13269,8 +13288,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "77fa0e8ee4176f4a"
+   "duplicate_of": "77fa0e8ee4176f4a",
+   "student": false
   },
   {
    "source_id": "municipal-world",
@@ -13397,7 +13416,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Executive-Assistant--Office-of-the-CAO_JR26-1433",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13416,7 +13435,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Executive-Assistant--Office-of-the-Mayor_JR26-1423",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13725,7 +13744,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/FirstOntario-Arts-Centre-Milton/Art-Camp-Coordinator---Summer-Camps-2027_JR26-1435",
    "location": "FirstOntario Arts Centre Milton",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13744,7 +13763,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Support-Worker-2---Summer-Camps-2027--Returning-Applicant-_JR26-1451",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13763,7 +13782,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Support-Worker-1---Summer-Camps-2027--Returning-Applicant-_JR26-1449",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13782,7 +13801,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Support-Worker-2---Summer-Camps-2027--New-Applicant-_JR26-1450",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13801,7 +13820,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Support-Worker-1---Summer-Camps-2027--New-Applicant-_JR26-1448",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13820,7 +13839,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Supervisor---Summer-Camps-2027_JR26-1447-1",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13839,7 +13858,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Inclusion-Coordinator---Summer-Camps-2027_JR26-1446",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13858,7 +13877,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Behaviour-Specialist---Summer-Camps-2027_JR26-1445",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13877,7 +13896,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Summer-Camp-Program-Leader---Summer-Camps-2027--Returning-Applicant-_JR26-1443-1",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13896,7 +13915,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Summer-Camp-Program-Leader---Summer-Camps-2027--New-Applicant-_JR26-1442",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13915,7 +13934,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Camp-Coordinator---Summer-Camps-2027_JR26-1440",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13934,7 +13953,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/FirstOntario-Arts-Centre-Milton/Arts-Camp-Supervisor---Summer-Camps-2027_JR26-1438",
    "location": "FirstOntario Arts Centre Milton",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13953,7 +13972,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/FirstOntario-Arts-Centre-Milton/Arts-Camp-Program-Leader---Summer-Camps-2027--Returning-Applicant-_JR26-1437",
    "location": "FirstOntario Arts Centre Milton",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -13972,7 +13991,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/FirstOntario-Arts-Centre-Milton/Arts-Camp-Program-Leader---Summer-Camps-2027_JR26-1436",
    "location": "FirstOntario Arts Centre Milton",
    "department": "",
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15148,8 +15167,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "12faa6a729853337"
+   "duplicate_of": "12faa6a729853337",
+   "student": false
   },
   {
    "source_id": "elgin-county",
@@ -15208,25 +15227,6 @@
    "pay": "$85,602 to $107,004/yr",
    "student": false,
    "removed": "2026-12-22"
-  },
-  {
-   "source_id": "halton-region",
-   "employer": "Halton Region",
-   "title": "Public Health Nurse",
-   "url": "https://careers.halton.ca/job/1-Halton-Regional-Centre-1-Public-Health-Nurse-1/608535917/",
-   "location": "",
-   "department": "Health",
-   "posted": "2026-11-30",
-   "closes": "",
-   "level": "region",
-   "categories": [],
-   "id": "fd0ccae6b72b39ab",
-   "first_seen": "2026-12-21",
-   "pay": "$48.44 to $59.55/hr",
-   "read": "2026-12-21",
-   "last_seen": "2026-12-28",
-   "active": true,
-   "student": false
   },
   {
    "source_id": "oshawa",
@@ -15305,32 +15305,13 @@
    "student": false
   },
   {
-   "source_id": "sarnia",
-   "employer": "City of Sarnia",
-   "title": "Superintendent, Planning & Development Services",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ba4d624-1cab-4482-861f-900704c3df0d&ccId=19000101_000001&lang=en_CA&type=JS&selectedMenuKey=CareerCenter&jobId=958495",
-   "location": "Sarnia",
-   "department": "",
-   "posted": "2026-11-28",
-   "closes": "",
-   "level": "city",
-   "categories": [],
-   "id": "fe96855eab8077cd",
-   "first_seen": "2026-12-21",
-   "pay": "$106,561 to $134,898/yr",
-   "read": "2026-12-21",
-   "last_seen": "2026-12-28",
-   "active": true,
-   "student": false
-  },
-  {
    "source_id": "milton",
    "employer": "Town of Milton",
    "title": "Facility Maintenance II",
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Facility-Maintenance-II_JR26-1411",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15349,7 +15330,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Facility-Attendant_JR26-1412-1",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15368,7 +15349,7 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Operations-Centre/Senior-Manager--Operations---Roads---Traffic_JR5381",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15387,7 +15368,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Community-Centres/RETURNING-Program-Staff-for-Child--Youth-and-Family--Part-Time----Summer-Camp-2027_JR0000001111-1",
    "location": "All Community Centres",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15406,7 +15387,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Community-Centres/RETURNING-Program-Leaders-for-Child--Youth-and-Family--Part-Time----Summer-Camp-2027_JR0000001110",
    "location": "All Community Centres",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15425,7 +15406,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Transit-Operations-Centre/Mechanic--310T-Truck-and-Coach-Technician----3-Vacancies_JR0000001103",
    "location": "Transit Operations Centre",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15444,7 +15425,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Pools/Senior-Program-Instructor--RCC--Aquafit-Instructor----Part-Time_JR0000000935",
    "location": "All Pools",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15463,7 +15444,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Community-Centres/Program-Staff-for-Adult-19--and-55--Programs---Part-Time_JR0000001023",
    "location": "All Community Centres",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15482,7 +15463,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Arenas/Temporary-Arena-Pool-Operator_JR0000000820",
    "location": "All Arenas",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15501,7 +15482,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Arenas/Attendant--RCC-Facility-Operations---Part-Time_JR0000000822",
    "location": "All Arenas",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15520,7 +15501,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Arenas/Assistant--RCC-Facility-Maintenance---Part-Time_JR0000000821",
    "location": "All Arenas",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15539,7 +15520,7 @@
    "url": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Community-Centres/Program-Staff-for-Child--Youth-and-Family-Programs--Part-Time----Fall--Winter--Spring-2026-2027_JR0000000952",
    "location": "All Community Centres",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "city",
    "categories": [],
@@ -15558,7 +15539,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Town-Hall/Manager--Service-Planning-and-Business-Analytics_JR26-1403",
    "location": "Town Hall",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15577,7 +15558,7 @@
    "url": "https://milton.wd10.myworkdayjobs.com/TownOfMilton/job/Milton-Sports-Centre/Aquafit-Instructor--Part-time-_JR26-1103",
    "location": "Milton Sports Centre",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
@@ -15596,13 +15577,32 @@
    "url": "https://whitby.wd10.myworkdayjobs.com/EXT/job/Operations-Centre/Crossing-Guard_JR4860",
    "location": "Operations Centre",
    "department": "",
-   "posted": "2026-11-28",
+   "posted": "2026-11-29",
    "closes": "",
    "level": "town",
    "categories": [],
    "id": "698f00e2b116fefa",
    "first_seen": "2026-12-21",
    "pay": "$21.30/hr",
+   "read": "2026-12-21",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "student": false
+  },
+  {
+   "source_id": "sarnia",
+   "employer": "City of Sarnia",
+   "title": "Superintendent, Planning & Development Services",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ba4d624-1cab-4482-861f-900704c3df0d&ccId=19000101_000001&lang=en_CA&type=JS&selectedMenuKey=CareerCenter&jobId=958495",
+   "location": "Sarnia",
+   "department": "",
+   "posted": "2026-11-28",
+   "closes": "",
+   "level": "city",
+   "categories": [],
+   "id": "fe96855eab8077cd",
+   "first_seen": "2026-12-21",
+   "pay": "$106,561 to $134,898/yr",
    "read": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
@@ -17178,8 +17178,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "7a8647671017fdf3"
+   "duplicate_of": "7a8647671017fdf3",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17196,8 +17196,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "d027218c6a96b359"
+   "duplicate_of": "d027218c6a96b359",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17290,8 +17290,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "51c89f5388ba833b"
+   "duplicate_of": "51c89f5388ba833b",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17308,8 +17308,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "3f31657d11777066"
+   "duplicate_of": "3f31657d11777066",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17326,8 +17326,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "e8549d6ab7d96b6c"
+   "duplicate_of": "e8549d6ab7d96b6c",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17344,8 +17344,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "53d8b0c861088d31"
+   "duplicate_of": "53d8b0c861088d31",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17362,8 +17362,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "1a7891d2b1fd3555"
+   "duplicate_of": "1a7891d2b1fd3555",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17382,8 +17382,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "65fd3c1c1db0460d"
+   "duplicate_of": "65fd3c1c1db0460d",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17419,8 +17419,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "57b924c096a15941"
+   "duplicate_of": "57b924c096a15941",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17437,8 +17437,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "a2e046e58418a61e"
+   "duplicate_of": "a2e046e58418a61e",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
@@ -17457,8 +17457,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28",
    "active": true,
-   "student": false,
-   "duplicate_of": "c4b2e879024cbc33"
+   "duplicate_of": "c4b2e879024cbc33",
+   "student": false
   },
   {
    "source_id": "amcto-job-board",
