@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:30:13+00:00",
+ "updated": "2026-12-29T11:24:54+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1414,7 +1414,7 @@
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
    "seconds": 2.7,
    "via": "home",
-   "checked": "2026-12-29T07:30:13+00:00"
+   "checked": "2026-12-29T11:24:54+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1585,9 +1585,9 @@
    "employer": "Township of Head, Clara and Maria",
    "type": "careers_page",
    "home": "http://townshipsofheadclaramaria.ca/careers",
-   "seconds": 3.8,
+   "seconds": 5.5,
    "via": "home",
-   "checked": "2026-12-29T07:30:13+00:00"
+   "checked": "2026-12-29T11:24:54+00:00"
   },
   "hearst": {
    "state": "empty",
@@ -2514,9 +2514,9 @@
    "employer": "Municipality of North Grenville",
    "type": "careers_page",
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
-   "seconds": 2.3,
+   "seconds": 1.8,
    "via": "home",
-   "checked": "2026-12-29T07:30:13+00:00"
+   "checked": "2026-12-29T11:24:54+00:00"
   },
   "north-huron": {
    "state": "ok",
@@ -2615,9 +2615,9 @@
    "employer": "Township of O’Connor",
    "type": "careers_page",
    "home": "https://www.oconnortownship.ca/careers",
-   "seconds": 1.8,
+   "seconds": 1.7,
    "via": "home",
-   "checked": "2026-12-29T07:30:13+00:00"
+   "checked": "2026-12-29T11:24:54+00:00"
   },
   "oil-springs": {
    "state": "empty",
@@ -3085,9 +3085,9 @@
    "employer": "Township of Schreiber",
    "type": "careers_page",
    "home": "https://schreiber.ca/municipal-job-postings/",
-   "seconds": 1.6,
+   "seconds": 1.4,
    "via": "home",
-   "checked": "2026-12-29T07:30:13+00:00"
+   "checked": "2026-12-29T11:24:54+00:00"
   },
   "scugog": {
    "state": "ok",
