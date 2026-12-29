@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:52:10+00:00",
+ "updated": "2026-12-29T00:23:44+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1412,9 +1412,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.9,
+   "seconds": 2.7,
    "via": "home",
-   "checked": "2026-12-28T13:04:48+00:00"
+   "checked": "2026-12-29T00:23:44+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1849,13 +1849,15 @@
    "seconds": 1.6
   },
   "king": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 522 Server Error: <none> for url: https://www.king.ca/employment",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of King",
    "type": "careers_page",
    "home": "https://www.king.ca/employment",
-   "seconds": 20.8
+   "seconds": 1.5,
+   "via": "home",
+   "checked": "2026-12-29T00:23:44+00:00"
   },
   "kingsville": {
    "state": "ok",
