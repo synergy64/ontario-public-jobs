@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:18:02+00:00",
+ "updated": "2026-12-30T08:37:57+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -65,13 +65,15 @@
    "seconds": 1.5
   },
   "brantford": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='int.brantford.ca', port=443): Max retries exceeded with url: /API/HR/JobPostings/listings_summary_govstack.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='int.brantford.ca', port=443) at 0x7fd190fb1190>, 'Connection to int.brantford.ca timed out. ",
+   "state": "ok",
+   "count": 31,
+   "error": "",
    "employer": "City of Brantford",
    "type": "brantford",
    "home": "https://www.brantford.ca/your-government/careers/current-opportunities/",
-   "seconds": 53.2
+   "seconds": 1.4,
+   "via": "home",
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "elgin-county": {
    "state": "ok",
@@ -461,13 +463,15 @@
    "seconds": 1.8
   },
   "bancroft": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bancroft.ca/town_hall/employment_opportunities",
+   "error": "",
    "employer": "Town of Bancroft",
    "type": "careers_page",
    "home": "https://www.bancroft.ca/town_hall/employment_opportunities",
-   "seconds": 1.1
+   "seconds": 1.3,
+   "via": "home",
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "barrie": {
    "state": "ok",
@@ -1412,9 +1416,9 @@
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 2.6,
+   "seconds": 2.7,
    "via": "home",
-   "checked": "2026-12-29T22:45:22+00:00"
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1867,13 +1871,15 @@
    "seconds": 1.6
   },
   "kirkland-lake": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.kirklandlake.ca/town_hall/career_opportunities",
+   "error": "",
    "employer": "Town of Kirkland Lake",
    "type": "careers_page",
    "home": "https://www.kirklandlake.ca/town_hall/career_opportunities",
-   "seconds": 1.2
+   "seconds": 2.2,
+   "via": "home",
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "la-vallee": {
    "state": "empty",
@@ -2514,7 +2520,7 @@
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
    "seconds": 2.3,
    "via": "home",
-   "checked": "2026-12-29T22:45:22+00:00"
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "north-huron": {
    "state": "ok",
@@ -3516,13 +3522,15 @@
    "seconds": 1.7
   },
   "timmins": {
-   "state": "error",
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.timmins.ca/blog/one.aspx?portalId=14995344",
+   "state": "ok",
+   "count": 12,
+   "error": "",
    "employer": "City of Timmins",
    "type": "links",
    "home": "https://www.timmins.ca/our_services/news_and_alerts/current_career_opportunities",
-   "seconds": 1.3
+   "seconds": 2.3,
+   "via": "home",
+   "checked": "2026-12-30T08:37:57+00:00"
   },
   "tiny": {
    "state": "ok",
