@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:14:44+00:00",
+ "updated": "2026-12-31T20:30:14+00:00",
  "sources": {
   "amcto-job-board": {
    "state": "ok",
@@ -1406,13 +1406,15 @@
    "seconds": 1.3
   },
   "greater-sudbury": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Max retries exceeded with url: /city-hall/jobs-at-the-city/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.greatersudbury.ca', port=443): Read timed out. (read timeout=10)\"))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "City of Greater Sudbury",
    "type": "careers_page",
    "home": "https://www.greatersudbury.ca/city-hall/jobs-at-the-city/",
-   "seconds": 53.6
+   "seconds": 2.6,
+   "via": "home",
+   "checked": "2026-12-31T20:30:14+00:00"
   },
   "greenstone": {
    "state": "ok",
@@ -1577,13 +1579,15 @@
    "seconds": 5.0
   },
   "head": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectionError: HTTPConnectionPool(host='townshipsofheadclaramaria.ca', port=80): Max retries exceeded with url: /careers (Caused by NameResolutionError(\"HTTPConnection(host='townshipsofheadclaramaria.ca', port=80): Failed to resolve 'townshipsofheadclaramaria.ca' ([Errno -3] Temporary failure in n",
+   "error": "",
    "employer": "Township of Head, Clara and Maria",
    "type": "careers_page",
    "home": "http://townshipsofheadclaramaria.ca/careers",
-   "seconds": 93.8
+   "seconds": 5.9,
+   "via": "home",
+   "checked": "2026-12-31T20:30:14+00:00"
   },
   "hearst": {
    "state": "empty",
@@ -2504,13 +2508,15 @@
    "seconds": 1.3
   },
   "north-grenville": {
-   "state": "error",
+   "state": "empty",
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.northgrenville.ca', port=443): Max retries exceeded with url: /council-government/municipal-government/careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.northgrenville.ca', port=443) at 0x7fbd4683acc0>, 'Connection to www.northgrenville.c",
+   "error": "",
    "employer": "Municipality of North Grenville",
    "type": "careers_page",
    "home": "https://www.northgrenville.ca/council-government/municipal-government/careers",
-   "seconds": 53.2
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-31T20:30:14+00:00"
   },
   "north-huron": {
    "state": "ok",
@@ -2603,13 +2609,15 @@
    "seconds": 6.4
   },
   "oconnor": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.oconnortownship.ca', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.oconnortownship.ca', port=443) at 0x7fbd46838d40>, 'Connection to www.oconnortownship.ca timed out. (connect timeout=10)'))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of O’Connor",
    "type": "careers_page",
    "home": "https://www.oconnortownship.ca/careers",
-   "seconds": 53.4
+   "seconds": 1.6,
+   "via": "home",
+   "checked": "2026-12-31T20:30:14+00:00"
   },
   "oil-springs": {
    "state": "empty",
@@ -3071,13 +3079,15 @@
    "seconds": 1.3
   },
   "schreiber": {
-   "state": "error",
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='schreiber.ca', port=443): Max retries exceeded with url: /municipal-job-postings/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='schreiber.ca', port=443) at 0x7fbd46838ef0>, 'Connection to schreiber.ca timed out. (connect timeout=10)'))",
+   "state": "ok",
+   "count": 1,
+   "error": "",
    "employer": "Township of Schreiber",
    "type": "careers_page",
    "home": "https://schreiber.ca/municipal-job-postings/",
-   "seconds": 53.3
+   "seconds": 2.6,
+   "via": "home",
+   "checked": "2026-12-31T20:30:14+00:00"
   },
   "scugog": {
    "state": "ok",
