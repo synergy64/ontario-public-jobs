@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:10:18+00:00",
+ "updated": "2027-01-02T08:45:01+00:00",
  "jobs": [
   {
    "source_id": "markham",
@@ -825,7 +825,7 @@
    "first_seen": "2026-12-31",
    "pay": "$31.89 to $33.84/hr",
    "read": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -1857,8 +1857,9 @@
    "pay": "$66,011 to $82,537/yr",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "timmins",
@@ -1874,7 +1875,7 @@
    "id": "f830c273fb12af41",
    "first_seen": "2026-12-24",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -1929,7 +1930,7 @@
    "first_seen": "2026-12-24",
    "pay": "$18.54/hr",
    "read": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -2119,8 +2120,8 @@
    "read": "2026-12-23",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "e9c44fe54bc7a9b8",
-   "student": false
+   "student": false,
+   "duplicate_of": "e9c44fe54bc7a9b8"
   },
   {
    "source_id": "municipal-world",
@@ -2791,8 +2792,9 @@
    "pay": "$49.91 to $56.41/hr",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "armour",
@@ -3273,8 +3275,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "44b1458485ba8e5c",
-   "student": false
+   "student": false,
+   "duplicate_of": "44b1458485ba8e5c"
   },
   {
    "source_id": "chatham-kent",
@@ -3441,8 +3443,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "f4a320de952bdcc7",
-   "student": false
+   "student": false,
+   "duplicate_of": "f4a320de952bdcc7"
   },
   {
    "source_id": "st-thomas",
@@ -3835,8 +3837,8 @@
    "first_seen": "2026-12-22",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "13ff6451fbf707e1",
-   "student": false
+   "student": false,
+   "duplicate_of": "13ff6451fbf707e1"
   },
   {
    "source_id": "amcto-job-board",
@@ -5209,8 +5211,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "34bed7bee1ccf53a",
-   "student": false
+   "student": false,
+   "duplicate_of": "34bed7bee1ccf53a"
   },
   {
    "source_id": "municipal-world",
@@ -5245,8 +5247,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "57b924c096a15941",
-   "student": false
+   "student": false,
+   "duplicate_of": "57b924c096a15941"
   },
   {
    "source_id": "municipal-world",
@@ -5263,8 +5265,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "150d3369b85ae22a",
-   "student": false
+   "student": false,
+   "duplicate_of": "150d3369b85ae22a"
   },
   {
    "source_id": "municipal-world",
@@ -5281,8 +5283,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "d027218c6a96b359",
-   "student": false
+   "student": false,
+   "duplicate_of": "d027218c6a96b359"
   },
   {
    "source_id": "municipal-world",
@@ -5299,8 +5301,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "d05167e706cf0b09",
-   "student": false
+   "student": false,
+   "duplicate_of": "d05167e706cf0b09"
   },
   {
    "source_id": "st-thomas",
@@ -7447,8 +7449,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "fca6da4438539cca",
-   "student": false
+   "student": false,
+   "duplicate_of": "fca6da4438539cca"
   },
   {
    "source_id": "st-thomas",
@@ -8481,8 +8483,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "866cc95d137dd5d1",
-   "student": false
+   "student": false,
+   "duplicate_of": "866cc95d137dd5d1"
   },
   {
    "source_id": "st-thomas",
@@ -9100,8 +9102,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "8a31775cf1f268d9",
-   "student": false
+   "student": false,
+   "duplicate_of": "8a31775cf1f268d9"
   },
   {
    "source_id": "municipal-world",
@@ -9118,8 +9120,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "036f6284541f0e85",
-   "student": false
+   "student": false,
+   "duplicate_of": "036f6284541f0e85"
   },
   {
    "source_id": "kitchener",
@@ -9461,8 +9463,9 @@
    "first_seen": "2026-12-21",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "grey-county",
@@ -12018,8 +12021,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "3f31657d11777066",
-   "student": false
+   "student": false,
+   "duplicate_of": "3f31657d11777066"
   },
   {
    "source_id": "burlington",
@@ -12195,8 +12198,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "a58e3db1b2dc395f",
-   "student": false
+   "student": false,
+   "duplicate_of": "a58e3db1b2dc395f"
   },
   {
    "source_id": "st-thomas",
@@ -13047,8 +13050,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "c4b2e879024cbc33",
-   "student": false
+   "student": false,
+   "duplicate_of": "c4b2e879024cbc33"
   },
   {
    "source_id": "municipal-world",
@@ -13065,8 +13068,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "538ec771c6a49b9f",
-   "student": false
+   "student": false,
+   "duplicate_of": "538ec771c6a49b9f"
   },
   {
    "source_id": "st-thomas",
@@ -13772,8 +13775,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "a2e046e58418a61e",
-   "student": false
+   "student": false,
+   "duplicate_of": "a2e046e58418a61e"
   },
   {
    "source_id": "municipal-world",
@@ -13792,8 +13795,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "65fd3c1c1db0460d",
-   "student": false
+   "student": false,
+   "duplicate_of": "65fd3c1c1db0460d"
   },
   {
    "source_id": "municipal-world",
@@ -13810,8 +13813,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "4d6db35cbbfe7974",
-   "student": false
+   "student": false,
+   "duplicate_of": "4d6db35cbbfe7974"
   },
   {
    "source_id": "london",
@@ -14876,8 +14879,9 @@
    "pay": "$33.63/hr",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "london",
@@ -15070,8 +15074,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "0fccc589efb35101",
-   "student": false
+   "student": false,
+   "duplicate_of": "0fccc589efb35101"
   },
   {
    "source_id": "municipal-world",
@@ -15088,8 +15092,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "7a8647671017fdf3",
-   "student": false
+   "student": false,
+   "duplicate_of": "7a8647671017fdf3"
   },
   {
    "source_id": "municipal-world",
@@ -15705,8 +15709,9 @@
    "pay": "$33.63/hr",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "strathroy-caradoc",
@@ -18711,8 +18716,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "7a8647671017fdf3",
-   "student": false
+   "student": false,
+   "duplicate_of": "7a8647671017fdf3"
   },
   {
    "source_id": "amcto-job-board",
@@ -18729,8 +18734,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "d027218c6a96b359",
-   "student": false
+   "student": false,
+   "duplicate_of": "d027218c6a96b359"
   },
   {
    "source_id": "amcto-job-board",
@@ -18843,8 +18848,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "3f31657d11777066",
-   "student": false
+   "student": false,
+   "duplicate_of": "3f31657d11777066"
   },
   {
    "source_id": "amcto-job-board",
@@ -18861,8 +18866,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "e8549d6ab7d96b6c",
-   "student": false
+   "student": false,
+   "duplicate_of": "e8549d6ab7d96b6c"
   },
   {
    "source_id": "amcto-job-board",
@@ -18879,8 +18884,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "53d8b0c861088d31",
-   "student": false
+   "student": false,
+   "duplicate_of": "53d8b0c861088d31"
   },
   {
    "source_id": "amcto-job-board",
@@ -18897,8 +18902,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "1a7891d2b1fd3555",
-   "student": false
+   "student": false,
+   "duplicate_of": "1a7891d2b1fd3555"
   },
   {
    "source_id": "amcto-job-board",
@@ -18917,8 +18922,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "65fd3c1c1db0460d",
-   "student": false
+   "student": false,
+   "duplicate_of": "65fd3c1c1db0460d"
   },
   {
    "source_id": "amcto-job-board",
@@ -18954,8 +18959,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "57b924c096a15941",
-   "student": false
+   "student": false,
+   "duplicate_of": "57b924c096a15941"
   },
   {
    "source_id": "amcto-job-board",
@@ -18972,8 +18977,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "a2e046e58418a61e",
-   "student": false
+   "student": false,
+   "duplicate_of": "a2e046e58418a61e"
   },
   {
    "source_id": "amcto-job-board",
@@ -18992,8 +18997,8 @@
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01",
    "active": true,
-   "duplicate_of": "c4b2e879024cbc33",
-   "student": false
+   "student": false,
+   "duplicate_of": "c4b2e879024cbc33"
   },
   {
    "source_id": "amcto-job-board",
@@ -19660,7 +19665,7 @@
    "first_seen": "2026-12-21",
    "pay": "$26.78/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19719,7 +19724,7 @@
    "first_seen": "2026-12-21",
    "pay": "$21.83/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19738,7 +19743,7 @@
    "first_seen": "2026-12-21",
    "pay": "$21.83/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19757,7 +19762,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.90 to $21.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19776,7 +19781,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19795,7 +19800,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19814,7 +19819,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19833,7 +19838,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.09/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19852,7 +19857,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19871,7 +19876,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19890,7 +19895,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19909,7 +19914,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19928,7 +19933,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -19947,7 +19952,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.90 to $21.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19966,7 +19971,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.90 to $21.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -19985,7 +19990,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20004,7 +20009,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -20023,7 +20028,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20042,7 +20047,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -20061,7 +20066,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.88 to $24.85/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -20080,7 +20085,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.90 to $21.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20099,7 +20104,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20118,7 +20123,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20137,7 +20142,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.54/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20156,7 +20161,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.00/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -20234,8 +20239,9 @@
    "pay": "$38.85 to $43.84/hr",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "waterloo-region",
@@ -20272,8 +20278,9 @@
    "pay": "$93,348 to $116,680/yr",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "waterloo-region",
@@ -20291,8 +20298,9 @@
    "pay": "$114,860 to $143,580/yr",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "waterloo-region",
@@ -23106,8 +23114,9 @@
    "pay": "$32.10/hr",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "bruce-county",
@@ -23125,8 +23134,9 @@
    "pay": "$38.11/hr",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "bruce-county",
@@ -23891,8 +23901,9 @@
    "pay": "$31.48 to $40.19/hr",
    "read": "2026-12-21",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "elizabethtown-kitley",
@@ -24220,7 +24231,7 @@
    "id": "4b7c65625cf0c0b3",
    "first_seen": "2026-12-21",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -29431,8 +29442,9 @@
    "first_seen": "2026-12-21",
    "read": "2027-01-01",
    "last_seen": "2027-01-01",
-   "active": true,
-   "student": false
+   "active": false,
+   "student": false,
+   "removed": "2027-01-02"
   },
   {
    "source_id": "orillia",
@@ -33022,7 +33034,7 @@
    "first_seen": "2026-12-21",
    "pay": "$24.08 to $31.48/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33041,7 +33053,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.00 to $20.34/hr",
    "read": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": true
   },
@@ -33080,7 +33092,7 @@
    "first_seen": "2026-12-21",
    "pay": "$19.28 to $21.25/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33099,7 +33111,7 @@
    "first_seen": "2026-12-21",
    "pay": "$40.22/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33118,7 +33130,7 @@
    "first_seen": "2026-12-21",
    "pay": "$18.97/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33137,7 +33149,7 @@
    "first_seen": "2026-12-21",
    "pay": "$31.77 to $33.29/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33155,7 +33167,7 @@
    "id": "b4212b21054127fd",
    "first_seen": "2026-12-21",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33193,7 +33205,7 @@
    "id": "8b9a60103cd9f783",
    "first_seen": "2026-12-21",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
@@ -33232,7 +33244,7 @@
    "first_seen": "2026-12-21",
    "pay": "$36.64 to $38.09/hr",
    "read": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "student": false
   },
